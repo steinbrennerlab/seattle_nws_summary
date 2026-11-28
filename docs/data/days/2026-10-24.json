@@ -1,12 +1,10 @@
 {
   "date": "2026-10-24",
-  "headline": "Rain and breezy winds tonight and Sunday, showers Monday, then another wet system Wednesday.",
-  "summary": "A storm off the coast is moving in and will drift slowly south and east through Monday morning. Rain arrives tonight, and a cold front (the leading edge of cooler air) brings heavier rain overnight, mostly along the coast and Olympic Peninsula. Breezy south winds gust to 20 to 35 mph in many areas. Showers linger into Monday before moving east late in the day, though the track of the ground-level storm center (the surface low) is uncertain and could extend the rain. Highs stay near normal, in the mid to upper 50s. Tuesday should be mostly light and focused south of the region, and a stronger system arrives Wednesday with widespread rain. Showery, unsettled weather continues Thursday through Saturday.",
-  "changes": "Compared with the earlier afternoon discussion, forecasters added rain totals and wind gusts, and expanded the gale and small craft warnings for the coastal waters. By evening, they were more specific about the Monday storm track, naming the models that disagree and noting that the upper-level low's path is more settled.",
-  "signature": "75bf0b375a0e93fc",
+  "headline": "Rain and breezy winds Sunday, showers Monday, then unsettled, seasonal weather through the week.",
+  "summary": "A storm off the coast is moving in, sliding slowly south and east through Monday, with a cold front pushing ashore overnight. The heaviest rain falls on the coast and Olympic Peninsula, where an inch or more is possible, with lighter rain along I-5 and eastward. South winds turn breezy and gusty through Sunday, with gusts of 20 to 35 mph possible. Showers linger into Monday. Highs stay near normal in the mid to upper 50s. The rest of the week stays unsettled but seasonal: a weaker system Tuesday mostly stays south of the region, then a stronger one Tuesday night into Wednesday brings cooler temperatures and widespread rain, with showers through Saturday. Confidence is fair; the Monday low's track is uncertain.",
+  "changes": "",
+  "signature": "7100a5760eacaf1c",
   "discussions": [
-    "AFDSEW_202610241716",
-    "AFDSEW_202610242154",
     "AFDSEW_202610250308"
   ]
 }

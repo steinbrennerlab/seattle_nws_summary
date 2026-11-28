@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202611281830",
+  "issued": "2026-11-28T18:30:00+00:00",
+  "headline": "Brief break today, then a wet, windy system Sunday into Monday with flood watches.",
+  "summary": "A weak ridge of high pressure over the Pacific Northwest gives western Washington a short break from rain today. Behind it, a series of Pacific storms is lining up. A low will track northeast offshore on Sunday, then turn inland on Monday, and forecasters expect the pattern to stay active early next week. Later in the week the system weakens and splits apart, and a drier spell takes hold.\n\nToday brings morning fog that should burn off by midday, then mostly cloudy skies and highs near 50. Sunday looks mostly light rain. Monday is the main event: wetter and windy, with gusts reaching the 50s on the coast and in the northwest interior, plus more rain for the Olympics that could push the Skokomish River back into flood. High tides may also bring coastal flooding to some lowland areas on Monday. Rain eases Monday night, Tuesday brings a break, and a weak system may bring a chance of rain midweek.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Morning fog in Puget Sound burns off by midday, then skies turn mostly cloudy with highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Mostly light rain as the low moves offshore, with a coastal flood watch for San Juan County at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The low moves inland with wetter, windier weather, possible river flooding in the Olympics, and a threat of coastal flooding at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "A brief break Tuesday, then a weak, splitting system brings a chance of rain Wednesday and Thursday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late in the week",
+      "what": "A low dives south of the region, keeping western Washington mostly dry with near-average temperatures.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the weak ridge today and the general timing of Sunday and Monday's systems, but they say the exact track and strength of Monday's storm are still uncertain, and the midweek and late-week forecast is less certain.",
+  "hazards": [
+    "Coastal Flood Advisory this morning for many lowland and coastal areas from Seattle north to Whatcom County, plus Kitsap and Pierce/southern King counties and San Juan County.",
+    "Coastal Flood Watch for San Juan County Sunday morning.",
+    "Flood Watch from Sunday evening through Tuesday afternoon for the Olympic Peninsula, the Chehalis River valley, Olympia and southern Puget Sound, southern Hood Canal, and parts of the Willapa and Black Hills.",
+    "Flood Watch for Mason County for the extra rain and possible renewed flooding on the Skokomish River."
+  ],
+  "glossary": [
+    {
+      "term": "Ridge (of high pressure)",
+      "definition": "An elongated area of high pressure in the upper atmosphere or at the surface that tends to bring dry, settled weather."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. A high snow level means mostly rain, even in the mountains."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The regular rise and fall of the tides caused by the moon and sun. Unusually high astronomical tides can cause coastal flooding even without storm surge."
+    },
+    {
+      "term": "Action stage",
+      "definition": "A river stage below flood level at which the National Weather Service begins monitoring and may issue alerts, used as an early warning."
+    },
+    {
+      "term": "Gusts",
+      "definition": "Brief bursts of wind that are stronger than the sustained wind speed around them."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Monday's storm could be stronger or track differently than expected, so its wind strength is uncertain.",
+      "about": "Monday",
+      "stance": "uncertain",
+      "quote": "Uncertainty continues in regards to the exact track and strength of this weather system.",
+      "source": "marine",
+      "signer": "18"
+    },
+    {
+      "claim": "The Skokomish River is likely to flood again from late Sunday into Monday.",
+      "about": "late Sunday into Monday",
+      "stance": "expected",
+      "quote": "will bring the river back into at least minor flooding",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Monday's high tide could cause coastal flooding in some interior lowland areas, especially with lower pressure and stronger winds.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "there's another threat of coastal flooding in the interior around Monday's high tide",
+      "source": "short_term",
+      "signer": "33"
+    }
+  ]
+}
