@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202611282337",
+  "issued": "2026-11-28T23:37:00+00:00",
+  "headline": "A wet, windy storm peaks Monday; drier weather likely later in the week.",
+  "summary": "Today brings a brief break under a weak ridge of high pressure, while clouds thicken ahead of a low-pressure system spinning off the coast. That low moves slowly northeast, comes ashore Monday, and then weakens as it pushes toward British Columbia. Later in the week the pattern shifts. The storm track moves south toward California, and forecasters expect Western Washington to stay mostly drier, with only a weak, splitting system that could bring some rain midweek.\n\nSunday brings light rain that steadies by afternoon. Monday is the main event, with the heaviest rain, gusts reaching the 50s along the coast and northwest interior, and about an inch or more in the lowlands, with 1 to 2 inches on the coast. Mountain snow is expected in the passes. Monday's high tide also raises the risk of coastal flooding, and the Olympic rivers may flood again. Rain and wind ease Monday night.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Clouds keep building and turn overcast ahead of the next system, with a brief dry break ending.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Light rain develops and becomes steadier by afternoon, with a minor coastal flood advisory for San Juan County during the morning high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The low moves inland, bringing the heaviest rain, strong winds, mountain snow in the passes, and a coastal flooding threat around high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night",
+      "what": "The system weakens and shifts north into British Columbia, and rain and wind ease over western Washington.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday through Saturday",
+      "what": "Mostly drier weather with weak high pressure early, a chance of light rain midweek, and drier conditions late in the week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident a wet, windy system arrives Monday, but the exact track and strength are still uncertain, though the GFS and ECMWF models are starting to agree more closely.",
+  "hazards": [
+    "Coastal Flood Advisory for San Juan County, Sunday morning from 7 to noon, for minor to moderate flooding at high tide.",
+    "Coastal Flood Watch for Monday across much of the Puget Sound lowlands, including Seattle, Everett, Kitsap County, and the San Juans.",
+    "Flood Watch from Sunday evening through Tuesday afternoon for the Olympic Peninsula foothills, Olympia and southern Puget Sound, Hood Canal, the Chehalis Valley, and Willapa Hills. Mason County rivers may reach minor flood levels.",
+    "Small Craft Advisories for the Strait of Juan de Fuca tonight and the coastal waters from Sunday afternoon, with gale-force gusts likely on the coastal waters Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the predicted amount of liquid precipitation, usually as rain-equivalent, over a set period."
+    },
+    {
+      "term": "NBM",
+      "definition": "The National Blend of Models, a forecast that combines several computer models into one blended guidance product."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "The highest tides, driven mainly by the moon and sun's gravity, which can push water onto land when combined with storm surge or strong winds."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The storm track shifts south toward California later in the week, which should keep Western Washington drier.",
+      "about": "Late in the week",
+      "stance": "expected",
+      "quote": "The storm track shifts south into California late in the week, keeping Western Washington drier.",
+      "source": "long_term",
+      "signer": "29"
+    },
+    {
+      "claim": "Lower pressure, stronger winds, and heavy rain together raise a threat of coastal flooding in the interior around Monday's high tide.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "there's another threat of coastal flooding in the interior around Monday's high tide.",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "The exact track of the Monday low is still uncertain, even though the models are starting to agree more closely.",
+      "about": "Monday",
+      "stance": "uncertain",
+      "quote": "There still remains some uncertainty in the exact track of the low",
+      "source": "short_term",
+      "signer": "29"
+    }
+  ]
+}

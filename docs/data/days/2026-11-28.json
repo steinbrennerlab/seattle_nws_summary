@@ -1,11 +1,12 @@
 {
   "date": "2026-11-28",
-  "headline": "Brief break today, then a wet, windy system Sunday into Monday, with flood watches.",
-  "summary": "A weak ridge of high pressure gives western Washington a short break from rain today, with morning fog and gray skies. Behind it, a line of Pacific storms is lining up. The first one tracks north offshore Sunday, then turns inland Monday, bringing the main event: steadier rain and gusty winds, with gusts in the 50s along the coast and in the northwest interior. Sunday brings light rain. Strong winds and high tides may cause coastal flooding in some lowlands Monday, and more rain could push the Skokomish River back into flood. Rain eases Monday night, and Tuesday brings a break. A weak system may bring rain midweek, but forecasters are less sure of the details later in the week, when this system weakens and splits apart and a drier spell takes hold.",
-  "changes": "The 10:30 AM discussion added flood watches for the Olympic Peninsula, the Chehalis River valley, Olympia and southern Puget Sound, and more, and it widened the coastal flood advisory. It also said the system will weaken and split apart later in the week, with a drier spell following, and that the midweek forecast is less certain.",
-  "signature": "24ca2eb0a94d0298",
+  "headline": "Wet, windy storm peaks Monday; drier weather likely later in the week.",
+  "summary": "A weak area of high pressure brings a short break from rain today. Behind it, a line of Pacific storms takes shape. The first low moves offshore, then comes ashore Monday and weakens toward British Columbia. Sunday brings light rain. Monday is the main event, with the heaviest rain and gusts in the 50s along the coast and northwest interior. Mountain snow is expected in the passes, and Monday's high tide raises the risk of coastal flooding in some lowlands. Rivers on the Olympic Peninsula, including the Skokomish, may flood again. Forecasters are still unsure of the storm's exact track and strength. Later in the week, the storm track shifts south toward California, leaving western Washington mostly drier, with a weak midweek system possible.",
+  "changes": "The later discussion now expects the storm to come ashore Monday and weaken, and it says the main forecast models are agreeing more closely. It also shifts the late-week outlook toward drier weather, with the storm track moving south toward California.",
+  "signature": "3128a098ed9c383a",
   "discussions": [
     "AFDSEW_202611281102",
-    "AFDSEW_202611281830"
+    "AFDSEW_202611281830",
+    "AFDSEW_202611282337"
   ]
 }

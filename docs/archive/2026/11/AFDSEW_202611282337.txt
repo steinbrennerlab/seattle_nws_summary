@@ -1,0 +1,146 @@
+FXUS66 KSEW 282337
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+337 PM PST Sat Nov 28 2026
+
+.SYNOPSIS...
+A brief break in precipitation today with a weak ridge over the
+Pacific Northwest. An active weather pattern resumes early next
+week. Drier conditions are favored for the second part of the
+week.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH MONDAY NIGHT/...
+Latest satellite imagery shows the fog from this morning has
+scattered out and high clouds have started to stream into
+Western Washington. Cloud cover will only continue to increase,
+with overcast conditions likely by late this afternoon ahead of
+the next system. A brief break in precipitation with an upper
+level ridge over Western Washington today. The ridge axis will
+push east of the area tonight. 
+
+A low pressure system spinning offshore will slowly track
+northeast, then shift inland on Monday bringing precipitation
+and wind to the region. Rain on Sunday will be mostly light. 
+The heaviest precipitation will fall throughout the day on 
+Monday. Snow is expected in the mountains as well. Snow levels 
+in the Cascades will range between 3700-5000 feet, with lowest 
+snow levels in the northern Cascades. Latest NBM guidance 
+suggests between 2-5 inches possible in the passes and higher 
+amounts in higher elevations. As for rainfall, the lowland are 
+looking at QPF around 1.00-1.25 inches, and 1.00-2.00 inches 
+along the coast. There still remains some uncertainty in the
+exact track of the low, but the latest GFS and ECMWF solutions 
+are starting to align better, with both models hinting at a 980
+mb low making landfall around Grays Harbor County and weakening 
+as it pushes inland towards British Columbia. NBM mean gusts are
+in the 30s and 40s MPH with high- end gusts reaching the 50s 
+along the coast and Northwest Interior. And with lower pressure,
+stronger winds, and rain, there's another threat of coastal 
+flooding in the interior around Monday's high tide. This system 
+weakens and shifts north into B.C. Monday night with rain and 
+wind easing over western WA. 
+
+The Coastal Flood Watch has been upgraded to a Coastal Flood
+Advisory for Sunday's high tide (San Juans) for minor to 
+moderate flooding impacts. 
+
+29
+
+&&
+
+.LONG TERM /TUESDAY THROUGH SATURDAY/...
+Generally drier conditions with weak high pressure on Tuesday 
+and early Wednesday. However, coastal flooding in the interior
+still remains a threat due to high astronomical tides. A weak, 
+splitting, system will break up over the region Wednesday and 
+Thursday for a chance of rain. The storm track shifts south into
+California late in the week, keeping Western Washington drier. 
+
+29
+
+&&
+
+.AVIATION...
+Widespread VFR this afternoon with scattered low and high 
+clouds. Cloud cover will continue to increase this afternoon 
+into tonight, for generally VFR conditions. Rain activity will
+increase Sunday morning, becoming widespread by the afternoon
+and will continue throughout the day. Ceilings will gradually 
+lower throughout Sunday morning, with widespread MVFR expected 
+by 20Z. Reductions in visibility to 4SM possible in the heavier
+bands of precipitation. 
+
+KSEA...VFR expected to prevail into Sunday morning with
+increasing cloud cover. Rain showers will start moving in Sunday
+morning and will become steadier by the afternoon. Ceilings will
+also decrease late Sunday morning, with MVFR ceilings after 
+20Z-23Z. NE winds 8-10 kt today will decrease slightly tonight 
+to 5-7 kt. 
+
+&&
+
+.MARINE...
+Winds have begun shifting offshore ahead of the next 
+low pressure system that will move through the area waters Sunday 
+into Monday. Winds then shift southeast Sunday night. Small Craft 
+Advisories are up for the central Strait of Juan de Fuca this 
+evening, with another out for the coastal waters beginning Sunday 
+afternoon for a combination of wind and seas. The winds will be the 
+primary hazard from Sunday afternoon through early Monday morning, 
+with the seas rising thereafter. 
+
+A strengthening weather system moves northwards across the Northeast 
+Pacific Sunday and into the Coastal Waters on Monday. Uncertainty 
+continues in regards to the exact track and strength of this weather 
+system, but more models suggest it making landfall along the 
+Washington coast, increasing the confidence in the wind forecast. At 
+this time, south winds are expected to peak on Monday. Probabilities 
+show 60-80% chance for gale force wind gusts over the Coastal Waters 
+on Monday, with probabilities of 25-35% for the interior waters. 
+Winds begin to ease on Tuesday, but remain elevated at times through 
+the week as additional weather systems are possible. 
+
+Seas generally 5 to 8 feet Sunday, then increasing with the next 
+system on Monday, ranging 12 to 15 feet. 21
+
+&&
+
+.HYDROLOGY...
+Another system bringing 2 to 3 more inches to the 
+Olympic basin late Sunday into Monday will bring the river back into 
+at least minor flooding. A flood watch has been issued for Mason 
+county for this additional rainfall and flooding threat. No other 
+area rivers are expected to flood. 
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory from 7 AM to noon PST Sunday for San 
+     Juan County.
+
+     Coastal Flood Watch from Monday morning through Monday 
+     afternoon for City of Seattle-Downtown Everett / 
+     Marysville Area-Eastern Kitsap County-Lowlands of Pierce 
+     and Southern King Counties-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-San Juan County-Shoreline / Lynnwood / 
+     South Everett Area.
+
+     Flood Watch from Sunday evening through Tuesday afternoon for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+PZ...Small Craft Advisory from 7 PM this evening to 4 AM PST Monday 
+     for Central U.S. Waters Strait Of Juan De Fuca.
+
+&&
+
+$$
