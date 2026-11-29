@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202611290434",
+  "issued": "2026-11-29T04:34:00+00:00",
+  "headline": "Wet, windy Monday with heavy rain, mountain snow, and coastal flood risk; drier later.",
+  "summary": "A brief break from rain today, as a ridge of high pressure moves east of the Cascades. A low-pressure system spinning off the coast will move northeast and then inland, bringing the next round of wet and windy weather from Sunday into Monday. Forecasters expect the storm to track toward the Grays Harbor area and weaken as it moves north into British Columbia.\n\nSunday brings mostly light rain and gusty winds, with rain becoming steadier by afternoon. Monday is the main event: heavy rain, around an inch in the lowlands and more on the coast, and snow in the passes. Gusts reach the 50s on the coast and northwest interior. Higher tides and low pressure raise the risk of coastal flooding, especially Monday. Drier weather returns Tuesday, with only a weak system midweek and drier conditions into the weekend.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly dry and cool, with clouds increasing and showers arriving by morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Light rain builds through the day, with gusty offshore winds and a coastal flood advisory for San Juan County in the morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The strongest system brings the heaviest rain, mountain snow, strong winds, and a coastal flood watch for the Seattle area.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday through Wednesday",
+      "what": "Drier weather under weak high pressure, though high tides keep the flood threat alive in inland areas.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late in the week",
+      "what": "A weak, splitting system may bring a chance of rain midweek, then the storm track shifts south to California and keeps western Washington drier.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the wet, windy Monday, since the models are starting to agree on the storm's track, but the exact path of the low still carries some uncertainty. The midweek and late-week forecast is less certain because the midweek system is weak and expected to break up.",
+  "hazards": [
+    "Coastal Flood Advisory for San Juan County, Sunday morning (minor to moderate flooding).",
+    "Coastal Flood Watch for the Seattle area, Everett, Eastern Kitsap, Pierce and southern King County lowlands, Skagit and Whatcom lowlands, and San Juan County, Monday.",
+    "Flood Watch from Sunday evening through Tuesday afternoon for the Olympic foothills, Chehalis River valley, Olympia and southern Puget Sound, Hood Canal, and parts of the southwest coast; a separate flood watch covers Mason County.",
+    "Gale Watch for the southern coastal waters, Monday.",
+    "Small Craft Advisories for coastal and Strait of Juan de Fuca waters, Sunday into Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure high in the atmosphere, usually bringing dry, settled weather at the surface."
+    },
+    {
+      "term": "Surface low",
+      "definition": "An area of low air pressure at ground or sea level, which typically brings clouds, wind, and rain as it moves."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the predicted amount of rain or melted snow over a set period."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "NBM",
+      "definition": "The National Blend of Models, a combined forecast built from several computer models to give a single best estimate."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The predictable rise and fall of tides caused by the positions of the Moon and Sun, which can be unusually high at certain times of the month."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Monday is expected to be the most impactful day for flooding in the inland water zones.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "with Monday being the most impactful through the inland water zones",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "The exact track of Monday's low is still uncertain, even though the models are starting to agree.",
+      "about": "Monday",
+      "stance": "uncertain",
+      "quote": "There still remains some uncertainty in the exact track of the low",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "Coastal flooding in the interior is expected to remain a threat into Tuesday because of high astronomical tides.",
+      "about": "Tuesday",
+      "stance": "expected",
+      "quote": "coastal flooding in the interior still remains a threat due to high astronomical tides",
+      "source": "long_term",
+      "signer": "29"
+    }
+  ]
+}

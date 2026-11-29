@@ -1,12 +1,13 @@
 {
   "date": "2026-11-28",
-  "headline": "Wet, windy storm peaks Monday; drier weather likely later in the week.",
-  "summary": "A weak area of high pressure brings a short break from rain today. Behind it, a line of Pacific storms takes shape. The first low moves offshore, then comes ashore Monday and weakens toward British Columbia. Sunday brings light rain. Monday is the main event, with the heaviest rain and gusts in the 50s along the coast and northwest interior. Mountain snow is expected in the passes, and Monday's high tide raises the risk of coastal flooding in some lowlands. Rivers on the Olympic Peninsula, including the Skokomish, may flood again. Forecasters are still unsure of the storm's exact track and strength. Later in the week, the storm track shifts south toward California, leaving western Washington mostly drier, with a weak midweek system possible.",
-  "changes": "The later discussion now expects the storm to come ashore Monday and weaken, and it says the main forecast models are agreeing more closely. It also shifts the late-week outlook toward drier weather, with the storm track moving south toward California.",
-  "signature": "3128a098ed9c383a",
+  "headline": "Brief break today, then a wet, windy storm peaks Monday; drier later in the week.",
+  "summary": "A weak ridge of high pressure brings western Washington a brief break from rain today. Behind it, Pacific storms are lining up. The first tracks offshore Sunday, bringing light rain, then comes ashore Monday as the main event. Expect heavy rain, gusts into the 50s on the coast and northwest interior, and snow in the passes. High tides and strong winds raise the risk of coastal flooding, and Olympic Peninsula rivers may flood again. The storm weakens as it moves north into British Columbia, and drier weather returns Tuesday. Forecasters are fairly confident in a wet, windy Monday, but the exact track and strength remain uncertain. Later, the storm track shifts south toward California, leaving only a weak midweek system.",
+  "changes": "Later discussions grew more confident about a wet, windy Monday as the GFS and ECMWF models began to agree on the storm's track. The outlook for later in the week also settled on drier weather, with only a weak midweek system.",
+  "signature": "5e12c422a685f7b0",
   "discussions": [
     "AFDSEW_202611281102",
     "AFDSEW_202611281830",
-    "AFDSEW_202611282337"
+    "AFDSEW_202611282337",
+    "AFDSEW_202611290434"
   ]
 }

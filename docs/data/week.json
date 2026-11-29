@@ -1,26 +1,26 @@
 {
-  "start": "2026-11-21",
-  "end": "2026-11-27",
-  "headline": "A stalled offshore low opened a stormy week that peaked Thursday, with a brief weekend break.",
-  "summary": "Forecasters began the week saying a cold low aloft would stall offshore, partly blocked by high pressure to the north, and then merge into a broad dip in the Pacific jet stream. That would turn the pattern wet, windy and active, and this call held all week. The main change was timing. Coastal flooding concern moved up to Monday's high tide, then Tuesday, and the peak of the whole storm series settled on late Wednesday into Thursday. The strongest winds and heaviest rain were expected then. Some of the year's highest tides lined up with the storms, which kept coastal flooding the biggest worry. Snow levels stayed high, so rain fell at most elevations, but the North Cascades were expected to get heavy snow.\n\nOnce the strong storm wound down, attention turned to the weekend. A brief ridge of high pressure aloft was first floated as a break on Friday, then moved to the weekend, and by Wednesday the models agreed on it. It looks like light rain Friday, then a mostly quiet Saturday. The next change came Thursday, when forecasters dropped an earlier idea of a strong offshore storm on Sunday night. By Friday they were again watching a low that could bring strong winds Sunday night into Monday. They can't say how strong the winds will be because the models disagree on its track. High tides keep coastal flooding a concern into next week. Forecasters expect the storm track to shift south later in the week, which would mean somewhat quieter weather here.",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "headline": "A stormy Pacific pattern peaked Thursday, dipped over the weekend, then returned Monday before drying out.",
+  "summary": "Forecasters started the week expecting a slow-moving low offshore to send a string of storm fronts into western Washington. They were confident about the wind, rain, and coastal flooding risk, and they sharpened the timing as the week went on. Coastal flooding was first expected to peak Tuesday, but the peak moved to Thursday as a strong storm, some of the year's highest tides, and a fast jet stream lined up. Mountain snow was a concern in the North Cascades, but the snow line stayed high, so most places got rain. Expected coastal gusts rose slightly, to around 60 mph. The weekend break stayed in the outlook, but forecasters doubted it early on. By Wednesday the models agreed on it.\n\nThe bigger uncertainty was the next storm. A possible strong offshore storm for Sunday night was dropped on Thursday. Attention then turned to a low around Monday, and the models disagreed on whether it would weaken into British Columbia or bring a deep storm toward western Washington. By Saturday the main models agreed on a wet, windy Monday. By Sunday forecasters expected strong gusts Monday evening around Seattle, high-tide flooding along the coast, and renewed river flooding on the Olympic Peninsula. The outlook then turned calmer. Tuesday brings Cascade showers and a brief break Wednesday. A system passing to the south on Thursday is uncertain, and Friday and Saturday look drier.",
   "turning_points": [
     {
-      "date": "Sun Nov 22",
-      "what": "The coastal flooding concern moved up to Monday morning's high tide, and a coastal flood warning was issued for the Grays Harbor coast."
-    },
-    {
       "date": "Tue Nov 24",
-      "what": "The peak of the stormy stretch was set for Thursday, and a Winter Storm Watch was added for the North Cascades."
+      "what": "The storm peak moved to Thursday. A Winter Storm Watch was added for the North Cascades, and forecasters grew more worried about coastal flooding."
     },
     {
       "date": "Wed Nov 25",
-      "what": "Forecasters raised the expected peak coastal gusts to around 60 mph, and the models came to agree on a brief weekend break."
+      "what": "Forecasters raised the expected outer-coast gusts to about 60 mph. The models came to agree on a brief dry weekend."
     },
     {
       "date": "Thu Nov 26",
-      "what": "The possible strong offshore storm for Sunday night was dropped, and attention shifted to a Monday system whose track was uncertain."
+      "what": "The possible strong Sunday-night storm was dropped, and attention turned to a Monday low whose track the models disagreed on."
+    },
+    {
+      "date": "Sat Nov 28",
+      "what": "The main models agreed on a wet, windy Monday. The outlook for later in the week settled on drier weather."
     }
   ],
-  "signature": "afd3db138391b005",
-  "written": "2026-11-27"
+  "signature": "326890065a4dd7a7",
+  "written": "2026-11-29"
 }
