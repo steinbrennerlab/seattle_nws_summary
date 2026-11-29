@@ -1,0 +1,177 @@
+FXUS66 KSEW 291755
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+955 AM PST Sun Nov 29 2026
+
+.SYNOPSIS...
+A Pacific storm system will approach the area today
+then track inland on Monday for more rain and windy weather.
+Coastal flooding remains a threat during high tide through early
+this week. Weak high pressure will bring a break in the weather
+on Wednesday. Thursday will see a chance of rain as low pressure
+moves to our south. Drier weather is forecast into the weekend.  
+
+&&
+
+.SHORT TERM /TODAY THROUGH TUESDAY/...
+Latest radar imagery shows scattered rain showers continue to 
+move into the area this morning, becoming more widespread later 
+this afternoon. Otherwise, no major updates to the forecast this
+morning. Refer to updated aviation and hydrology sections.
+
+The next Pacific storm system will spin offshore today with a 
+warm front spreading rain inland from S to N during the day. 
+High astronomical tides will lead to minor coastal flooding in 
+the interior waters during high tide this morning. The predicted
+gauge levels are higher around the San Juans with moderate 
+flooding possible. 
+
+Low pressure will shift inland on Monday for a wet and rainy
+day, with more potential for coastal flooding. The coast will 
+see 1-2" of rain with up to 1" in the interior from this system.
+Additional rainfall in the Olympics will keep the Skokomish 
+River running high with renewed flooding possible. With lower
+pressure, coastal flooding is possible with inundation 2.5 to 
+3' above ground level, leading to moderate to major flooding 
+around high tide - a Coastal Flood Watch is in effect. This 
+system will bring windy conditions too with NBM mean gusts 
+mostly in the 30s. Seattle metro will see peak winds during the
+evening hours. The probability of stronger gusts (45 mph and 
+greater) are mostly south of the CWA. This system will exit 
+north Monday night with rain and wind easing (except for the 
+strait which will see a westerly push). 
+
+Tuesday's showers will be mainly focused over the Cascades with
+weak troughing and onshore flow. Snow levels will lower from
+around 4000 ft to 3000-3500 ft with a few inches of snow in the
+central and northern Cascades. 33
+
+&&
+
+.LONG TERM /TUESDAY NIGHT THROUGH SATURDAY/...
+Weak high pressure nudges inland on Wednesday for a brief break
+in the weather. There is a chance of rain on Thursday as a 
+system offshore tracks to our south (with light rain clipping 
+western WA). Friday and Saturday look mainly dry with low 
+pressure and troughing remaining to our south. Temperatures will
+track close to average throughout. 33
+
+&&
+
+.AVIATION...
+Rain showers are moving north through Puget Sound this morning, with 
+widespread cloud cover across the state. Winds have begun going
+northerly to northeasterly ahead of the system arriving 
+overnight and into Monday. Clouds have kept cigs VFR for much of
+W WA this morning. As rain becomes more widespread this 
+afternoon, cigs will lower to favor more widespread MVFR 
+conditions in the typically lower terminals such as PWT, OLM and
+PAE. Offshore winds will begin increasing tomorrow morning, 
+with a quick turn to south/southeasterly around 21Z.
+
+KSEA...VFR conditions in place and expected to remain for much of 
+the TAF period. While cigs should stay there even through the more 
+consistent rainfall of this afternoon, cigs will lower during this 
+time. It is only after conditions become more showery that the lower 
+level moisture and next incoming system will result in MVFR 
+conditions this evening and for the remainder of the TAF period. 
+Surface winds are northeasterly at 6-8 kts this morning, and will 
+continue out of the ENE through tomorrow morning. Speeds will come 
+up more appreciably between 06Z-12Z, but expect a quick turn to 
+elevated southerly winds around 21-22Z tomorrow. 
+
+21
+
+&&
+
+.MARINE...
+Offshore winds ahead of the next low pressure system that will 
+move through the area waters today into Monday. Expect 
+predominantly easterly winds to bring low- end advisory gusts 
+through places like the western Strait of Juan de Fuca and the 
+southern coastal waters west of Grays Harbor. Winds then shift 
+southeast Sunday night. Seas will be particularly choppy with 
+the short period contribution from the offshore winds meeting 
+the building west swell into the waters tonight through early 
+Monday.
+
+A strengthening low moves across the northeastern Pacific on Monday, 
+moving into to the coastal waters by early Monday. The strongest 
+winds are expected through the day Monday with around a 40% 
+chance for gusts to reach gale speeds across the southern 
+coastal waters. Relegating these speeds to gusts does introduce 
+a degree of uncertainty and as such, the gale watch remains in 
+place. It is the hope that should models up expected sustained 
+winds into this range, then an upgrade would be warranted. Along
+with the stronger winds, expect seas to build to 12-15 ft over 
+the coastal waters with this system. Elsewhere, winds will be 
+dependent on the track of the low, but models seem to be in good
+agreement that SCA level winds will impact most waters at some 
+point Monday and into Monday night.
+
+Seas 4 to 6 feet gradually increasing through the day, reaching 8 to 
+12 feet by Monday morning. Seas expected to peak at 11 to 14 feet 
+early Tuesday, easing to 6 to 8 feet by midweek. Wave seem poised to 
+return to SCA levels by the end of the week.
+
+Cullen/18
+
+&&
+
+.HYDROLOGY...
+A period of heavy rainfall over the Olympics tonight 
+into Monday will keep the Skokomish River running high, with renewed 
+river flooding potential Monday afternoon into the evening. Minor 
+flooding is possible. No other area rivers are expected to flood.
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Warning until noon PST today for San Juan County.
+
+     Coastal Flood Watch from Monday morning through Monday 
+     afternoon for City of Seattle-Downtown Everett / 
+     Marysville Area-Eastern Kitsap County-Island County-
+     Lowlands of Pierce and Southern King Counties-Lowlands of 
+     Western Skagit and Northwestern Snohomish Counties-
+     Lowlands of Western Whatcom County-San Juan County-
+     Shoreline / Lynnwood / South Everett Area.
+
+     Coastal Flood Advisory until noon PST today for City of 
+     Seattle-Downtown Everett / Marysville Area-Eastern Kitsap 
+     County-Island County-Lowlands of Pierce and Southern King 
+     Counties-Lowlands of Western Skagit and Northwestern 
+     Snohomish Counties-Lowlands of Western Whatcom County-
+     Shoreline / Lynnwood / South Everett Area.
+
+     Flood Watch from this evening through Tuesday afternoon for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+PZ...Small Craft Advisory until 4 AM PST Monday for Central U.S. 
+     Waters Strait Of Juan De Fuca-West Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 1 PM this afternoon to 10 AM PST 
+     Monday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From Cape Flattery To 
+     James Island Out 10 Nm-Coastal Waters From James Island 
+     To Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+     Gale Watch from Monday morning through late Monday night for 
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm.
+
+&&
+
+$$

@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202611291755",
+  "issued": "2026-11-29T17:55:00+00:00",
+  "headline": "Wet, windy Monday with coastal flooding risk; drier weather returns later this week.",
+  "summary": "A Pacific storm system moves toward the region today, then tracks inland on Monday, bringing a wet and windy spell. Weak high pressure brings a brief break on Wednesday. A system passing to our south brings only a chance of light rain on Thursday, and drier, near-average weather is expected into the weekend.\n\nRain spreads across western Washington today and becomes widespread by Monday, with a couple of inches possible on the coast and up to an inch inland. Winds pick up Monday, peaking in the Seattle area in the evening. High tides may flood some shorelines Monday, and the Skokomish River may flood again in the Olympics. Showers linger over the Cascades Tuesday, where snow falls on higher passes.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain spreads north through the area and becomes more widespread this afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A storm moves inland for a wet, windy day, with the strongest winds in the evening and the highest coastal flood risk at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Showers mostly stay over the Cascades, where snow falls on higher passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break in the weather as weak high pressure moves in.",
+      "source": "long_term"
+    },
+    {
+      "when": "Thursday through Saturday",
+      "what": "A chance of light rain Thursday, then mainly dry Friday and Saturday with near-average temperatures.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about Monday's storm, its winds, and the coastal flooding risk, but less sure about the strongest gusts over the coastal waters, which may or may not reach gale strength. Thursday's rain is uncertain because the system is expected to pass to the south, with only light rain reaching western Washington.",
+  "hazards": [
+    "Coastal Flood Warning for San Juan County until noon today",
+    "Coastal Flood Advisory until noon today for much of the Seattle area, Everett, Kitsap, Pierce and King lowlands, and northern Puget Sound",
+    "Coastal Flood Watch Monday morning through Monday afternoon for much of the Seattle area and northern Puget Sound lowlands, with moderate to major flooding possible at high tide",
+    "Flood Watch from tonight through Tuesday afternoon for the Olympics, foothills, Hood Canal, Olympia and southern Puget Sound, and the Chehalis Valley",
+    "Small Craft Advisory for Strait of Juan de Fuca and coastal waters, with a Small Craft Advisory on the coastal waters from this afternoon to Monday morning",
+    "Gale Watch for southern coastal waters from Monday morning through late Monday night"
+  ],
+  "glossary": [
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass pushing into cooler air, usually bringing steady rain that spreads from south to north."
+    },
+    {
+      "term": "Troughing",
+      "definition": "An elongated area of low air pressure in the upper atmosphere that often brings unsettled, showery weather."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which often bring clouds, rain, and cooler air to the coast and mountains."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Gale Watch",
+      "definition": "A marine alert that gale-force winds (roughly 34 knots or more) are possible within the next day or two over the listed waters."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding is possible during Monday's high tide, with water reaching about 2.5 to 3 feet above ground.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "With lower pressure, coastal flooding is possible with inundation 2.5 to 3' above ground level",
+      "source": "short_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Gale-force gusts over the southern coastal waters are uncertain, so the forecasters may upgrade the warning if sustained winds reach gale strength.",
+      "about": "Monday",
+      "stance": "uncertain",
+      "quote": "Relegating these speeds to gusts does introduce a degree of uncertainty",
+      "source": "marine",
+      "signer": "Cullen"
+    },
+    {
+      "claim": "Light rain may reach western Washington on Thursday as a system passes to the south.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "There is a chance of rain on Thursday",
+      "source": "long_term",
+      "signer": "33"
+    }
+  ]
+}

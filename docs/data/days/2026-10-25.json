@@ -1,12 +1,10 @@
 {
   "date": "2026-10-25",
-  "headline": "Showers Monday, then a midweek front brings lowland rain and first notable Cascade snow.",
-  "summary": "A weakening low-pressure system off the coast drifts south into Oregon by Monday afternoon, bringing on-and-off showers and highs in the 50s to western Washington through Monday. Tuesday stays unsettled with a few Cascade showers. A cold front from British Columbia then crosses the region Tuesday night into Wednesday, bringing more rain, breezy winds at times, and colder air. Snow levels drop to around 3,500 to 4,500 feet in the heaviest rain, so higher Cascade passes could see the season's first notable snow. Unsettled weather lingers into late week. By the weekend, the storm track shifts farther south, reducing rain chances and bringing cooler mornings with possible frost. Forecasters are fairly sure of the weekend shift, but the mountain snow forecast carries more uncertainty.",
-  "changes": "Since the morning, the midweek front's timing has been narrowed to Tuesday night into Wednesday, and snow levels are now expected to be somewhat higher than the morning's below 3,500 feet. The lowlands now look mostly like rain on Wednesday rather than widespread precipitation with valley freezing through Thursday, and the weekend cooling and drying has become the clearer later trend.",
-  "signature": "7c26b7915f00d933",
+  "headline": "Showers Monday, then a Tuesday night front brings lowland rain and first Cascade snow.",
+  "summary": "A storm system drifting south off the coast will weaken as it moves into northwest Oregon by Monday afternoon. Until then, western Washington gets periodic showers, with steadier rain at times over the Cascades and coast, and highs in the 50s. Tuesday stays unsettled. A cold front from British Columbia moves through Tuesday night into Wednesday, bringing more rain, breezy winds, and colder air. The snow level, the elevation where snow starts falling, drops to a few thousand feet during the heaviest rain, so higher Cascade passes could see their first notable snow of the season. Forecasters are unsure how much will fall and have not yet decided whether a winter weather alert is needed. Lowlands mostly get rain Wednesday. Conditions stay unsettled into late week, then turn drier and cooler by the weekend as the storm track shifts farther south, with possible frost or freeze in the mornings.",
+  "changes": "",
+  "signature": "4c8772c28988e840",
   "discussions": [
-    "AFDSEW_202610251625",
-    "AFDSEW_202610252142",
     "AFDSEW_202610260322"
   ]
 }
