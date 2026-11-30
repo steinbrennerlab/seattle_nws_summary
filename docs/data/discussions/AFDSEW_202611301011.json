@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202611301011",
+  "issued": "2026-11-30T10:11:00+00:00",
+  "headline": "Wet, windy Monday, then a brief break Wednesday and drier weather after.",
+  "summary": "A deep low pressure system is moving from the Pacific onto the coast and then inland today, bringing rain and wind. Behind it, weak high pressure briefly builds in on Wednesday. Another Pacific storm then passes mostly to our south on Thursday and Friday, giving us only a chance of rain. High pressure returns for the weekend, bringing mostly dry, cooler weather.\n\nToday's rain could reach an inch or two along the coast and somewhat less inland, with gusts near 40 to 50 mph around Puget Sound. Wind and rain ease tonight. Coastal flooding is a concern during high tides, and heavy rain may push the Skokomish River toward flooding. Tuesday brings showers mostly in the Cascades, with a few inches of snow there. Wednesday is a brief break, with highs near 50.",
+  "timeline": [
+    {
+      "when": "Monday",
+      "what": "Rain and gusty winds arrive, with the strongest gusts near Puget Sound during the afternoon and evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Wind and rain ease, and showers stay mostly in the Cascades, where a few inches of snow are possible.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break in the weather with cooler mornings in the 30s and highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday and Friday",
+      "what": "A Pacific storm passes mostly to the south, with only a chance of rain for western Washington.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late Friday into the weekend",
+      "what": "High pressure returns for mostly dry weather, with lows in the 30s and highs in the 40s.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters sound most confident about today's wind and rain and the Wednesday break. Thursday and Friday carry only a chance of rain because the storm is expected to mostly pass to the south, and forecasters say weak systems may still clip the region, so the late-week details are less certain.",
+  "hazards": [
+    "Coastal flood warning for much of the Puget Sound shoreline until early this afternoon, timed with high tide.",
+    "Wind advisory this afternoon and evening for Seattle, the Eastside, and much of Pierce, Kitsap, and Snohomish counties, with gusts up to 40 to 50 mph.",
+    "Flood watch through Tuesday afternoon for the Olympics, the southern Olympic Peninsula, the Chehalis valley, southern Puget Sound, and Hood Canal, where the Skokomish River could flood.",
+    "Coastal flood advisory for the eastern Strait of Juan de Fuca and Port Townsend area this morning and afternoon.",
+    "Small craft advisories for area waters through Tuesday morning."
+  ],
+  "glossary": [
+    {
+      "term": "Low pressure system",
+      "definition": "An area of low air pressure that usually brings clouds, rain, and wind as air rises and swirls around its center."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which tends to bring moisture and clouds inland."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing a stripe of extra showers or snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass that slides over colder air, often bringing steady rain or snow."
+    },
+    {
+      "term": "Astronomical high tide",
+      "definition": "The highest tide that results from the position of the sun and moon, without storm surge added."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Another storm may bring a chance of rain to western Washington late in the week, mostly passing to the south.",
+      "about": "Thursday and Friday",
+      "stance": "possible",
+      "quote": "will track to our SW and S on Thursday and Friday with a chance of rain over western WA",
+      "source": "long_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Heavy rain in the Olympics could push the Skokomish River into flood.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "will keep the Skokomish River running high with possible flooding",
+      "source": "short_term",
+      "signer": "33"
+    }
+  ]
+}
