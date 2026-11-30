@@ -1,9 +1,9 @@
 {
-  "last_check": "2026-11-30T16:12:31+00:00",
+  "last_check": "2026-11-30T16:55:56+00:00",
   "ok": true,
-  "new_discussions": 1,
+  "new_discussions": 0,
   "summaries_enabled": true,
   "summary_errors": 0,
-  "summaries_done": 140,
-  "summaries_total": 140
+  "summaries_done": 139,
+  "summaries_total": 139
 }

@@ -1,11 +1,10 @@
 {
   "date": "2026-10-26",
-  "headline": "Showers, then steadier rain and the season's first widespread Cascade snow Tuesday night into Wednesday.",
-  "summary": "A broad dip in the jet stream, called a trough, is parked over the Pacific Northwest and keeps the weather unsettled. Showers come and go through Tuesday, with highs in the mid to upper 50s. A front from British Columbia brings steadier rain to the lowlands, mainly Tuesday night, plus gusty southwest winds around Seattle and Tacoma. The bigger story is the season's first widespread mountain snow for the Cascades and Olympics, with the higher passes getting several inches. Wednesday is cooler with showers. A low aloft then lingers through at least Friday, keeping showers and some mountain snow going. Drying and colder weather are expected over the weekend, with possible frost and freezes, though the timing is uncertain.",
-  "changes": "The morning forecast expected an offshore low to deepen and bring drying by Thursday, but the afternoon and evening discussions instead kept an upper low over western Washington through at least Friday. The evening update also added pass-by-pass snow estimates and a Winter Weather Advisory for the Cascades.",
-  "signature": "39c3b43420806d65",
+  "headline": "Showers Tuesday, then steadier rain and first widespread Cascade snow Tuesday night into Wednesday.",
+  "summary": "A weather system moved inland over Oregon this afternoon, and a broad dip in the jet stream (a trough) keeps western Washington unsettled. Showers continue into Tuesday, with highs in the mid to upper 50s. A front from British Columbia brings steadier rain Tuesday night and breezy southwest winds around Seattle and Tacoma. The bigger story is the mountains: the first widespread snow of the season for the Cascades and Olympics, with snow levels dropping Wednesday, so higher passes get snow. Wednesday is cooler. A low aloft then lingers through at least Friday, keeping showers and light mountain snow going. Into the weekend, a slow drying trend and cooler temperatures are expected, with a possible frost and freeze threat still being monitored.",
+  "changes": "The later update added estimated snow totals for the passes, with the most expected at White Pass and Paradise and less near Snoqualmie Pass, where snow levels run a bit higher. It also explicitly flagged possible light mountain snow Thursday and Friday.",
+  "signature": "77ab1b8144c96203",
   "discussions": [
-    "AFDSEW_202610261626",
     "AFDSEW_202610262339",
     "AFDSEW_202610270325"
   ]
