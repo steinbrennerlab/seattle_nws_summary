@@ -1,11 +1,12 @@
 {
   "date": "2026-11-29",
-  "headline": "Wet, windy Monday with coastal flooding risk; drier weather returns later this week.",
-  "summary": "A Pacific storm is moving toward western Washington and will track inland Monday, bringing widespread rain and the day's strongest winds, which peak in the Seattle area in the evening. High tides could flood some shorelines, and the Skokomish River may flood again in the Olympics. Showers linger over the Cascades Tuesday, with snow on higher passes. A weak area of high pressure, meaning calmer, drier air, brings a brief break Wednesday. A system passing to the south offers only a chance of light rain Thursday, and drier, near-average weather is expected into the weekend. Forecasters are fairly confident about Monday's storm, but less sure about Thursday's rain because the system's track is uncertain.",
-  "changes": "The Monday flooding outlook became more serious, with a coastal flood watch now covering the morning and afternoon and moderate to major flooding possible at high tide, and coastal rain totals were nudged up. Thursday's rain chance was scaled back to only light rain, and the weekend now looks near-average rather than simply drier.",
-  "signature": "8d56f1003567f1ec",
+  "headline": "Wet, breezy Monday with coastal flooding risk; mostly dry later in the week.",
+  "summary": "A Pacific low pressure system is moving toward the coast and will push inland Monday, bringing a wet and breezy day. Models disagree on its exact path, and that path will decide where the strongest winds land, so Monday's wind strength remains uncertain. Expect about an inch of rain in the lowlands, more on the coast, and several inches of snow in the Cascades. High tides combined with the low raise a coastal flooding threat early Monday. Light rain lingers Tuesday as the system weakens over land. Later in the week, high pressure builds aloft over the Northwest by Wednesday, and the weaker systems that follow are expected to split toward California, so most of the region should stay drier, with a few showers possible.",
+  "changes": "The 2:27 AM discussion mentioned a chance of rain Thursday, and the 9:55 AM update narrowed it to light rain. The afternoon discussion dropped Thursday from the outlook, said the rest of the week should be mostly dry, and noted that models disagree on the storm's track, which leaves Monday's winds less certain.",
+  "signature": "24f2c41d4c579f2c",
   "discussions": [
     "AFDSEW_202611291027",
-    "AFDSEW_202611291755"
+    "AFDSEW_202611291755",
+    "AFDSEW_202611292349"
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "id": "AFDSEW_202611292349",
+  "issued": "2026-11-29T23:49:00+00:00",
+  "headline": "Wet, windy low pressure system Monday, then a drier stretch later this week.",
+  "summary": "A low pressure system spinning in the Pacific west of Oregon is moving toward the coast and will push inland Monday. Forecast models disagree on its exact path, and that path decides where the strongest winds end up. Later in the week the pattern shifts: a ridge of high pressure aloft builds over the Northwest on Wednesday, and the weaker systems that follow are expected to split off and head toward California, keeping most of the region drier.\n\nExpect clouds and rain today, then a wet, breezy to gusty Monday with about an inch of rain in the lowlands, more on the coast, and several inches of snow in the Cascades. High tides combined with low pressure create a coastal flooding threat early this week. The system weakens over land, leaving light rain Tuesday. Wednesday brings a brief break, and the rest of the week should be mostly dry, though weak systems could still bring some showers.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain showers and cloud cover spread across western Washington, and a flood watch takes effect at 10 PM.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Rain becomes widespread and breezy to gusty, with coastal flooding possible at high tide and snow in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "The weakening low leaves lingering light rain, and the winds ease.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday through Sunday",
+      "what": "Mostly drier weather, with weak systems that could still clip the region with some showers.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident that Monday will be wet and that drier weather follows, but the low's track is hard for models to pin down, so how strong Monday's winds get is uncertain.",
+  "hazards": [
+    "Coastal Flood Warning for Monday morning (7 AM to 1 PM) for Seattle, Everett, Kitsap, Island, San Juan, and northern and southern lowland areas, during high tide.",
+    "Flood Watch from 10 PM tonight through Tuesday afternoon for the Olympic foothills, the Olympia and southern Puget Sound area, Hood Canal, the middle Chehalis valley, and the Willapa and Black Hills.",
+    "Possible minor flooding on the Skokomish River in Mason County Monday night into Tuesday.",
+    "Small Craft Advisories for Puget Sound, the Strait, and coastal waters, with strong winds Monday into Tuesday."
+  ],
+  "glossary": [
+    {
+      "term": "Low pressure system",
+      "definition": "An area of lower air pressure that typically brings clouds, rain, and wind as air rises and swirls around its center."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A elongated area of high pressure high in the atmosphere that tends to bring drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Ensemble guidance",
+      "definition": "A set of many forecast model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the predicted amount of rain or melted snow over a set period."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The strength of Monday's wind depends heavily on exactly where the low travels.",
+      "about": "Monday",
+      "stance": "uncertain",
+      "quote": "exact values will be highly dependent on the low's trajectory",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "A ridge of high pressure is expected to build over the Northwest on Wednesday, with good model agreement.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "There is good agreement between ensemble guidance for an upper-level ridge forming over the Pacific Northwest on Wednesday.",
+      "source": "long_term",
+      "signer": "29"
+    },
+    {
+      "claim": "Weak systems splitting away to the south may still bring some showers to western Washington later in the week.",
+      "about": "second part of the week",
+      "stance": "possible",
+      "quote": "they may clip Western Washington for chances of precipitation",
+      "source": "long_term",
+      "signer": "29"
+    }
+  ]
+}

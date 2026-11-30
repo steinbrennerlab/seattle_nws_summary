@@ -1,0 +1,164 @@
+FXUS66 KSEW 292349
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+349 PM PST Sun Nov 29 2026
+
+.SYNOPSIS...
+A low pressure system offshore will approach the area today and
+move inland on Monday for wet and windy conditions. Coastal 
+flooding remains a threat during high tide through early this 
+week. A brief break in precipitation on Wednesday with weak high
+pressure over the area. Generally drier into the second part of
+the week, but weak systems may clip the region.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH TUESDAY NIGHT/...
+Latest satellite imagery shows a low pressure system spinning
+offshore due west of Oregon, bringing abundant cloud cover and 
+rain showers to Western Washington this afternoon. A difficult 
+forecast is in play as models repeatedly continue to struggle 
+with the exact track this low pressure system will take, which 
+will have an impact on the wind forecast. The latest GFS has the
+low tracking towards northwest Washington, which would pull 
+some of the stronger winds towards the interior as the low rides
+up along the coast. While the Canadian model has the low making
+landfall in Grays Harbor County, it also has stronger winds 
+making it into the interior. The European model has the low 
+making landfall in northwest Oregon, which would result in the 
+strongest winds primarily confined Oregon. Regardless to the 
+track the low does end up taking, breezy to gusty conditions 
+expected on Monday, but exact values will be highly dependent on
+the low's trajectory. As the low pressure system tracks inland,
+rain will become more widespread on Monday with the lowlands 
+receiving around 1.00-1.25 inches and the coast receiving 
+1.00-2.00 inches. Additionally, light snow accumulations of 
+2.00-6.00 inches expected for the Cascades. The low will weaken 
+pretty quickly as it pushes inland, with lingering light 
+precipitation on Tuesday. 
+
+While, background tides will slowly recede early this week, the
+combination of lower pressure and increased will result in 
+increased threat for widespread coastal flooding, including 
+moderate to major coastal flooding for the interior waters. 
+Coastal flooding not expected along the Pacific coast. 
+
+&&
+
+.LONG TERM /WEDNESDAY THROUGH SUNDAY/...
+Generally drier conditions going forward. There is good
+agreement between ensemble guidance for an upper-level ridge
+forming over the Pacific Northwest on Wednesday. Ensembles
+depict a general trend for the second part of the week of low
+pressure systems developing offshore, separating from the main-
+upper level flow and tracking towards California. This will 
+result in drier conditions, however as the weather systems 
+split and move south, they may clip Western Washington for 
+chances of precipitation. 
+
+29
+
+&&
+
+.AVIATION...
+Rain has become more widespread this afternoon as the low pressure 
+system continues to spin offshore. This will move closer to the 
+region overnight and move through tomorrow. Surface winds will be 
+picking up across western Washington late tonight into early Monday 
+morning, beginning as ENE, becoming SSW between 18-21Z. Sustained 
+surface winds will be between 10-15 kts, gusting upward of 25-30 kts 
+through tomorrow afternoon. This could introduce some threat for 
+LLWS tomorrow morning, and will be evaluated for potential use in 
+the TAFs in subsequent issuances. Ceilings remain largely VFR this 
+afternoon, except for IFR cigs having developed in the OLM area 
+where the rain has been the most consistent this afternoon. A 
+gradual drop for most into low end VFR to MVFR is expected 
+overnight, with visbys between 4-6SM with ongoing bands of -RA and 
+SHRA.
+
+KSEA...VFR cigs and northeasterly surface flow continues this 
+afternoon, with rain becoming more widespread and persistent over 
+the terminal. This will continue into this evening, with a 
+degradation down to MVFR cigs late tonight and into early Monday 
+morning. Expect some vis reductions at times. ENE winds are expected 
+to continue, increasing in speed after 12Z. The winds will turn 
+toward the SSE after 21Z, but could be as early as 19Z, at which 
+point sustained speeds will increase to between 10-15 kts with gusts 
+up to 25 kts. This could introduce some threat of LLWS tomorrow 
+morning, which will be evaluated in subsequent TAFs. 
+
+&&
+
+.MARINE...
+Offshore winds continue this afternoon as a low pressure system
+spins just to the southwest of area waters. Locally enhanced
+small craft winds expected through the gaps in terrain such as 
+Grays Harbor and the Strait of Juan de Fuca. Winds will shift
+towards the southeast tonight. 
+
+The low pressure system will move into the coastal waters early
+Monday, bringing elevated seas and winds to the coastal waters 
+and portions of the interior waters. The strongest winds will be
+over the coastal waters. There was not enough confidence to 
+upgrade the Gale Watch for the southern coastal waters due to 
+probabilities around 35-50% for winds greater than 34 kt. 
+Rather, high-end small craft winds are highly likely with 
+isolated gusts to 35 kt at times. Seas will also build to 10-14 
+feet by Monday afternoon, continuing into early Thursday. There 
+is still uncertainty with the exact track of the low pressure 
+system and winds over the interior waters. However,confidence is
+high for Puget Sound and the West and Central Strait to see 
+small craft winds. Winds ease Tuesday, but additional weak 
+systems may brush the waters throughout the week for the 
+potential for increased seas and winds. &&
+
+.HYDROLOGY...
+Another round of rainfall is ongoing across the area, 
+including the Olympics. While the forecast QPF has dropped slightly, 
+the flood watch for Mason county remains in effect as there is still 
+potential for the Skokomish River to reach minor flood tomorrow 
+night into Tuesday. This forecast will continue to be evaluated. At 
+this time, no other area rivers are forecast to flood. 
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Warning from 7 AM to 1 PM PST Monday for City of 
+     Seattle-Downtown Everett / Marysville Area-Eastern Kitsap 
+     County-Island County-Lowlands of Pierce and Southern King 
+     Counties-Lowlands of Western Skagit and Northwestern 
+     Snohomish Counties-Lowlands of Western Whatcom County-San 
+     Juan County-Shoreline / Lynnwood / South Everett Area.
+
+     Flood Watch from 10 PM PST this evening through Tuesday 
+     afternoon for Foothills of the Western and Southern 
+     Olympic Peninsula-Middle Chehalis River Valley-Olympia 
+     and Southern Puget Sound-Olympics-Southern Hood Canal-
+     Willapa and Black Hills.
+
+PZ...Small Craft Advisory from 7 AM Monday to 4 AM PST Tuesday for 
+     Grays Harbor Bar.
+
+     Small Craft Advisory until noon PST Monday for Central U.S. 
+     Waters Strait Of Juan De Fuca-West Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Small Craft Advisory from noon Monday to 4 AM PST Tuesday for 
+     Puget Sound and Hood Canal.
+
+     Small Craft Advisory until 4 AM PST Tuesday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$
