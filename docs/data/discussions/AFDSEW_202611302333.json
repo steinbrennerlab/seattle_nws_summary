@@ -1,0 +1,84 @@
+{
+  "id": "AFDSEW_202611302333",
+  "issued": "2026-11-30T23:33:00+00:00",
+  "headline": "Windy, rainy tonight; showers Tuesday, a brief dry spell Wednesday, calmer weather by the weekend.",
+  "summary": "A low-pressure system moving north past western Washington is driving strong south winds and rain through tonight. Weak troughing, a dip in the upper-level flow, keeps showers coming on Tuesday. Weak high pressure brings a short drier stretch on Wednesday before another system crosses on Thursday. Later, a ridge of high pressure aloft builds over the region for the weekend, bringing calmer weather.\n\nTonight's gusts could reach 45 to 50 mph, and a Wind Advisory runs until 10 PM. Tuesday brings off-and-on showers and a convergence zone over central Puget Sound, plus an inch or two of snow in the Cascade passes. Rain may pool along Sound shorelines at Tuesday's midday high tide. A flood warning is in effect for the Skokomish River, which is expected to crest today and then recede. Thursday brings more showers, and the weekend should be mostly quiet. Forecasters say the next week could turn stormy again.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Strong south winds gusting 45 to 50 mph and rain spread across western Washington, with a Wind Advisory in effect until 10 PM.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Off-and-on showers continue, a convergence zone sets up over central Puget Sound, and the Cascade passes pick up an inch or two of snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Weak high pressure brings slightly cooler temperatures and a brief dry spell under clouds, with rain returning to the coast later in the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A weather system crosses western Washington with another round of showers and snow levels around 3500 to 4000 feet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday through the weekend",
+      "what": "Drier conditions return as ridging moves over the region, and the weather should stay fairly benign.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "The wind, rain, and flooding threats through Tuesday are well established, but the outlook for next week is less certain because it relies on extended models that show only increasing potential for stormy weather.",
+  "hazards": [
+    "Wind Advisory until 10 PM tonight for much of western Washington, with gusts up to 45 to 50 mph.",
+    "Flood Warning for the Skokomish River near Potlatch, cresting this afternoon before receding.",
+    "Coastal Flood Advisory for Puget Sound shorelines around Tuesday's midday high tide.",
+    "Gale Warnings and Small Craft Advisories on area waters through Tuesday."
+  ],
+  "glossary": [
+    {
+      "term": "Low pressure system",
+      "definition": "An area of lower air pressure that tends to bring clouds, rain, and wind as air rises and swirls around its center."
+    },
+    {
+      "term": "Ridge (ridging)",
+      "definition": "An elongated area of high pressure aloft, usually bringing drier and calmer weather when it moves over a region."
+    },
+    {
+      "term": "Trough (troughing)",
+      "definition": "An elongated area of low pressure aloft, often linked to unsettled weather such as showers and clouds."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and enhance showers, often forming over Puget Sound."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Extended models",
+      "definition": "Computer forecast models that project the weather several days to a week or more ahead, so they are less precise than short-range models."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Drier weather is expected to return by Friday as high pressure moves in.",
+      "about": "Friday",
+      "stance": "expected",
+      "quote": "Drier conditions are on track to return by Friday",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Heavy rain, snow, and strong winds could return next week, though this depends on longer-range models.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "extended models show increasing potential for active weather returning next week that could bring heavy rain and snow alongside strong winds",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

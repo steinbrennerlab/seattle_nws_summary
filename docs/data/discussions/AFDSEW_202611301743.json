@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202611301743",
+  "issued": "2026-11-30T17:43:00+00:00",
+  "headline": "Wind and rain peak today; drier weather follows, with a weak chance of rain Thursday.",
+  "summary": "A low pressure system is moving inland from the Pacific today, bringing a wet, windy day and pushing the storm track north toward British Columbia. Weak high pressure brings a brief break on Wednesday, and a Pacific storm passes to the south late this week, mostly missing us except for a clip of its warm front. High pressure then returns for a mostly dry weekend.\n\nThe wind is the biggest concern, with gusts of 40 to 50 mph near Puget Sound and in Whatcom and Skagit counties this afternoon and evening. High tides combined with the low pressure keep coastal flooding possible, and the Skokomish River may flood from heavy rain in the Olympics. Tuesday brings showers mostly in the Cascades, with a few inches of snow there. Wednesday is drier and cooler, with highs near 50, and the weekend is mostly dry with highs in the 40s.",
+  "timeline": [
+    {
+      "when": "Today (Monday)",
+      "what": "Rain and gusty winds arrive, strongest near Puget Sound and in Whatcom and Skagit counties this afternoon and evening, easing late tonight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Showers mostly in the Cascades, with a few inches of snow there and snow levels dropping to around 3,500 to 4,000 feet.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break in the weather, with cooler mornings in the 30s and highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday and Friday",
+      "what": "A Pacific storm passes to the south, with a chance of rain across western Washington.",
+      "source": "long_term"
+    },
+    {
+      "when": "Weekend",
+      "what": "High pressure returns for mainly dry weather, with lows in the 30s and highs in the 40s.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most sure about today's wind, which they raised confidence in for the north end, while the Thursday and Friday rain is only a chance and the Skokomish flooding is described as possible.",
+  "hazards": [
+    "Wind Advisories for much of the Puget Sound lowlands and north end, mainly this afternoon and evening.",
+    "Coastal Flood Warning for Puget Sound and Hood Canal shorelines through early this afternoon, from high tides plus low pressure.",
+    "Flood Watch through Tuesday afternoon for the Olympics, their foothills, the middle Chehalis River valley, and the Olympia area.",
+    "Coastal Flood Advisory for the eastern Strait of Juan de Fuca near Port Townsend, through early this afternoon.",
+    "Small Craft Advisories for coastal, strait, and inland waters, through Tuesday morning."
+  ],
+  "glossary": [
+    {
+      "term": "Low pressure system",
+      "definition": "An area of lower air pressure that pulls in wind and usually brings clouds, rain, and stormy conditions as it moves."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing extra clouds and showers in a specific area."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which typically bring moist marine air and clouds to the coast and mountains."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass moving into a colder one, often bringing steady, light to moderate rain."
+    },
+    {
+      "term": "Small Craft Advisory",
+      "definition": "A marine warning that winds or waves may be hazardous for smaller boats, though not necessarily for large vessels."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong winds this afternoon and evening are more likely in the north end of the area.",
+      "about": "this afternoon and evening",
+      "stance": "expected",
+      "quote": "Confidence has increased over strong winds this afternoon and evening for western Whatcom and Skagit Counties",
+      "source": "short_term",
+      "signer": "33"
+    },
+    {
+      "claim": "The Skokomish River may flood from heavy rain in the Olympics.",
+      "about": "today",
+      "stance": "possible",
+      "quote": "Additional rainfall in the Olympics will keep the Skokomish River running high with possible flooding.",
+      "source": "short_term",
+      "signer": "33"
+    },
+    {
+      "claim": "The late-week storm may only brush western Washington with rain.",
+      "about": "Thursday and Friday",
+      "stance": "possible",
+      "quote": "with a chance of rain over western WA as we get clipped by the warm front",
+      "source": "long_term",
+      "signer": "33"
+    }
+  ]
+}

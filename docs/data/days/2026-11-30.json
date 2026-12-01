@@ -1,10 +1,14 @@
 {
   "date": "2026-11-30",
-  "headline": "Wet, windy Monday, a brief Wednesday break, then drier, cooler weekend weather.",
-  "summary": "A deep storm moving in off the Pacific brings a wet, windy Monday, with the strongest gusts around Puget Sound and the heaviest rain along the coast. Winds and rain ease Monday night. Flood watches cover the Olympics and Hood Canal areas through Tuesday afternoon, and coastal flooding is possible at high tide. Tuesday brings showers mainly in the Cascades, where snow is likely. Wednesday is a brief break with highs near 50. Another storm passes mostly south of us Thursday and Friday, so we only have a chance of rain, though weak systems could still clip the area. High pressure returns for the weekend, bringing mostly dry, cooler weather.",
-  "changes": "",
-  "signature": "b87c0fbdd5a774fe",
+  "headline": "Wet, breezy night; showers Tuesday, dry Wednesday, another weak system Thursday.",
+  "summary": "A low pressure system from the Pacific came ashore over the Olympic Peninsula today and is weakening as it moves north toward British Columbia. Tonight's gusts reach 45 to 50 mph in spots, easing overnight. Flooding is limited to the Skokomish River, cresting tonight. Tuesday brings off-and-on showers, a convergence zone over central Puget Sound, and some snow in the passes. Weak high pressure aloft brings a brief dry spell Wednesday. A new system arrives late Wednesday but should split apart as it reaches land, bringing little rain or wind. The weekend looks fairly quiet under high pressure. Longer-range models hint at a possibly active, stormy next week, but forecasters are unsure.",
+  "changes": "Flood concerns narrowed over the day: the Skokomish River went from a flood watch to a warning cresting tonight, and coastal flooding shrank to a minor advisory for Tuesday. The late-week system also weakened, from a possible clip of rain to a system expected to split apart with little impact.",
+  "signature": "088043842507870e",
   "discussions": [
-    "AFDSEW_202611301011"
+    "AFDSEW_202611301011",
+    "AFDSEW_202611301743",
+    "AFDSEW_202611302333",
+    "AFDSEW_202612010436",
+    "AFDSEW_202612010620"
   ]
 }

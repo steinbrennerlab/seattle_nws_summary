@@ -1,0 +1,77 @@
+{
+  "id": "AFDSEW_202612010436",
+  "issued": "2026-12-01T04:36:00+00:00",
+  "headline": "Wind and rain ease tonight; unsettled Tuesday, brief dry Wednesday, another system Thursday.",
+  "summary": "A low-pressure system that came ashore over the Olympic Peninsula is weakening as it moves north into British Columbia. Behind it, a weak ridge of high pressure aloft is expected to build Tuesday night into Wednesday, giving a short break. A new system arrives late Wednesday but is expected to split apart as it reaches land, so it should bring little rain and wind. A ridge of high pressure should bring calmer weather for the weekend, though longer-range forecasts hint at more active weather next week.\n\nTonight's gusty winds, up to 45 to 50 mph in spots, should ease gradually. Showers continue Tuesday, with a convergence zone forming over central Puget Sound and a couple of inches of snow in the Cascade passes. Wednesday brings a brief dry spell under clouds. Thursday's system brings another round of light showers, and the weekend looks fairly quiet. Flooding is limited to the Skokomish River, which is cresting tonight.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Gusty winds and rain ease gradually, with a Wind Advisory in effect until 10 PM.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Off-and-on showers continue, with a convergence zone over central Puget Sound and possible minor coastal flooding at midday high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief dry spell under cloudy skies, slightly cooler, with rain chances rising on the coast later in the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Another round of showers crosses western Washington, with snow levels around 3500 to 4000 feet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Weekend",
+      "what": "Drier and fairly calm as a ridge of high pressure passes over the region.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the unsettled Tuesday and the brief drying Wednesday, but the longer-range models that show possible heavy rain, snow, and strong winds next week are still uncertain.",
+  "hazards": [
+    "Wind Advisory for much of western Washington until 10 PM tonight, with gusts of 45 to 50 mph.",
+    "Flood Warning for the Skokomish River near Potlatch, cresting tonight and then receding.",
+    "Coastal Flood Advisory from 8 AM to 2 PM Tuesday for Seattle, Everett, Olympia, and the Puget Sound lowlands, for minor tidal overflow.",
+    "Gale Warning for Puget Sound, Hood Canal, and northern inland waters until 1 AM Tuesday.",
+    "Small Craft Advisories for coastal and inland waters through Tuesday."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and produce a stripe of showers, often across the Puget Sound area."
+    },
+    {
+      "term": "Ridge (upper-level ridge)",
+      "definition": "A elongated area of high pressure high in the atmosphere that usually brings drier, calmer weather as it passes over."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Extended models",
+      "definition": "Computer forecast models that look several days to a week or more ahead, which become less certain the further out they reach."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Thursday system will split as it reaches land, so it should bring little rain and little wind.",
+      "about": "Wednesday night into Thursday",
+      "stance": "expected",
+      "quote": "this one will be in the process of splitting when it moves onshore thus limiting its QPF potential and producing little to no impact in the wind department",
+      "source": "short_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Next week could bring heavy rain, snow, and strong winds, though this depends on longer-range models.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "extended models show increasing potential for active weather returning next week that could bring heavy rain and snow alongside strong winds to the region.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}
