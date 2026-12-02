@@ -1,26 +1,26 @@
 {
-  "start": "2026-11-23",
-  "end": "2026-11-29",
-  "headline": "A stormy Pacific pattern peaked Thursday, dipped over the weekend, then returned Monday before drying out.",
-  "summary": "Forecasters started the week expecting a slow-moving low offshore to send a string of storm fronts into western Washington. They were confident about the wind, rain, and coastal flooding risk, and they sharpened the timing as the week went on. Coastal flooding was first expected to peak Tuesday, but the peak moved to Thursday as a strong storm, some of the year's highest tides, and a fast jet stream lined up. Mountain snow was a concern in the North Cascades, but the snow line stayed high, so most places got rain. Expected coastal gusts rose slightly, to around 60 mph. The weekend break stayed in the outlook, but forecasters doubted it early on. By Wednesday the models agreed on it.\n\nThe bigger uncertainty was the next storm. A possible strong offshore storm for Sunday night was dropped on Thursday. Attention then turned to a low around Monday, and the models disagreed on whether it would weaken into British Columbia or bring a deep storm toward western Washington. By Saturday the main models agreed on a wet, windy Monday. By Sunday forecasters expected strong gusts Monday evening around Seattle, high-tide flooding along the coast, and renewed river flooding on the Olympic Peninsula. The outlook then turned calmer. Tuesday brings Cascade showers and a brief break Wednesday. A system passing to the south on Thursday is uncertain, and Friday and Saturday look drier.",
+  "start": "2026-11-26",
+  "end": "2026-12-01",
+  "headline": "A stormy Monday took shape, then faded into a quieter, drier pattern with stormier hints ahead",
+  "summary": "At the start, forecasters expected a brief dry break after a departing storm, then an active run of Pacific systems. An early idea of a strong offshore storm on Sunday night was dropped on Thursday, and attention turned to a Monday low. Models disagreed on its path. One weakened it into British Columbia, while another brought a deep storm closer. That mattered because the path decided whether the strongest winds stayed on the coast or reached inland areas. By Saturday the models came into better agreement, and forecasters grew more confident in a wet, windy Monday with a coastal flooding risk at high tide. Some doubt about the exact track and wind strength lingered through Sunday.\n\nMonday's storm came ashore and weakened as it moved north, and the flooding worries shrank to one river and a minor coastal advisory. The outlook for later in the week also trended quieter. A ridge of high pressure builds, and weak systems are expected to fall apart or head toward California. By Tuesday the picture was a string of weak systems separated by ridges, with rain and mountain snow around Thursday and a mostly dry weekend. Forecasters hint that next week could turn stormy again, with heavy rain, mountain snow, and wind, but they are unsure about the timing.",
   "turning_points": [
     {
-      "date": "Tue Nov 24",
-      "what": "The storm peak moved to Thursday. A Winter Storm Watch was added for the North Cascades, and forecasters grew more worried about coastal flooding."
-    },
-    {
-      "date": "Wed Nov 25",
-      "what": "Forecasters raised the expected outer-coast gusts to about 60 mph. The models came to agree on a brief dry weekend."
-    },
-    {
       "date": "Thu Nov 26",
-      "what": "The possible strong Sunday-night storm was dropped, and attention turned to a Monday low whose track the models disagreed on."
+      "what": "The possible strong offshore storm for Sunday night was dropped. Attention shifted to a Monday low with an uncertain track."
     },
     {
       "date": "Sat Nov 28",
-      "what": "The main models agreed on a wet, windy Monday. The outlook for later in the week settled on drier weather."
+      "what": "The models began to agree, so forecasters grew more confident in a wet, windy Monday. The late-week outlook settled on drier weather."
+    },
+    {
+      "date": "Sun Nov 29",
+      "what": "Thursday rain was removed from the outlook and the rest of the week looked mostly dry. Uncertainty about Monday's winds remained because of the track disagreement."
+    },
+    {
+      "date": "Mon Nov 30",
+      "what": "Flood concerns narrowed to one river and a minor coastal advisory. The late-week system was expected to split apart with little impact."
     }
   ],
-  "signature": "326890065a4dd7a7",
-  "written": "2026-11-29"
+  "signature": "a53b5d84a4b79f18",
+  "written": "2026-12-02"
 }

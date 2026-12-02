@@ -1,5 +1,5 @@
 {
-  "judged_through": "2026-11-22",
+  "judged_through": "2026-11-29",
   "credits": [
     {
       "category": "early",
@@ -116,6 +116,64 @@
       "id": "clear:AFDSEW_202611172135:e6b0b42a",
       "week": "2026-11-16",
       "awarded": "2026-11-25"
+    },
+    {
+      "category": "early",
+      "signer": "27",
+      "discussion": "AFDSEW_202611240936",
+      "issued": "2026-11-24T09:36:00+00:00",
+      "quote": "Ensembles show good agreement by early next week with another broad upper trough taking up residence offshore",
+      "claim": "A broad trough settling offshore should bring active weather back early next week.",
+      "why": "Six days ahead it expected a broad offshore trough to bring active weather back early next week, and a Pacific low did come ashore on Monday Nov 30 after the weekend break.",
+      "id": "early:AFDSEW_202611240936:568c14f1",
+      "week": "2026-11-23",
+      "awarded": "2026-12-02"
+    },
+    {
+      "category": "early",
+      "signer": "27",
+      "discussion": "AFDSEW_202611260939",
+      "issued": "2026-11-26T09:39:00+00:00",
+      "quote": "There is some hint of another short-lived dry break in the Wednesday timeframe.",
+      "claim": "There may be another short, dry break around Wednesday, but this is only a hint in the models.",
+      "why": "It hinted at a short dry break around Wednesday, and later discussions confirmed weak high pressure brought a mostly dry, foggy Wednesday before a weak system split apart.",
+      "id": "early:AFDSEW_202611260939:f932686e",
+      "week": "2026-11-23",
+      "awarded": "2026-12-02"
+    },
+    {
+      "category": "uncertainty",
+      "signer": "27",
+      "discussion": "AFDSEW_202611260939",
+      "issued": "2026-11-26T09:39:00+00:00",
+      "quote": "ensembles lack any significant cohesion with its evolution.",
+      "claim": "Forecasters are watching a possible strong offshore low Sunday night, but computer ensembles do not agree on how it will develop.",
+      "why": "It said ensembles lacked cohesion on a possible strong Sunday-night low, and the storm that arrived Monday was only a weakening low with gusts of 45 to 50 mph, not the deep storm one model had shown.",
+      "id": "uncertainty:AFDSEW_202611260939:4550ed7a",
+      "week": "2026-11-23",
+      "awarded": "2026-12-02"
+    },
+    {
+      "category": "clear",
+      "signer": "27",
+      "discussion": "AFDSEW_202611240936",
+      "issued": "2026-11-24T09:36:00+00:00",
+      "quote": "A number of ensemble members build an upper ridge into California toward the weekend, but Western Washington is simply too far north to really benefit from that as systems ride over the top of the ridge into the area.",
+      "why": "It explains why a ridge to the south does not bring a real break to western Washington, because storms ride over the top of it.",
+      "id": "clear:AFDSEW_202611240936:34a003fb",
+      "week": "2026-11-23",
+      "awarded": "2026-12-02"
+    },
+    {
+      "category": "clear",
+      "signer": "29",
+      "discussion": "AFDSEW_202611272346",
+      "issued": "2026-11-27T23:46:00+00:00",
+      "quote": "Shall the low follow the GFS projected path, the strongest winds will stay primarily confined to the coast. However, shall the low follow the ECMWF, the low will bring the strongest winds towards the interior.",
+      "why": "It ties the disagreement between two models to a concrete difference in who gets the strongest winds, which shows what would change the forecast.",
+      "id": "clear:AFDSEW_202611272346:36e892e3",
+      "week": "2026-11-23",
+      "awarded": "2026-12-02"
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612012207",
+  "issued": "2026-12-01T22:07:00+00:00",
+  "headline": "Brief dry spell, a wet Thursday, drier weekend, then a more active pattern.",
+  "summary": "Weak high pressure is giving western Washington a short break from recent wet weather, though clouds and fog are likely Wednesday morning. A dip in the upper atmosphere, called a trough, is then expected to bring a new round of rain late Wednesday into Thursday. Behind it, a ridge of high pressure builds along the coast for a drier Friday into the weekend, with only light showers over higher ground. Forecasters also see a more active pattern possibly arriving by the middle of next week.\n\nFor most people, that means a mostly dry Wednesday with foggy lowlands, then a wet Thursday with rain in the lowlands and snow in the passes. Coastal flooding risk is fading as tides ease, and the Skokomish River is falling after flooding. The weekend should be mostly dry, with a weak system possible Sunday. Next week could bring heavy rain, mountain snow, and strong winds, but the timing is still uncertain.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Light showers taper off, with a few convergence zone showers lingering north of Snoqualmie Pass.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break from wet weather, with cloudy, foggy mornings and rain starting on the coast by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Wednesday into Thursday",
+      "what": "Rain spreads across the region, with snow in the passes and showers continuing much of Thursday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through Monday",
+      "what": "Drier weather with a ridge along the coast, a few light showers in the mountains, and a weak system possible Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Middle of next week (as early as Tuesday)",
+      "what": "A more active pattern could bring heavy lowland rain, heavy mountain snow, and strong winds, with timing still uncertain.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the dry break Wednesday and the rain Thursday, but they say the timing and details of next week's possible wetter, windier pattern remain somewhat uncertain.",
+  "hazards": [
+    "Coastal Flood Advisory for San Juan County, Wednesday morning into the afternoon, for minor coastal flooding at high tide.",
+    "Small Craft Advisory for coastal waters, with gusty winds and seas near 10 feet into Thursday.",
+    "Skokomish River in minor flood, falling and expected to drop below flood stage Wednesday night."
+  ],
+  "glossary": [
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that usually brings dry, settled weather."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere that often brings clouds, rain, and cooler air."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing showers that can sit over one area for hours."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of weather model runs, each slightly different, used to judge how likely a forecast outcome is."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A more active weather pattern is possible by the middle of next week.",
+      "about": "the middle of next week",
+      "stance": "possible",
+      "quote": "a more active pattern to enter the Pacific Northwest by the middle of next week",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Heavy rain, heavy snow, and strong winds could arrive as early as Tuesday, but the details are uncertain.",
+      "about": "as early as Tuesday",
+      "stance": "uncertain",
+      "quote": "This may bring heavy lowland rain, heavy mountain snow, and strong winds to the region as early as Tuesday, but the exact timing and details still remain somewhat uncertain.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The risk of coastal flooding should keep shrinking through the week as tides decrease.",
+      "about": "throughout the week",
+      "stance": "expected",
+      "quote": "The risk of additional coastal flooding will continue to lessen throughout the week as background tides decrease.",
+      "source": "short_term",
+      "signer": "15"
+    }
+  ]
+}

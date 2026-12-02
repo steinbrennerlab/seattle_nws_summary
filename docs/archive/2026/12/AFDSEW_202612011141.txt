@@ -1,0 +1,162 @@
+FXUS66 KSEW 011141
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+341 AM PST Tue Dec 1 2026
+
+.SYNOPSIS...
+Showers and breezy conditions will continue through this
+afternoon with calmer conditions returning tonight into
+Wednesday. The next weather system will move through Wednesday
+night into Thursday for another round of light rain and mountain
+snow. High pressure builds over the area Thursday night into the
+weekend. 
+
+&&
+
+.SHORT TERM /TODAY THROUGH THURSDAY/...
+The low pressure system that moved across the area last night
+will continue to broaden and weaken as it continues to move
+inland this morning. Scattered showers and breezy southwesterly
+winds will continue this morning. Winds will slowly ease this
+morning as the winds turn to become more westerly by this 
+afternoon. This will also promote the development of a
+convergence zone over the central Puget Sound area, shifting 
+east over the Cascades by this evening. With snow levels
+lowering to around 3500 ft by this afternoon, the convergence
+zone will open up the opportunity for light accumulating snow 
+near Stevens Pass and the central Washington Cascades (60-70% 
+chc of 1" or greater accumulation through Wednesday morning). 
+Additionally, with lower pressure remaining over the area, minor
+tidal overflow will be possible across the inland Salish Sea 
+coastlines around high tide late this morning. Astronomical tide
+levels will continue to decrease through the end of the week, 
+and with higher pressure building over the area, the risks of 
+additional coastal flooding will diminish. 
+
+Precipitation chances will briefly diminish overnight tonight
+before another weak frontal system will approach the area on
+Wednesday, renewing rain chances along the coast as early as
+mid-day Wednesday. The bulk of the rain will move across the
+area overnight Wednesday into Thursday morning, with showers
+continuing through the day Thursday. The system then drops down
+to the south, with dry conditions expected by Thursday evening.
+Precipitation amounts will be light, with the heaviest amounts 
+most likely along the Pacific coast. Most locations will see 
+less than half an inch of rainfall. Snow levels will remain 
+around 3500 to 4000 ft for chances for light snowfall 
+accumulation at the higher passes and elevations.
+
+&&
+
+.LONG TERM /THURSDAY NIGHT THROUGH MONDAY/...
+Drier conditions are favored from Thursday night through
+Saturday as high pressure builds over the weekend. This will
+also introduce cooler temperatures as highs lower into the mid
+40s with lows in the low to mid 30s. A weak system may move
+through Sunday into early next week, but models differ in the
+exact timing. Extended models continue to show an increased 
+potential for active weather returning Tuesday into the middle
+of next week that could bring heavy rain and snow alongside 
+strong winds to the region.
+
+62
+
+&&
+
+A shortwave impulse moving through W WA will result westerly to 
+southwesterly flow aloft this morning before returning to 
+northwesterly by this afternoon as this feature begins to exit the 
+area. Surface winds are slowing slower than forecast with many 
+terminals still seeing southerly winds ranging 12-18 kts with gusts 
+still approaching 30 kts. Forecast remains consistent on speeds 
+trending downward as speeds get more solidly in the 10-15 kts range 
+between 15-18Z and diminishing further to 5-10 kts by 00Z this 
+afternoon. Direction will remain south to southwesterly for the 
+duration of the TAF period.
+
+Widespread MVFR conditions with a few isolates spots showing VFR. 
+There will be improvement, but limited. A handful of terminals may 
+return to VFR briefly this afternoon and early evening, but most 
+will remain MVFR and those that do reach the higher category will 
+likely see cigs fall around 03-06Z as clouds from the next weather 
+system begin to enter W WA.
+
+KSEA...Strong gusty winds still clinging to Sea-Tac with some 
+stubbornness this morning. While the overall trend has speeds 
+diminishing slightly into the 12-18 kts with gusts up to 30 kts 
+mentioned above, occasionally there are bursts of speeds at or 
+around 20 kts. Forecast remains consistent on bringing speeds by 
+15Z, but would be surprised if they hang on for an hour or two after 
+that. Slow improvement of cigs throughout the day and models are 
+optimistic VFR conditions return this afternoon before cigs sink 
+back to MVFR tonight.
+
+18
+
+&&
+
+.MARINE...
+Breezy conditions will persist over the waters this morning and into 
+the early afternoon. That said, timing of inherited headlines, 
+including their expirations, looks on track. More benign conditions 
+expected over the area by late afternoon early evening and through 
+the overnight period. Another frontal system will cross the waters 
+late Wednesday into Thursday, though headlines are not expected to 
+be as widespread as with the previous system. High pressure will 
+once again build over the waters into the weekend with calmer 
+conditions expected.
+
+Seas will hover around 9 to 14 feet, steep at times, into this 
+morning before easing to around 7 to 9 ft by late this afternoon. 
+They will diminish even further to around 6 to 8 feet on Wednesday 
+before building back to around 8 to 12 feet on Thursday. They will 
+likely remain at this height through the weekend.
+
+18/15
+
+&&
+
+.HYDROLOGY...
+Heavy (4-5" over the past two days) precipitation over the 
+southern Olympic Mountains has driven the Skokomish River into
+flood stage. The Skokomish entered moderate flood stage early
+this morning, and with the forks not yet having crested, expect
+the river to continue to rise slowly early this morning. With
+little additional precipitation throughout the day today, the
+river should crest later this morning and fall tonight into
+tomorrow. The river is forecast to fall below flood stage
+tomorrow night.
+
+62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory from 8 AM this morning to 2 PM PST this 
+     afternoon for City of Seattle-Downtown Everett / 
+     Marysville Area-Eastern Kitsap County-Island County-
+     Lowlands of Pierce and Southern King Counties-Lowlands of 
+     Western Skagit and Northwestern Snohomish Counties-
+     Lowlands of Western Whatcom County-Northern Hood Canal-
+     Olympia and Southern Puget Sound-San Juan County-
+     Shoreline / Lynnwood / South Everett Area-Southern Hood 
+     Canal.
+
+PZ...Small Craft Advisory until 4 PM PST this afternoon for 
+     Admiralty Inlet-Central U.S. Waters Strait Of Juan De 
+     Fuca-Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From Cape Flattery To James 
+     Island Out 10 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm-
+     East Entrance U.S. Waters Strait Of Juan De Fuca-Grays 
+     Harbor Bar-Puget Sound and Hood Canal-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+&&
+
+$$

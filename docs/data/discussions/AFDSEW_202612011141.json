@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612011141",
+  "issued": "2026-12-01T11:41:00+00:00",
+  "headline": "Light rain and mountain snow Wednesday into Thursday, then drier weather for the weekend.",
+  "summary": "A low pressure system that brought rain and wind across the area is weakening as it moves inland. A weak weather system arrives Wednesday and moves south by Thursday evening, and high pressure then builds in for the weekend, bringing drier, cooler air. Longer-range model runs hint that a more active pattern could return around Tuesday.\n\nThe morning breeze will ease through today, and tonight should be calmer. Snow is possible over Stevens Pass and the central Washington Cascades from a convergence zone. Wednesday into Thursday brings light rain, mostly under half an inch, with the most along the coast and some snow at the passes. Highs drop into the 40s by the weekend. Coastal flooding risk fades as tides ease.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Scattered showers and breezy winds ease, with a convergence zone bringing light snow to the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight into Wednesday",
+      "what": "A brief break in the rain, then a weak system approaches from the west.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "Light rain moves through, with showers continuing Thursday and some snow at the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday night through the weekend",
+      "what": "High pressure brings drier weather and cooler temperatures, with highs in the mid 40s.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday into the middle of next week",
+      "what": "A more active pattern could bring heavy rain, snow, and strong winds, though this is a longer-range signal.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in a drier, cooler weekend, but less sure about a weak system around Sunday because models disagree on its timing, and they are least sure about the stronger system possibly arriving Tuesday, since it appears only in longer-range guidance.",
+  "hazards": [
+    "Coastal flood advisory for Seattle, Everett, Puget Sound lowlands, and Hood Canal, ending 2 PM today",
+    "Small craft advisory for area waters, ending 4 PM today",
+    "Skokomish River in moderate flood after heavy Olympic Mountain rain, expected to fall below flood stage Thursday night"
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing a strip of heavier showers or snow. Here it forms over Puget Sound and moves east over the Cascades."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. A snow level of 3,500 feet means snow falls above that height and rain below it."
+    },
+    {
+      "term": "Frontal system",
+      "definition": "A moving boundary between warm and cold air masses, which usually brings a band of clouds and rain as it passes."
+    },
+    {
+      "term": "High pressure",
+      "definition": "A large area of sinking air that usually brings clearer, drier, and calmer weather."
+    },
+    {
+      "term": "Extended models",
+      "definition": "Computer forecast models that project the weather further ahead, usually beyond about a week, and are less reliable in their details."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding risk will decline as high pressure builds and tides ease.",
+      "about": "through the end of the week",
+      "stance": "expected",
+      "quote": "the risks of additional coastal flooding will diminish",
+      "source": "short_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A more active pattern with heavy rain, snow, and strong winds could return in the middle of next week.",
+      "about": "Tuesday into the middle of next week",
+      "stance": "possible",
+      "quote": "increased potential for active weather returning Tuesday into the middle of next week",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A weak system may arrive Sunday, but its timing is unclear.",
+      "about": "Sunday into early next week",
+      "stance": "uncertain",
+      "quote": "models differ in the exact timing",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

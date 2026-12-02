@@ -1,0 +1,78 @@
+{
+  "id": "AFDSEW_202612020423",
+  "issued": "2026-12-02T04:23:00+00:00",
+  "headline": "Drying trend tonight through Wednesday, then a wet system Wednesday night into Thursday.",
+  "summary": "The larger pattern is a string of weak weather systems coming off the Pacific, separated by ridges of high pressure. Weak high pressure keeps things mostly dry tonight and Wednesday. A weather system brings rain to the lowlands and snow to the mountains from late Wednesday through Thursday. A stronger ridge builds along the coast Friday, keeping the weekend mostly dry, and a more active pattern may move in by the middle of next week.\n\nFor most people, that means a gray, foggy Wednesday, then a wet Thursday with snow in the passes, though snow stays mostly above roughly 3,000 feet. Coastal flooding is possible Wednesday afternoon in San Juan County, but widespread impacts are not expected. The weekend will bring mostly dry weather, with only light showers over higher ground. Next week may bring heavy rain, heavy mountain snow, and strong winds, but the timing is still uncertain.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A few showers near the King and Snohomish county line fade, and the evening turns dry.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Dry weather returns with a cloudy, foggy morning, and rain starts reaching the coast in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Wednesday into Thursday",
+      "what": "Rain spreads across the lowlands and snow falls in the mountain passes, with showers continuing through much of Thursday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through Monday",
+      "what": "A stronger ridge keeps most areas dry, with only light showers over higher ground and a weak system on Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Middle of next week",
+      "what": "A more active pattern may bring heavy rain, heavy mountain snow, and strong winds, with timing still unclear.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the drier stretch tonight through Wednesday and the weekend, and in the Wednesday-to-Thursday system, but they are uncertain about the timing and details of the more active pattern expected next week because the longer-range computer models still disagree.",
+  "hazards": [
+    "Coastal Flood Advisory for San Juan County from 9 AM to 4 PM Wednesday, due to high tides and possible minor coastal flooding.",
+    "Small Craft Advisory for winds and building seas on the coastal and inland marine waters, until 4 PM today and again from 4 AM Wednesday to 10 AM Thursday."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and squeeze out showers, often over Puget Sound and the northern Cascades. It tends to form in onshore flow and can produce light, localized showers."
+    },
+    {
+      "term": "Ridge (of high pressure)",
+      "definition": "An elongated area of higher air pressure that usually brings dry, settled weather. A ridge building along the coast tends to block incoming storms."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of lower air pressure, often bringing clouds, wind, and precipitation as it moves through. A trough moving through the region usually signals an approaching weather system."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow instead of rain. Snow levels change during a storm, and they are lower when the air is colder."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of computer forecasts run with slightly different starting conditions. When the runs disagree widely, the forecast is less certain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A more active weather pattern is likely to reach western Washington by the middle of next week, possibly bringing heavy rain, heavy mountain snow, and strong winds.",
+      "about": "Middle of next week",
+      "stance": "possible",
+      "quote": "This may bring heavy lowland rain, heavy mountain snow, and strong winds to the region as early as Tuesday, but the exact timing and details still remain somewhat uncertain.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Localized river flooding could happen next week, though forecasters cannot yet say how likely it is.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "Additional impacts like localized river flooding also cannot be ruled out next week.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}
