@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612031033",
+  "issued": "2026-12-03T10:33:00+00:00",
+  "headline": "Showers today, then mostly dry weekend, with a wetter, windier pattern next week.",
+  "summary": "A low pressure system off the coast is moving south and away from the region today. High pressure is building over western Washington, supported by an upper-level ridge that strengthens through Saturday. A weak system brings slight rain chances Sunday into Monday. After that, forecasters expect a more active pattern to set up around Tuesday. One system Tuesday into Wednesday is aimed mostly at British Columbia, and another Thursday into Friday favors Washington. The exact timing and track remain uncertain.\n\nToday brings light rain to the lowlands and light snow at the mountain passes, with most places getting less than a quarter inch of rain. Friday and Saturday should be mostly dry and near normal, with highs in the upper 40s and patchy fog, some of it freezing, on cool mornings. Sunday and Monday bring only a few showers, mostly along the coast. Next week could bring heavy lowland rain, heavy mountain snow, and strong winds. Localized river flooding is possible, and minor coastal flooding may return as tides increase.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Light rain spreads across the region, with light snow at the Cascade passes, mostly late morning into afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Precipitation ends as the low moves south, and the region begins to dry out.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday and Saturday",
+      "what": "Mostly dry, near-normal temperatures, with patchy fog and freezing fog on the mornings.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A weak system brings light rain, mostly on the coast on Sunday, then drier conditions on Monday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday into Wednesday",
+      "what": "The first of a more active series of systems arrives, though its track is aimed mostly at British Columbia.",
+      "source": "long_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "A second system favors Washington, with possible heavy rain, heavy mountain snow, strong winds, and localized river flooding.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today's rain and the mostly dry weekend, but they are uncertain about next week's systems because their timing and track are still unclear and will strongly shape how much rain and wind falls where.",
+  "hazards": [
+    "Coastal Flood Advisory Thursday for San Juan County, where wind and low pressure may cause minor tidal overflow at the afternoon high tide.",
+    "Small Craft Advisories for coastal waters, the eastern Strait of Juan de Fuca, and the Grays Harbor Bar, with strong winds and seas building to 10 to 14 feet.",
+    "Possible river flooding next week, especially on the Skokomish River, though none is forecast right now."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure high in the atmosphere that usually brings settled, drier weather at the surface."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small dip in the upper-level flow of air that often brings clouds, showers, or a weak system to the surface below."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation is expected to fall as snow instead of rain."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Many model runs with slightly different starting conditions, used to show how confident forecasters can be and how much outcomes might vary."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled water droplets that freeze on contact with cold surfaces, such as roads, trees, and cars, creating a thin layer of ice."
+    },
+    {
+      "term": "Small Craft Advisory",
+      "definition": "A marine warning from the National Weather Service that conditions such as strong winds or large waves may be hazardous to smaller boats."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "River flooding is possible next week, especially on the Skokomish River, even though the timing is uncertain.",
+      "about": "end of next week",
+      "stance": "possible",
+      "quote": "river flooding cannot be ruled out, particularly for the Skokomish River.",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

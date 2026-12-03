@@ -1,0 +1,82 @@
+{
+  "id": "AFDSEW_202612030538",
+  "issued": "2026-12-03T05:38:00+00:00",
+  "headline": "Light rain Thursday, drier weekend, then a possible atmospheric river next week.",
+  "summary": "A low pressure system off the Pacific, paired with an upper-level low, will bring another round of rain through Thursday. Most of the heavy moisture stays along the coast. High pressure then builds in for the weekend. The bigger change is a more active pattern forecasters expect by the middle of next week, possibly with an atmospheric river reaching the region by Tuesday.\n\nThursday will be wet, and the Cascade passes will get a shot of snow. Friday turns cloudy and mostly dry, with patchy morning fog and highs near normal in the upper 40s. The weekend stays mostly dry. If the atmospheric river arrives, expect heavy rain, heavy mountain snow, and strong winds, though its track is still uncertain.",
+  "timeline": [
+    {
+      "when": "Tonight through Thursday",
+      "what": "Rain spreads across western Washington, staying heaviest along the coast, and the Cascade passes pick up a little snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Skies turn mostly cloudy and dry, with patchy morning fog and a few mountain sprinkles.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Monday",
+      "what": "Weather stays seasonable and mostly dry, with a few showers possible Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A possible atmospheric river could bring heavy rain, heavy mountain snow, and strong winds, depending on its track.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the next few days, but the Tuesday storm is uncertain because its timing and track are still shifting between model runs, and it is currently aimed at British Columbia.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County on Thursday, with minor tidal overflow possible during high tide.",
+    "Small craft advisories for coastal waters and the eastern Strait of Juan de Fuca through Thursday and into Friday morning.",
+    "Possible heavy rain, heavy mountain snow, and strong winds next Tuesday, which is not yet an active warning."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level low",
+      "definition": "A low pressure area high in the atmosphere that often steers storms and can squeeze out showers at the surface."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the subtropics toward the coast, which can bring heavy rain and snow."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "A group of forecast runs from one computer model, each started slightly differently, used to show how confident the forecast is."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling, which determines how far down the mountains snow reaches."
+    },
+    {
+      "term": "Frontal system",
+      "definition": "A storm system built around a boundary between warm and cold air, often bringing a band of rain or showers."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A possible atmospheric river could bring heavy rain, heavy mountain snow, and strong winds to the region.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "This may bring heavy lowland rain, heavy mountain snow, and strong winds to the region",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Where the storm tracks is still unclear, and it is currently aimed at British Columbia.",
+      "about": "Tuesday",
+      "stance": "uncertain",
+      "quote": "The forecast will be highly dependent on the track of the atmospheric river, which is currently aimed at British Columbia.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The incoming weather system may break apart before reaching the Washington coast, which could keep things drier through Monday.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "models are hinting that the incoming frontal system may split apart before reaching the Washington coast",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

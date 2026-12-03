@@ -1,0 +1,81 @@
+{
+  "id": "AFDSEW_202612021014",
+  "issued": "2026-12-02T10:14:00+00:00",
+  "headline": "Light rain returns Wednesday night into Thursday; a wetter, windier pattern follows next week.",
+  "summary": "A dip in the jet stream, called a trough, is sliding south from the Gulf of Alaska and bringing one more weak system to western Washington tonight into Thursday. Behind it, high pressure builds Friday through the weekend, keeping things mostly dry and cold at night. Forecasters expect a more active pattern to settle in by the middle of next week, though its timing and details remain uncertain.\n\nToday starts cool, with patchy valley fog in southwest Washington burning off by midday and highs in the mid to upper 40s. Tonight into Thursday brings light rain, mostly under a quarter inch, and light snow in the Cascade passes. Friday through Monday should be mostly dry, with the coldest night of the week Saturday night into Sunday and lowland lows near freezing in rural areas. The middle of next week could bring heavy lowland rain, heavy mountain snow, and strong winds, possibly as early as Tuesday.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Morning valley fog in southwest Washington burns off, then clouds build ahead of the next system.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight into Thursday",
+      "what": "Light rain for most areas, with light snow in the Cascade passes, ending Thursday evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through Monday",
+      "what": "Mostly dry as high pressure rebuilds, with the coldest nights of the week Saturday into Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Middle of next week",
+      "what": "A more active pattern may bring heavy lowland rain, heavy mountain snow, and strong winds, as early as Tuesday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the light, brief rain tonight into Thursday and the drier weather from Friday into the weekend. They are less sure about the weak Sunday system, which may stay offshore, and about the timing and details of the stormier pattern next week, since longer-range computer models still disagree.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County this morning into the afternoon, for minor tidal overflow at high tide.",
+    "Small Craft Advisory for coastal and Strait waters, with strong winds tonight in the East Strait and rough seas through Thursday."
+  ],
+  "glossary": [
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere, where the jet stream dips south. Troughs often bring clouds, rain, and cooler air to the Northwest."
+    },
+    {
+      "term": "High pressure",
+      "definition": "A large area of sinking air that usually brings dry, settled weather. High pressure that builds into the region typically clears skies."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of computer forecasts run with slightly different starting conditions. When they agree, forecasters have more confidence; when they spread out, the outcome is less certain."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. A snow level near 3,000 to 3,500 feet means mountain passes get snow while lowlands get rain."
+    },
+    {
+      "term": "Tidal overflow",
+      "definition": "Seawater flowing onto low-lying shoreline areas during high tide, usually without a major storm. It is a minor flooding problem that can affect roads and waterfront properties."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A more active, stormier pattern is possible by the middle of next week, though timing and details are still uncertain.",
+      "about": "by the middle of next week",
+      "stance": "possible",
+      "quote": "Ensembles and longer range models continue to highlight potential for a more active pattern to enter the Pacific Northwest by the middle of next week.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A weak system on Sunday may stay just offshore, rather than reaching western Washington, depending on where high pressure sits.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "some models keep the system just offshore, depending on how far east the high pressure ridge shifts",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "The coastal flooding threat is expected to keep easing as tides lower and the weather calms.",
+      "about": "today",
+      "stance": "expected",
+      "quote": "the threat continues to diminish as astronomical tides will continue to lower as we head towards new moon",
+      "source": "short_term",
+      "signer": "62"
+    }
+  ]
+}

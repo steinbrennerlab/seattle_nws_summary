@@ -1,0 +1,149 @@
+FXUS66 KSEW 021715
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+915 AM PST Wed Dec 2 2026
+
+.SYNOPSIS...
+Drier conditions today with areas of localized valley fog this
+morning. A trough will bring another round of precipitation 
+across western Washington tonight into Thursday, with drier 
+conditions returning Friday into the weekend. A more active and 
+impactful pattern looks to settle into the region by the middle 
+of next week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH FRIDAY/...
+The latest forecast remains on track this morning with no
+updates. Areas of localized fog will continue to burn off this
+morning, followed by increasing clouds this afternoon as the 
+next low pressure system begins to arrive. Lows in the 30s to 
+near 40 will give way to highs in the mid to upper 40s this 
+afternoon. Chances for showers will begin to increase along the 
+coast this evening, with the best chances for precipitation area
+wide being overnight into Thursday morning. Amounts will be 
+light, with most areas seeing around or less than 0.25" of 
+precipitation. With snow levels around 3000-3500 ft, the Cascade
+passes will see some light accumulations up to 1-2".
+
+Precipitation chances will cease Thursday evening. The low 
+pressure system will work its way south along the coast on 
+Friday, leaving western Washington mostly dry as high pressure 
+begins to rebuild across the area.
+
+As for coastal flooding, the threat continues to diminish as 
+astronomical tides will continue to lower as we head towards new
+moon, along with increasing atmospheric pressure and generally 
+calmer weather. The San Juans remain in an advisory today for
+minor tidal overflow during high tide. Other locations across 
+the interior Salish Sea may see localized minor tidal overflow 
+around high tide late this morning, but confidence is not high 
+in significant impacts as the tide gauge levels are forecast to
+approach but just miss minor flooding thresholds.
+
+&&
+
+.LONG TERM /FRIDAY NIGHT THROUGH TUESDAY/...
+High pressure will continue to build across the area Friday into
+Saturday, which will allow for drier conditions. This will also
+allow for more cooling at night, with Saturday night/Sunday
+morning looking at the coolest night of the week with many rural
+lowland locations seeing lows just below freezing. A weak system
+may move through the area Sunday, but some models keep the
+system just offshore, depending on how far east the high
+pressure ridge shifts. Dry conditions are favored again on
+Monday.
+
+Ensembles and longer range models continue to highlight
+potential for a more active pattern to enter the Pacific 
+Northwest by the middle of next week. This may bring heavy 
+lowland rain, heavy mountain snow, and strong winds to the 
+region as early as Tuesday, but the exact timing and details 
+still remain somewhat uncertain. Additional impacts like
+localized river flooding also cannot be ruled out next week.
+
+62
+
+&&
+
+.AVIATION...
+Northwesterly flow aloft will transition to southwesterly this 
+afternoon as an upper level trough sinks southward from the Gulf of 
+Alaska. Southerly winds increase slightly this afternoon to 
+mostly 4 to 8 kts, although HQM will be a little faster with 
+speeds 6 to 12 kts. Majority of terminals, excluding HQM, will 
+increase slightly to 5 to 10 kts late tonight in advance of the 
+next incoming weather system.
+
+Cigs mostly VFR this morning, with isolated patches of IFR/LIFR
+out there, mainly at PWT. General trend is for cigs to lift 
+throughout the morning, with some spots likely to see more 
+widespread VFR conditions emerge by 19Z. Next round of rainfall 
+will gradually drag cigs back down tonight, but not expecting to
+see cigs fall down into MVFR until after 06-08Z overnight.
+
+KSEA...VFR conditions this morning and remain in place for the 
+majority of the TAF period. Precip with incoming system will 
+bring cigs down, but MVFR does not look to settle in until after
+12Z Thursday. Southerly winds 4 to 8 knots generally throughout
+the period.
+
+18/Mazurkiewicz
+
+&&
+
+.MARINE...
+Calm conditions over the area waters will be somewhat short-lived as 
+wind speeds over the coastal waters are already on their way to SCA 
+speeds while seas will increase to 8-10 ft. Remaining waters will 
+see wind speed increases throughout the day but none of them 
+headline worthy save for in the East Strait, where models have been 
+consistent in putting a bit of a speed maxima bullseye there. As 
+such, have issued a Small Craft Advisory there for wind speeds 
+reaching 20-30 kts by tonight and throughout the overnight hours. 
+High pressure then builds over the area waters over the weekend for 
+calmer conditions.
+
+As mentioned above, increasing to 8-10 ft by late this morning, 
+increasing to 10-12 ft Thursday as the next frontal system moves 
+through. Seas recede Friday back down to 8-10 ft and generally 
+remain there through the weekend.
+
+18
+
+&&
+
+.HYDROLOGY...
+The Skokomish River, in minor flood stage, continues to fall 
+this morning and remains on track to fall below flood stage this
+afternoon. Elsewhere, additional river flooding is not expected
+over the next 7 days. However, that may change, with potential 
+for more active weather and heavy rain by the middle of next 
+week.
+
+15/62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory until 4 PM PST this afternoon for San 
+     Juan County.
+
+PZ...Small Craft Advisory from 4 PM this afternoon to 10 AM PST 
+     Thursday for East Entrance U.S. Waters Strait Of Juan De 
+     Fuca.
+
+     Small Craft Advisory until 10 AM PST Thursday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

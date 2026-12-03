@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612022137",
+  "issued": "2026-12-02T21:37:00+00:00",
+  "headline": "Showers and mountain snow through Thursday, drier weekend, possible atmospheric river next Tuesday.",
+  "summary": "Forecasters are watching a low pressure system and an upper-level low moving onto the coast this week. That brings a round of light rain and mountain snow through Thursday. High pressure then builds in for Friday and the weekend, keeping conditions drier. Later, the pattern looks likely to turn more active by the middle of next week, possibly bringing an atmospheric river, a long band of moisture from the Pacific. For now, that band is aimed at British Columbia.\n\nFor most people, that means showers in the lowlands, mostly near the coast, through Thursday, with 1 to 2 inches of snow possible over the Cascade passes. Friday should be mostly dry and cloudy, with patchy morning fog and highs near normal, in the upper 40s. Next Tuesday could bring heavy rain, heavy mountain snow, strong winds, and possibly localized river flooding, but the timing and details are still uncertain.",
+  "timeline": [
+    {
+      "when": "Today into tonight",
+      "what": "Rain moves inland along the coast and spreads across western Washington overnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Showers linger, with the heaviest rain mostly along the coast and snow in the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Mostly dry and cloudy, with patchy morning fog and a few sprinkles over higher terrain.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Monday",
+      "what": "Drier and seasonable, with a chance of showers Sunday that may fall apart before reaching the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A more active pattern could bring heavy rain, heavy mountain snow, and strong winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about rain and mountain snow through Thursday and a drier Friday, but much less sure about next Tuesday, because the atmospheric river's track and timing could still shift.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County until 4 PM today.",
+    "Small craft advisories for the eastern Strait of Juan de Fuca and the outer coastal waters through Thursday morning."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level low",
+      "definition": "A area of low pressure high in the atmosphere, which often brings clouds, showers, and unsettled weather to the surface below."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the tropical Pacific toward the coast, which can produce heavy rain and snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling, which shows how far down the mountains snow will reach."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "A set of forecast model runs with slightly different starting conditions, used to show how confident forecasters can be about a future pattern."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A marine warning that winds or seas are strong enough to be hazardous for smaller boats."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The weather pattern may become much more active by next Tuesday.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "Ensembles and longer range models continue to highlight potential for a more active pattern to enter the Pacific Northwest by Tuesday",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The incoming system may break apart before reaching the Washington coast, keeping the weekend drier.",
+      "about": "Sunday through Monday",
+      "stance": "possible",
+      "quote": "models are hinting that the incoming frontal system may split apart before reaching the Washington coast",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "How much rain and snow western Washington gets next week depends on exactly where the atmospheric river goes.",
+      "about": "Tuesday",
+      "stance": "uncertain",
+      "quote": "The forecast will be highly dependent on the track of the atmospheric river, which is currently aimed at British Columbia.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

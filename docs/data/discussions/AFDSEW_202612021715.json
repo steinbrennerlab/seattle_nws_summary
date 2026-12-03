@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612021715",
+  "issued": "2026-12-02T17:15:00+00:00",
+  "headline": "Mostly dry Friday through the weekend, with a wetter, windier pattern likely by midweek.",
+  "summary": "A trough, a dip in the upper-level flow, is bringing one more weak system into western Washington. It brings light rain tonight into Thursday, then moves south along the coast Friday while high pressure rebuilds and dries things out into the weekend. Forecasters see a more active pattern possibly settling in by the middle of next week, though its timing is still unclear.\n\nOnce this system clears, expect mostly dry and cool weather. Rain totals are light, about a quarter inch or less, with a little snow on Cascade passes. Saturday night into Sunday looks like the coldest stretch, with rural lowland lows near freezing. Coastal tidal flooding is fading, and the Skokomish River is falling back below flood stage. Midweek could bring heavy lowland rain, heavy mountain snow, and strong winds, but the details remain uncertain.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Morning fog in some valleys burns off, then clouds build ahead of the next system.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight through Thursday",
+      "what": "The next system brings a round of light rain, with light snow on the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "The system moves south along the coast and western Washington turns mostly dry as high pressure rebuilds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday into Sunday",
+      "what": "Dry weather continues, and Saturday night into Sunday is the coldest stretch, with rural lowland lows near freezing.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A more active pattern could bring heavy lowland rain, heavy mountain snow, and strong winds as early as Tuesday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about light, mostly dry weather through the weekend, but the timing and details of the midweek system are uncertain, and some models differ on whether a weak Sunday system stays offshore.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County until 4 PM today, for minor tidal overflow at high tide.",
+    "Small craft advisory for the East Entrance of the Strait of Juan de Fuca from 4 PM today until 10 AM Thursday, for strong winds on the water.",
+    "Small craft advisory for the outer coastal waters from Cape Flattery to Cape Shoalwater until 10 AM Thursday, for strong winds and high seas."
+  ],
+  "glossary": [
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere that steers weather systems and often brings clouds and showers."
+    },
+    {
+      "term": "High pressure ridge",
+      "definition": "An elongated area of high pressure that usually brings dry, settled weather."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling. Here it is roughly 3,000 to 3,500 feet."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of computer forecasts run with slightly different starting conditions. How much they disagree shows how uncertain the forecast is."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A National Weather Service alert warning that winds or seas are hazardous for small boats."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A more active weather pattern is possibly settling into the Pacific Northwest by the middle of next week.",
+      "about": "the middle of next week",
+      "stance": "possible",
+      "quote": "Ensembles and longer range models continue to highlight potential for a more active pattern to enter the Pacific Northwest by the middle of next week.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Heavy lowland rain, heavy mountain snow, and strong winds may arrive as early as Tuesday.",
+      "about": "as early as Tuesday",
+      "stance": "possible",
+      "quote": "This may bring heavy lowland rain, heavy mountain snow, and strong winds to the region as early as Tuesday, but the exact timing and details still remain somewhat uncertain.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A weak system on Sunday may stay offshore rather than reach land, depending on where the high pressure ridge goes.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "A weak system may move through the area Sunday, but some models keep the system just offshore, depending on how far east the high pressure ridge shifts.",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}
