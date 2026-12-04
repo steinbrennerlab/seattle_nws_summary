@@ -1,0 +1,65 @@
+{
+  "id": "AFDSEW_202612041033",
+  "issued": "2026-12-04T10:33:00+00:00",
+  "headline": "Dry through Saturday, then a wet, snowy, windy stretch likely from Tuesday onward.",
+  "summary": "A low pressure system over southwest Oregon is drifting south and weakening, so Friday and Saturday should be mostly dry under high pressure built up by an upper-level ridge. A weak disturbance brings light rain and mountain flurries Sunday night into Monday. After that, the jet stream is expected to set up overhead and steer a series of stronger systems toward the Pacific Northwest, starting Monday night.\n\nFor the Seattle area, expect low clouds and fog in the mornings, highs in the upper 40s Friday and Saturday, and a few drizzly spots in the hills. Rain returns late Monday and turns heavy at times Tuesday and again Wednesday night into Thursday, with windy conditions likely. Snow levels start high, then drop below about 3,000 to 3,500 feet midweek, so the passes could get heavy snow and some rivers may rise.",
+  "timeline": [
+    {
+      "when": "Friday",
+      "what": "Morning showers end, but low clouds and fog are slow to clear, and highs reach the upper 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry under high pressure, with morning fog, possible drizzle in the hills and near the coast, and clouds building later.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday night into Monday",
+      "what": "Light rain and mountain flurries move through, with very little accumulation expected.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night through Tuesday",
+      "what": "The first stronger system brings the heaviest rain of this stretch, with snow levels starting high.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "A second strong system brings more heavy precipitation, with snow levels around 3,000 to 3,500 feet and windy conditions.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident that the weekend will be mostly dry and that a more active pattern arrives next week, but they are unsure of the exact track and timing of the systems, which will decide which areas get the heaviest totals.",
+  "hazards": [
+    "Small Craft Advisory for coastal waters and the Grays Harbor bar through Friday",
+    "Heavy mountain snow possible through the Cascade passes from Tuesday night through the end of the week",
+    "Gusty winds likely, with gale-force gusts possible on the coast",
+    "Coastal flooding concerns could return as early as Tuesday or Wednesday",
+    "The Skokomish River is forecast to reach flood stage later next week",
+    "Isolated landslides cannot be ruled out if heavy rain arrives, and debris flows are possible near burn scars"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high air pressure in the upper atmosphere that tends to bring dry, settled weather at the surface."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small, fast-moving dip in the upper-level winds that can trigger showers or light precipitation."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow river of wind high in the atmosphere that steers weather systems across the continent."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation is expected to fall as snow rather than rain."
+    },
+    {
+      "term": "Stratus",
+      "definition": "Low, flat, gray cloud cover that often sits over an area for hours, sometimes as fog at ground level."
+    }
+  ],
+  "calls": []
+}

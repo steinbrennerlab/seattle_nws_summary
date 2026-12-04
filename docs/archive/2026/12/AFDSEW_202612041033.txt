@@ -1,0 +1,175 @@
+FXUS66 KSEW 041033
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+233 AM PST Fri Dec 4 2026
+
+.SYNOPSIS...
+Isolated showers will taper off early this morning with mostly
+dry conditions for Friday and Saturday. A weak system will bring
+chances for light precipitation across the area Sunday into 
+Monday. Chances for rain return late Monday, but a series of
+stronger systems Tuesday through late week will bring more
+active weather with the potential for heavy rain, heavy
+mountain snow, and gusty winds.
+
+&&
+
+.SHORT TERM /TODAY THROUGH SUNDAY/...
+Radar continues to show a few scattered showers persisting
+across north-central Washington as they rotate around the low
+center, currently located over far southwestern Oregon. As the
+low continues to track south, showers should continue to taper
+off early this morning, making for a mostly dry day across
+western Washington. With all the low-level moisture available, 
+areas of low stratus and fog will persist over portions of the 
+area this morning, which will be slow to clear and lift into 
+this afternoon. Some areas may see occasional breaks in the 
+clouds through the day. High temperatures will reach the upper 
+40s. Low temperatures in the mid-30s to around 40.
+
+High pressure, supported by an upper level ridge, will continues
+to build into Saturday for continued dry conditions, outside of
+some slight chances for drizzle in the higher terrain and along
+the coast. Areas of fog or freezing fog will again be possible 
+in the morning with some sun breaks in the morning before high- 
+level clouds build in the latter half of the day.
+
+A series of upper level shortwave troughs will traverse across
+the area Sunday and Sunday night, bringing with them chances for
+light precipitation across the area. Chances increase along the
+coast early Sunday, but best chances across most of the area
+will be Sunday night. Temperatures will be a touch cooler, with
+highs in the mid to upper 40s and lows in the lower 30s to near
+40 in the metro.
+
+&&
+
+.LONG TERM /SUNDAY NIGHT THROUGH WEDNESDAY/...
+Light rain and mountain flurries (with snow levels around 
+2000-3000 ft) will move through Sunday night into early Monday.
+Precipitation amounts will be very light, with a less than 10%
+chance of seeing over an inch of snow through the Cascade
+passes.
+
+The active pattern begins to set up Monday night into Tuesday as
+the jet stream sets up overhead, directing a series of stronger
+systems towards the Pacific Northwest. The periods of heaviest
+precipitation across the area look to be focused on Monday night
+into Tuesday, then again Wednesday night into Thursday, as two
+strong upper level troughs traverse the area. Models continue to
+show slight differences in the exact track and orientation of
+these systems, which will dictate which exact locations receive
+the most significant precipitation accumulation.
+
+Snow levels will start out relatively high (4000-5000) ft, but
+lower Tuesday night and generally stay below 3000-3500 ft from
+Wednesday through the week. Confidence is high (60-80%) in
+seeing some twenty-four hour periods of at least 6 inches of 
+snow through the Cascade passes from Tuesday night through the 
+end of the week. Windy conditions will also be likely. The NBM
+inter-quartile range for the 24-hr maximum wind gusts Tuesday
+through Thursday is around 40-60 mph for the Pacific coast and
+the northern Salish Sea interior (north of Everett), with areas
+around Seattle and southwest Washington showing 25-40 mph.
+
+Lastly, astronomical tides will once again be rising, most
+notably through the Salish Sea, peaking around mid-week. With
+the more active pattern bringing stronger winds and lower
+pressure, concerns for coastal flooding will renew, potentially
+as early as Tuesday or Wednesday for the most sensitive
+locations.
+
+&&
+
+.AVIATION...
+A mixed bag of ceilings and visibility across western 
+Washington early this morning. Showers over the central Puget 
+Sound will taper off before sunrise this morning. With that 
+said, there is plentiful low level moisture across the area and
+light to calm winds. Expect most terminals to see at least MVFR
+conditions, with periods of IFR or lower conditions possible. 
+MVFR ceilings are favored to last through much of the day, but 
+some terminals could see some breaks in the clouds or ceilings 
+lifting to low-end VFR this afternoon and early evening. Low 
+clouds and patchy fog is favored to develop again late tonight 
+into Saturday morning. Winds will remain light through the TAF 
+period.
+
+KSEA...MVFR to IFR conditions early this morning with showers
+passing through. With light winds and plentiful low level
+moisture, significant improvement in ceilings is not favored
+until this afternoon and evening when VFR conditions may 
+return. Low ceilings and possible patchy fog is expected to 
+redevelop late tonight into Saturday morning. Light N/NE winds 
+turn S after around 18Z but remain 5 kt or less.
+
+&&
+
+.MARINE...
+A low pressure system, currently centered over southwest Oregon,
+will continue to drift southward today, allowing for high
+pressure to build over the area. A weak series of systems will
+then move through the area waters Sunday into early Monday. 
+Seas currently around 8-11 ft will slowly ease to around 7-9 ft 
+briefly this evening before seas rise back to around 10-12 ft 
+early Saturday. Seas will remain around 10-14 ft through Sunday.
+
+A stronger series of systems will arrive at the coastal waters
+Monday through Tuesday, with another system moving through
+Wednesday through the end of the week. This will an extended
+period with stronger winds (with periods of gale force winds at
+times possible) and building waves. Seas exceed 15 ft by early
+Tuesday and will likely (60-90% probability) remain above 15 ft
+through the end of the week. Seas could start to exceed 18 ft by
+Tuesday night (30-50% chances). 
+
+62
+
+&&
+
+.HYDROLOGY...
+A series of weak systems will bring light 
+precipitation into the region Sunday into Monday. No flooding is
+expected through Monday, through slight rises may be possible.
+
+Flooding concerns will begin to increase into the middle and end
+of next week as a series of systems look to move into the
+region, bringing periods of heavy precipitation.
+
+Timing and evolution of the weather next week still remain
+uncertain, but probabilities remain as high as 30-60% of seeing
+at least 3 inches of precipitation over the Olympic Mountains,
+with 15-30% probabilities over the Cascades. Snow levels will
+start out relatively high (4000-600 ft) on Tuesday, lowering to
+around 3000-4000 ft mid-week. This will likely cause rises to 
+area rivers, though the only river currently forecast to reach 
+flood stage later next week is the Skokomish River. Additionally,
+soils are becoming saturated are inching closer to landslide 
+thresholds; isolated landslides cannot be ruled out if the 
+forecasts for heavy rain pan out next week. Burn scars will also
+need to be monitored, with localized debris flows possible if 
+snow levels are high enough.
+
+15/62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...None.
+PZ...Small Craft Advisory until 10 AM PST Friday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 1 PM PST Friday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

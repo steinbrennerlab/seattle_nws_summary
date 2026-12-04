@@ -1,0 +1,64 @@
+{
+  "id": "AFDSEW_202612041649",
+  "issued": "2026-12-04T16:49:00+00:00",
+  "headline": "Dry through Saturday, then a stormy week with heavy rain and mountain snow.",
+  "summary": "Forecasters are watching a slow upper low moving south, which gives way to high pressure building in from aloft for Friday and Saturday. Weak disturbances then bring light rain Sunday night into Monday. After that, the jet stream, a fast band of wind high in the atmosphere, is expected to set up over the region and steer a series of stronger storms toward the Pacific Northwest starting Tuesday. Models still differ on the exact timing and track of those storms.\n\nFriday and Saturday should be mostly dry, though low clouds and fog will linger in the mornings, with a little drizzle possible in the hills and along the coast. Light rain and mountain flurries arrive Sunday night into Monday with very little accumulation. From Tuesday onward, expect repeated heavy rain, heavy snow through the Cascade passes, and gusty winds, with the strongest rounds Monday night into Tuesday and again Wednesday night into Thursday. Rivers may rise, soils are getting saturated, and coastal flooding and isolated landslides are possible.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Mostly dry, but low clouds and fog will be slow to clear, with highs in the upper 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "High pressure keeps things dry, with morning fog and possible drizzle in the hills and along the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday night into Monday",
+      "what": "Light rain and mountain flurries move through with very little snow accumulation.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday into Wednesday",
+      "what": "The first of a series of stronger systems brings the heaviest rain of the week and snow in the mountains.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "A second strong system brings more heavy precipitation, gusty winds, and high mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the active pattern and heavy mountain snow arrive from Tuesday night through late week, but they are uncertain about exact storm tracks and which locations get the most rain, because the models still differ.",
+  "hazards": [
+    "Dense Fog Advisory for the lowlands of western Whatcom County until 10 AM Friday.",
+    "Small Craft Advisory for coastal waters until 4 PM Saturday.",
+    "Heavy mountain snow through the Cascade passes is expected from Tuesday night through late week.",
+    "Gusty winds are likely Tuesday through Thursday, with gusts of 40 to 60 mph possible on the coast and in the northern Salish Sea.",
+    "Coastal flooding concerns are expected to return as early as Tuesday or Wednesday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper low",
+      "definition": "A low-pressure area high in the atmosphere that often brings clouds and showers as it moves."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure aloft, usually associated with settled, dry weather."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast-moving band of wind high in the atmosphere that steers weather systems across the continent."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area of land damaged by wildfire, where heavy rain can more easily cause mudslides and debris flows."
+    }
+  ],
+  "calls": []
+}
