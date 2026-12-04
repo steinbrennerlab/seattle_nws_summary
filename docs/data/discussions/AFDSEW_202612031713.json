@@ -1,0 +1,65 @@
+{
+  "id": "AFDSEW_202612031713",
+  "issued": "2026-12-03T17:13:00+00:00",
+  "headline": "Showers end tonight; dry, quiet weekend, then a wetter, windier pattern next week.",
+  "summary": "A low pressure system off the coast is weakening and sliding south, taking its rain with it. Behind it, high pressure and an upper-level ridge build in for the weekend, bringing mostly dry, quiet weather. A weak system brushes the coast Sunday into Monday. Forecasters are watching a more active pattern that could set up over the Pacific Northwest by Tuesday. The first system looks aimed mainly at British Columbia, while the Thursday-Friday system favors Washington.\n\nToday brings light rain and showers, with light snow over the passes, and things dry out by evening. Friday and Saturday should be mostly dry with temperatures near normal, though patchy fog and freezing fog are possible in the mornings. Sunday and Monday bring only light rain, mostly along the coast. Next week could bring heavy lowland rain, heavy mountain snow, and strong winds. Rivers draining the Olympics could rise or flood, but the exact timing is still uncertain.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Light rain and showers continue, with light snow over the passes, tapering off this evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through Saturday",
+      "what": "Mostly dry and near-normal temperatures, with patchy fog and freezing fog possible in the mornings.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A weak system brings light rain, mostly along the coast on Sunday, spreading inland Sunday night; Monday looks drier.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday-Friday",
+      "what": "A more active pattern could bring heavy lowland rain, heavy mountain snow, and strong winds, with two systems possible.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today's rain tapering off and the dry weekend, but they are uncertain about next week because the timing and track of the systems are still changing and will strongly shape how much rain and snow falls where.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County until 3 PM today, for minor tidal overflow at high tide.",
+    "Small craft advisories for coastal waters and the eastern Strait of Juan de Fuca, lasting into Friday in some areas."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of higher air pressure high in the atmosphere, usually linked to calmer, drier weather at the surface."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small dip in the upper-level winds that can carry a weather system along and bring showers or clouds."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of droplets that are below freezing, which can coat roads, trees, and other surfaces with ice."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Groups of computer model runs with slightly different starting conditions, used to show how confident forecasters can be about a future pattern."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "River flooding is possible next week, especially on the Skokomish River.",
+      "about": "Tuesday through Thursday-Friday",
+      "stance": "possible",
+      "quote": "river flooding cannot be ruled out, particularly for the Skokomish River.",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612032115",
+  "issued": "2026-12-03T21:15:00+00:00",
+  "headline": "Drying out Friday and Saturday; a wet, snowy storm pattern builds next week.",
+  "summary": "A weak low-pressure system offshore is bringing showers to western Washington tonight. High pressure then builds in to dry things out Friday and Saturday. A few weak systems pass through Sunday and Monday, and a bigger change is expected as early as Monday night, when a series of atmospheric rivers is forecast to aim at the region next week.\n\nFor most people, that means light rain in the lowlands and snow in the mountains tonight, then dry, cloudy days Friday and Saturday with some morning fog in the south Sound. Next week looks much wetter and windier, with heavy rain, heavy mountain snow, possible river rises and landslide risk, and high tides causing coastal flooding late in the week. Forecasters say the exact storm track is still uncertain.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers taper off, with light rain in the lowlands and an inch or two of snow in the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday and Saturday",
+      "what": "Drier and slightly warmer, mostly cloudy, with patchy fog and freezing fog in the south Sound on some mornings.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday and Monday",
+      "what": "A few weak systems bring light precipitation, with more widespread showers Sunday night into Monday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "Possible heavy rain, heavy mountain snow, and strong winds, with a foot or more of snow above 3500 feet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late next week",
+      "what": "Higher tides add to coastal flooding risk, mainly along the Puget Sound and Salish Sea shorelines.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the drier stretch Friday and Saturday, but the timing, placement, and strength of next week's storms remain uncertain because they depend heavily on the track of each system.",
+  "hazards": [
+    "Coastal flood advisory for San Juan County until 3 PM today.",
+    "Small craft advisory for coastal waters, with seas of 10 to 13 feet this evening and still above 10 feet over the weekend."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high pressure high in the atmosphere that usually brings dry, settled weather to the surface below."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small dip in the upper-atmosphere winds that can trigger showers or light precipitation as it passes."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving in from the Pacific that can produce heavy rain and mountain snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled droplets that freeze on contact with cold surfaces, creating a slick coating of ice."
+    },
+    {
+      "term": "Burn scars",
+      "definition": "Areas recently burned by wildfire, where bare, damaged soil can runoff quickly and cause debris flows during heavy rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A pattern change toward wetter, more active weather is expected to start as early as Monday night.",
+      "about": "Monday night",
+      "stance": "expected",
+      "quote": "A pattern change is then on track to set up over western Washington as early as Monday night.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The incoming system from the Pacific could break apart as it reaches the coast, so the timing and strength of Saturday night showers are uncertain.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "the incoming frontal system may split apart as it moves onshore, with some uncertainty remaining over the timing and strength of potential showers along the coast Saturday night.",
+      "source": "short_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Exact placement and strength of next week's storms are uncertain, so the details could shift.",
+      "about": "between Tuesday and Thursday",
+      "stance": "uncertain",
+      "quote": "the forecast highly dependent on the track of these storms, active and impactful weather is expected.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

@@ -1,26 +1,26 @@
 {
-  "start": "2026-11-26",
-  "end": "2026-12-01",
-  "headline": "A stormy Monday took shape, then faded into a quieter, drier pattern with stormier hints ahead",
-  "summary": "At the start, forecasters expected a brief dry break after a departing storm, then an active run of Pacific systems. An early idea of a strong offshore storm on Sunday night was dropped on Thursday, and attention turned to a Monday low. Models disagreed on its path. One weakened it into British Columbia, while another brought a deep storm closer. That mattered because the path decided whether the strongest winds stayed on the coast or reached inland areas. By Saturday the models came into better agreement, and forecasters grew more confident in a wet, windy Monday with a coastal flooding risk at high tide. Some doubt about the exact track and wind strength lingered through Sunday.\n\nMonday's storm came ashore and weakened as it moved north, and the flooding worries shrank to one river and a minor coastal advisory. The outlook for later in the week also trended quieter. A ridge of high pressure builds, and weak systems are expected to fall apart or head toward California. By Tuesday the picture was a string of weak systems separated by ridges, with rain and mountain snow around Thursday and a mostly dry weekend. Forecasters hint that next week could turn stormy again, with heavy rain, mountain snow, and wind, but they are unsure about the timing.",
+  "start": "2026-11-28",
+  "end": "2026-12-03",
+  "headline": "A wet, windy Monday storm gave way to quiet weather; forecasters now eye stormier days ahead.",
+  "summary": "Forecasters began the period expecting a break on Saturday, then a Pacific storm arriving Monday with heavy rain, gusty winds, mountain snow and some coastal flooding risk. That call held, though uncertainty over the storm's exact track stayed in the discussions through Sunday. By Monday the storm was weakening as it moved north, and flooding worries shrank to one river and a minor coastal advisory. Forecasters also kept trimming the rest of the week. High pressure aloft and a storm track pushed toward California meant only weak systems, which brought a gray, foggy Wednesday and some rain and mountain snow around Thursday.\n\nLooking ahead, forecasters are confident in a mostly dry, cloudy Friday and Saturday under a ridge of high pressure, with chilly nights and some morning fog. The bigger question is next week. Since Tuesday they have flagged a possible shift to a stormier pattern. By Wednesday that became a specific idea: an atmospheric river, a long band of Pacific moisture, that could bring heavy rain, heavy mountain snow and strong winds. As of Thursday, forecasters expect these to arrive around midweek, a bit later than they thought earlier in the day. Where the storms track, and so how bad things get locally, is still uncertain.\n\nGlossary: Ridge of high pressure: a zone of sinking air aloft that usually means dry weather. Atmospheric river: a long, narrow band of moisture streaming in from the Pacific that can bring heavy rain and mountain snow. Convergence zone: a band where winds meet over Puget Sound and set off showers. Upper-level low: an area of low pressure high in the atmosphere.",
   "turning_points": [
     {
-      "date": "Thu Nov 26",
-      "what": "The possible strong offshore storm for Sunday night was dropped. Attention shifted to a Monday low with an uncertain track."
-    },
-    {
-      "date": "Sat Nov 28",
-      "what": "The models began to agree, so forecasters grew more confident in a wet, windy Monday. The late-week outlook settled on drier weather."
-    },
-    {
       "date": "Sun Nov 29",
-      "what": "Thursday rain was removed from the outlook and the rest of the week looked mostly dry. Uncertainty about Monday's winds remained because of the track disagreement."
+      "what": "Forecasters still disagreed on the Monday storm's track, leaving wind strength uncertain, while the later-week outlook turned mostly dry."
     },
     {
       "date": "Mon Nov 30",
-      "what": "Flood concerns narrowed to one river and a minor coastal advisory. The late-week system was expected to split apart with little impact."
+      "what": "Flood worries narrowed to one river and a minor coastal advisory, and the late-week system was expected to fall apart with little impact."
+    },
+    {
+      "date": "Wed Dec 2",
+      "what": "Talk of a more active pattern became a specific possible atmospheric river by Tuesday, though it was aimed at British Columbia."
+    },
+    {
+      "date": "Thu Dec 3",
+      "what": "The stormy pattern's start slipped back to around midweek, while the dry Friday and Saturday held steady."
     }
   ],
-  "signature": "a53b5d84a4b79f18",
-  "written": "2026-12-02"
+  "signature": "94b7d56c6ba1d064",
+  "written": "2026-12-04"
 }

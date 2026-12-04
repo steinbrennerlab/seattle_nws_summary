@@ -1,10 +1,13 @@
 {
   "date": "2026-12-03",
-  "headline": "Showers today, then a mostly dry weekend, with a wetter, windier pattern expected next week.",
-  "summary": "A low off the coast is moving away today as high pressure builds over western Washington, supported by an upper-level ridge, a ridge of high pressure aloft, that strengthens through Saturday. Today brings light rain to the lowlands and light snow at the passes. Friday and Saturday should be mostly dry and near normal, with highs in the upper 40s and patchy fog, some of it freezing, on cool mornings. Sunday and Monday bring only a few coastal showers. Forecasters expect a more active pattern around Tuesday, but timing and track remain uncertain. Next week could bring heavy lowland rain, heavy mountain snow, and strong winds, with possible river flooding and minor coastal flooding as tides rise.",
-  "changes": "",
-  "signature": "9046323886ed3115",
+  "headline": "Dry Friday and Saturday, then wet, windy, snowy storms likely next week.",
+  "summary": "A low pressure system offshore is sliding south, bringing light showers through tonight. Behind it, a ridge of high pressure aloft (an upper-level ridge, a zone of sinking air that usually means dry weather) builds in for Friday and Saturday. Expect mostly dry, cloudy days, with a few sprinkles near the coast and in the hills and some morning fog in the south Sound. A few weak systems pass Sunday and Monday. After that, the pattern shifts: by midweek, atmospheric rivers, which are long bands of moisture streaming in from the Pacific, look set to arrive. They could bring heavy rain, strong winds, and a lot of mountain snow next week, with rivers possibly rising and high tides raising the risk of coastal flooding late in the week. Forecasters stress that the details, including exactly where the storms track, are still uncertain.",
+  "changes": "The timing of the wet pattern moved back: the 1:15 PM discussion said it could start as early as Monday night, while this one puts the atmospheric rivers arriving around midweek. Otherwise the outlook was largely unchanged, with the dry Friday and Saturday holding steady.",
+  "signature": "b24b1e7f25bd8e54",
   "discussions": [
-    "AFDSEW_202612031033"
+    "AFDSEW_202612031033",
+    "AFDSEW_202612031713",
+    "AFDSEW_202612032115",
+    "AFDSEW_202612040527"
   ]
 }

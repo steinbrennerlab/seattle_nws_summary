@@ -1,0 +1,81 @@
+{
+  "id": "AFDSEW_202612040527",
+  "issued": "2026-12-04T05:27:00+00:00",
+  "headline": "Drying out Friday and Saturday, then a wet, mountain-snowy pattern returns next week.",
+  "summary": "A low pressure system offshore is slowly sliding south, keeping light showers going through tonight. A ridge of high pressure aloft (an upper-level ridge, a zone of sinking air that usually brings dry weather) then builds over the region for Friday and Saturday. A few weak systems pass on Sunday and Monday, and after that the pattern is expected to shift. By the middle of next week, a series of atmospheric rivers, long bands of moisture streaming in from the Pacific, look set to arrive.\n\nFriday and Saturday should be mostly dry and cloudy, with a few sprinkles near the coast and in the hills, and some patchy fog and freezing fog in the south Sound on the mornings. Next week looks much wetter and more disruptive, with heavy rain, strong winds, and a lot of snow in the mountains. Rivers may rise, with some localized flooding possible, and high tides will raise the risk of coastal flooding toward the end of the week. The details are still uncertain and depend on where the storms track.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Scattered showers continue, with light rain in the lowlands and a inch or two of snow possible at the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday and Saturday",
+      "what": "High pressure brings drier, slightly warmer weather, with only sprinkles near the coast and in higher terrain.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday and Monday",
+      "what": "Two weak systems bring light rain and mountain snow, with Monday night seeing the more widespread showers.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "A series of atmospheric rivers may bring heavy rain, heavy mountain snow, strong winds, and river flooding.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the dry spell on Friday and Saturday will happen and that a wetter, more active pattern will arrive next week, but they are uncertain about the exact placement and strength of the storms, which depends on their track, and about how the incoming Saturday night rain will behave near the coast.",
+  "hazards": [
+    "Small craft advisory for rough seas and strong winds on the Grays Harbor bar and nearby coastal waters, through Friday.",
+    "No winter weather, flood watches, or warnings are in effect for western Washington yet."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere that can deliver heavy rain and snow when it runs into mountains."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure higher in the atmosphere, which usually brings sinking air, clearer skies, and drier weather at the surface."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small, fast-moving dip in the upper-level winds that can trigger showers or light precipitation as it passes."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled droplets that freeze on contact with cold surfaces, leaving a thin coating of ice on roads, trees, and other objects."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A pattern change looks likely to start as early as Monday night, bringing a more active weather pattern.",
+      "about": "Monday night",
+      "stance": "expected",
+      "quote": "A pattern change is then on track to set up over western Washington as early as Monday night.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The incoming Saturday night system may break apart as it reaches land, so coastal rain timing and strength are unclear.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "the incoming frontal system may split apart as it moves onshore",
+      "source": "short_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Forecasters do not yet know where the storms will track or how strong they will be.",
+      "about": "next week",
+      "stance": "uncertain",
+      "quote": "While the placement and intensity of both storm systems remain uncertain at this time",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+FXUS66 KSEW 031713
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+913 AM PST Thu Dec 3 2026
+
+.SYNOPSIS...
+A low pressure system will bring light lowland rain and 
+mountain snow today. Conditions will dry out into the weekend as
+high pressure builds into the region. A weak splitting system
+will bring slight chances for rain on Sunday into Monday. A 
+more active and impactful pattern on track to set up over the 
+Pacific Northwest by the middle of next week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH SATURDAY/...
+The latest forecast remains on track this morning with no
+updates. The majority of the precipitation with the weather 
+system over the region, albeit light, will fall this morning, 
+with scattered showers continuing through this afternoon and 
+this evening. Most locations will see less than 0.25", with 
+locally higher amounts along the coast and portions of southwest
+Washington. Snow levels around 3000-3500 ft will allow for the 
+Cascade passes to see light (1-2") accumulations today, mostly 
+late this morning into the afternoon. The low center, currently 
+well offshore off the Washington coast, will move to the 
+southeast of the area and down the west coast tonight, allowing 
+precipitation chances to cease this evening. 
+
+The incoming wind and lower pressure may be enough to cause 
+minor tidal overflow along the San Juan coastlines today during
+the afternoon high tide. Elsewhere, widespread coastal flooding
+impacts are expected to be limited as background tides continue
+to lower.
+
+High pressure will then build over western Washington,
+supported by upper level ridging across the area that will
+continue to build into Saturday. A few sprinkles may be possible
+over the mountains or along the immediate coast early on Friday,
+otherwise mostly dry conditions will prevail into Saturday.
+Decreasing cloud cover may open the door up for some patchy
+fog and freezing fog Friday and Saturday morning. Temperatures
+will remain around normal, with highs in the upper 40s and lows
+in the low to mid 30s, to near 40 in the metro.
+
+&&
+
+.LONG TERM /SATURDAY NIGHT THROUGH WEDNESDAY/...
+A shortwave trough will being to approach the west coast on
+Sunday, bringing with it a weakening low pressure system. The 
+best chances for light rain will be along the coast, through 
+chances spread inland across the whole area Sunday night. Drier 
+conditions are favored for most of Monday.
+
+Ensembles and longer range models continue to highlight
+potential for a more active pattern to enter the Pacific 
+Northwest by Tuesday. The first system looks to move through
+Tuesday into early Wednesday, with another system Thursday into
+Friday. Additional systems may follow beyond then. This may 
+bring heavy lowland rain, heavy mountain snow, and strong winds 
+to the region, but the exact timing and details still remain 
+somewhat uncertain. The forecast will be highly dependent on the
+track these systems. Currently, Tuesday's system is largely
+aimed at British Columbia, while the Thursday-Friday system
+favors Washington. Localized river flooding may be possible.
+Astronomical tides will also be increasing across the Salish Sea
+for potentially some additional minor coastal flooding 
+concerns by late next week.
+
+&&
+
+.AVIATION...
+An approaching weather system will continue to bring light rain
+across western Washington this morning. Showers will continue
+through this afternoon, tapering off this evening. Most
+locations are VFR early this morning, with coastal terminals 
+MVFR. Expect a slow lowering to MVFR late this morning and 
+remaining mostly MVFR through the TAF period. Some breaks in the
+clouds may be possible across portions of SW WA and NW WA as 
+the system exits overnight into Friday morning. For the 
+coast/north interior, S/SE winds up to 8-12 kt will slowly ease 
+this afternoon. Winds across the Seattle area and south will 
+remain mostly light southerly or variable today. Light and 
+variable winds are favored for most locations this evening 
+through Friday morning.
+
+KSEA...VFR ceilings this morning with light rain. Ceilings will
+slowly lower, with MVFR cigs expected after around 19z-22z and 
+continuing through the remainder of the TAF period. Rain showers
+will taper off this evening. NE winds 5 to 9 knots this morning
+becoming more light and variable this evening into he overnight.
+
+&&
+
+.MARINE...
+A low pressure system currently offshore the Washington coast
+will move through to the southeast, reaching the Oregon coast
+this afternoon and moving south, away from the area, tonight.
+Southeasterly winds will continue to produce Small Craft
+Advisory winds across the coastal waters and the East Strait of
+Juan de Fuca through this afternoon. Winds ease area-wide
+tonight. Seas will also slowly increase today, reaching up to 
+10-13 ft this evening. Seas will ease Friday morning as the
+system departs and high pressure builds over the area. Winds
+will remain light through the weekend, however seas will build
+to the 10-14 ft range Friday night and through much of the
+weekend as several different wave systems arrive over the 
+weekend. More active conditions with several rounds of strong 
+winds and waves exceeding 15 ft is likely (>50-70%) Tuesday and
+through much of next week.
+
+&&
+
+.HYDROLOGY...
+No river flooding is currently forecast for the next seven days.
+The Skokomish River, in action stage, will continue to fall
+through this weekend with no significant precipitation 
+forecast. Ensembles continue to show the potential for a more 
+active pattern starting Tuesday, with several rounds of heavier 
+precipitation through the end of next week. While there is 
+uncertainty as to the exact timing/evolution, river flooding 
+cannot be ruled out, particularly for the Skokomish River. NBM 
+probabilities show 30-70% chances for at least 3" over portions 
+of the Olympic Mountains through much of next week, with the 
+highest chances towards the end of next week, which could lead
+to rises on rivers that drain from the Olympics.
+
+62/15
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory until 3 PM PST this afternoon for San 
+     Juan County.
+
+PZ...Small Craft Advisory from 1 PM this afternoon to 10 AM PST 
+     Friday for Grays Harbor Bar.
+
+     Small Craft Advisory until 1 PM PST this afternoon for East 
+     Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 1 PM PST Friday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$
