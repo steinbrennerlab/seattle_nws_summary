@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612042207",
+  "issued": "2026-12-04T22:07:00+00:00",
+  "headline": "Quiet weekend, then a stormy stretch next week with heavy rain and mountain snow.",
+  "summary": "High pressure is building over western Washington this weekend, which keeps most of the region dry under clouds. Forecasters expect that pattern to give way late Monday, when a series of stronger weather systems moves in and keeps coming through much of next week.\n\nExpect mostly dry, cloudy days through Saturday, with drizzle along the coast and over higher ground and patches of morning fog. Light rain is possible Sunday, becoming more widespread Sunday night, with a dusting of snow in the Cascade passes. Next week is the bigger story: breezy at times with strong gusts in the windiest spots, heavy rain in the lowlands, heavy snow in the mountains, rising rivers, and a growing chance of coastal flooding and landslides, peaking midweek.",
+  "timeline": [
+    {
+      "when": "Tonight through Saturday",
+      "what": "Cloudy and mostly dry, with drizzle at the coast and higher ground and patchy morning fog.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Light rain chances, mainly along the coast, then more widespread showers Sunday night with a dusting of snow in the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Lingering showers, then a pattern change late in the day as stronger systems approach.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "A series of storms brings breezy winds, heavy rain, and heavy mountain snow, with a possible brief lull early Wednesday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the calm weekend, but less sure about next week because the exact storm tracks and orientation still vary among weather models, which will determine how much rain falls and where.",
+  "hazards": [
+    "Small craft advisory for coastal waters and the Grays Harbor bar until 4 PM Saturday, for seas of 9 to 12 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow. A lower snow level means snow reaches farther down into the hills and valleys."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "A set of model runs, each started with slightly different starting conditions, used to show the range of possible outcomes and how confident forecasters can be."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area of land that was recently burned by a wildfire. Without plant cover, it sheds water and debris quickly during heavy rain."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The predictable rise and fall of the tides caused by the sun and moon. Higher astronomical tides make coastal flooding more likely when storms add to the water level."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A marine warning issued when winds or seas are expected to be hazardous for small boats, though not severe enough for a gale warning."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters expect a pattern change by late Monday, bringing a series of stronger storms.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "ahead of a pattern change as a series of stronger systems move into the region next week.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Soils will saturate, so localized landslides become a bigger threat during the heavy rain.",
+      "about": "late Monday through Thursday",
+      "stance": "possible",
+      "quote": "Incoming heavy rain will also saturate the ground and increase the threat of localized landslides.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "How much rain falls depends on storm tracks that models still disagree on, so totals are uncertain.",
+      "about": "next week",
+      "stance": "uncertain",
+      "quote": "Total rainfall amounts will be highly dependent on the exact storm tracks and orientation of incoming precipitation.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}
