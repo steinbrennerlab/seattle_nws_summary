@@ -1,12 +1,13 @@
 {
   "date": "2026-12-04",
-  "headline": "Dry weekend, then a stormy week with heavy rain and mountain snow.",
-  "summary": "High pressure building over western Washington keeps the region mostly dry and cloudy through Saturday, with morning fog and drizzle on higher ground and near the coast. Light rain arrives Sunday, becoming more widespread Sunday night, with a dusting of snow in the Cascade passes. Late Monday, the jet stream, a fast band of wind high in the atmosphere, steers a series of stronger storms into the region and keeps them coming through much of next week. Expect breezy weather with strong gusts in the windiest spots, heavy rain in the lowlands, heavy snow in the mountains, and rising rivers. Coastal flooding and landslide risk peaks midweek. Forecasters are less sure about next week, since weather models still disagree on storm tracks.",
-  "changes": "The 2:07 PM discussion moves the start of the stormy pattern up to late Monday from Tuesday and adds more widespread Sunday rain with a dusting of snow in the passes. The earlier specific wind gust and river flood details are no longer listed in this update.",
-  "signature": "b6d1255f3ceda5d9",
+  "headline": "Calm weekend, then a stormy stretch of heavy rain and mountain snow next week.",
+  "summary": "High pressure is holding a calm, mostly dry pattern over western Washington through the weekend, with morning fog and only brief drizzle near the coast and hills. Weak disturbances may bring light rain Sunday into Monday. Late Monday, the jet stream, a fast band of high-altitude wind, is expected to steer stronger storms in through midweek. From Tuesday through Thursday, expect breezy winds, heavy lowland rain, and heavy mountain snow, with gusts of 40 to 60 mph possible in the windiest spots. Saturated ground raises landslide risk, coastal flooding is possible, and the Skokomish River is forecast to reach flood stage by Thursday morning. Forecasters are fairly confident in the calm weekend and the stormier turn, but unsure of exact storm tracks and how much rain and snow each system brings.",
+  "changes": "The latest discussion narrows the timing of the strongest storms to Tuesday through Thursday and adds a forecast that the Skokomish River reaches flood stage by Thursday morning. Earlier updates mentioned a dusting of snow in the Cascade passes on Sunday, which is no longer in the forecast.",
+  "signature": "34085e212e87418b",
   "discussions": [
     "AFDSEW_202612041033",
     "AFDSEW_202612041649",
-    "AFDSEW_202612042207"
+    "AFDSEW_202612042207",
+    "AFDSEW_202612050544"
   ]
 }

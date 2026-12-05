@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202612050544",
+  "issued": "2026-12-05T05:44:00+00:00",
+  "headline": "Calm weekend, then a stormy pattern brings heavy rain and mountain snow next week.",
+  "summary": "High pressure is holding a calm, mostly dry pattern over western Washington through the weekend, with weak disturbances bringing light rain Sunday into Monday. Late Monday, the pattern shifts as a series of stronger storms lines up to move in and keep coming through midweek.\n\nExpect cloudy, mostly dry weekend days with morning fog and only brief drizzle near the coast and hills. From Tuesday through Thursday, breezy winds, heavy lowland rain, and heavy snow in the Cascade passes are likely, with gusts possibly reaching 40 to 60 mph in the windiest spots. Saturated ground raises landslide risk, high tides may cause coastal flooding, and the Skokomish River is forecast to reach flood stage by Thursday morning.",
+  "timeline": [
+    {
+      "when": "Tonight into Saturday",
+      "what": "Cloudy and mostly dry, with patchy morning fog and light drizzle near the coast and higher terrain.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Weak systems bring light rain, and the Cascade passes may see a dusting of snow Sunday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Lingering showers continue, then the pattern begins to change late in the day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "The first stronger storm brings wind and moisture, with snow levels falling from about 4000 to 5000 feet to near 3000 feet by late day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Thursday",
+      "what": "A stronger wave brings the heaviest snow and rain, peak high tides, possible gusts of 40 to 60 mph, and river rises.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the calm weekend and the shift to stormier weather next week, but they are uncertain about the exact storm tracks and how much rain and snow each system brings because the computer models still differ.",
+  "hazards": [
+    "Small craft advisory for ocean waters off the Washington coast through Saturday afternoon, for seas of 9 to 12 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Shortwave trough",
+      "definition": "A short-lived dip in the upper-level wind pattern that carries clouds and showers across a region."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The elevation above which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "Land that was recently burned by wildfire. Its soil is less stable, so heavy rain can cause mudslides there."
+    },
+    {
+      "term": "Debris flow",
+      "definition": "A fast-moving mix of mud, rock, and debris that flows down slopes, often during heavy rain."
+    },
+    {
+      "term": "Tidal overflow",
+      "definition": "Seawater spilling over shorelines or seawalls when high tides combine with waves or storm conditions."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A stormier pattern is expected to replace the calm weather starting late Monday.",
+      "about": "late Monday into Tuesday",
+      "stance": "expected",
+      "quote": "The initial wave of moisture and winds looks to move into the region late Monday into Tuesday",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Exact storm tracks and rainfall amounts remain uncertain, so the impacts could shift.",
+      "about": "next week",
+      "stance": "uncertain",
+      "quote": "While the impacts of these storms are highly dependent on the exact track and orientation of these systems, which still remains slightly variable across weather models",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Heavy rain could trigger localized landslides, and burn scars face a debris flow risk.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "Incoming heavy rain will also saturate the ground and increase the threat of localized landslides.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}

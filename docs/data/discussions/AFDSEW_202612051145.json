@@ -1,0 +1,63 @@
+{
+  "id": "AFDSEW_202612051145",
+  "issued": "2026-12-05T11:45:00+00:00",
+  "headline": "Calm, cloudy weekend; a wetter, windier pattern brings heavy rain next week.",
+  "summary": "High pressure is sitting over the region for now, keeping things calm with mostly cloudy skies and patchy fog. A few weak disturbances will pass through Sunday and Monday, but the bigger change arrives by Monday evening, when a series of stronger Pacific storms starts moving in. Forecasters are watching how that pattern shifts, and the exact timing next week is still uncertain.\n\nFor most people, the weekend stays quiet and mild, with highs around 50 and some drizzle along the coast and hills. Sunday night brings a light dusting of snow to the Cascade passes. Next week looks wetter and windier, with breezy winds, heavy rain in the lowlands and mountains, mountain snow, rising rivers, and a possible landslide risk on soggy slopes.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Mostly cloudy and mild, with patchy fog and a little drizzle possible on the coast and hills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Light rain chances build, with a more widespread round of showers Sunday night and a dusting of snow in the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief break in the morning, then a few showers that increase into the evening as the pattern begins to change.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A stronger system brings heavy mountain rain, breezy winds, and higher snow levels around 4,000 to 5,000 feet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Midweek",
+      "what": "More heavy systems bring lowland rain, lower snow levels, and rising rivers, with the Skokomish River expected to reach flood stage later next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the calm weekend and the weak systems on Sunday and Monday, but the timing and details of the stronger storms next week are uncertain, even though the models consistently show a potential for heavy rain over the Olympics and Cascades.",
+  "hazards": [
+    "Small craft advisory for coastal waters and the Grays Harbor bar until 4 PM today, with seas of 9 to 12 feet.",
+    "Possible river rises next week, with the Skokomish River the only one forecast to reach flood stage.",
+    "Isolated landslides possible next week if the heavy rain forecast holds, as soils become saturated.",
+    "Possible localized debris flows near recent burn scars if snow levels stay high."
+  ],
+  "glossary": [
+    {
+      "term": "Shortwave trough",
+      "definition": "A small, fast-moving dip in the upper atmosphere that often brings showers or light rain as it passes over an area."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. It rises and falls with storm temperatures."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Groups of computer model runs that each start from slightly different conditions, used to show how confident forecasters can be about a outcome."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area of land damaged by a recent wildfire. Its bare, charred soil sheds water and debris more easily, raising flood and debris-flow risk."
+    },
+    {
+      "term": "High pressure",
+      "definition": "A large area of sinking air that usually brings calm, dry, and often cloudy weather, rather than storms."
+    }
+  ],
+  "calls": []
+}
