@@ -1,0 +1,158 @@
+FXUS66 KSEW 052232
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+232 PM PST Sat Dec 5 2026
+
+.SYNOPSIS...
+Generally dry conditions for most will continue this weekend
+with high pressure inland. A weak front will bring a slight
+chance of showers to the Olympic Coast and Cascades Sunday and
+Monday. Stronger systems via an atmospheric river setup midweek
+will bring active weather into the region midweek. This will
+increase the risk of flooding, mountain snow, gusty winds for
+portions of the region. 
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH MONDAY NIGHT/...
+A meridional pattern sits across much of the western U.S. this
+weekend with a deep trough over the Rockies, and a ridge along
+the west coast. Surface high pressure sits inland in eastern WA,
+with another trough with a weak cold front offshore. Radar
+remains relatively quiet with shower activity up north, although
+cloud coverage remains plentiful this afternoon due to the front
+offshore. Temperatures this afternoon have climbed into the
+upper 40s to low 50s, and will likely remain there through the
+evening with cloud coverage sticking through tonight. Couple
+patchy areas of fog may develop underneath the stratus overnight
+in the south interior, but otherwise will see overnight
+temperatures dip into the upper 30s and 40s. Temperatures will
+remain steady through the weekend as high pressure departs the
+region to the east. 
+
+The mentioned front offshore will approach the coast Sunday 
+into Monday, and weaken as it comes ashore. The best chance of 
+moisture Sunday is going to be in the mountains, and Olympic 
+Peninsula, where there is a 40-60% chance of showers. Snow
+levels dipping to around 3,000 ft in the Cascades will result in
+some mountain snow in the passes, although amounts remain trace
+or none due to limited moisture. Another frontal system will
+arrive Monday, which will increase the precipitation chances 
+for the coast Monday afternoon, and further inland going into
+Tuesday. More information on potential impacts can be found in
+the long term discussion.
+
+&&
+
+.LONG TERM /TUESDAY THROUGH SATURDAY/...
+The frontal system Monday night will continue into Tuesday as
+ensembles are coming into good agreement on atmospheric river
+conditions beginning Tuesday, and lasting through Thursday
+(based on IVT/moisture transport analysis). This area of
+moisture is being carried southwest over the Pacific with a
+second system, expected to produce the bulk of the precipitation
+Wednesday into Thursday. Here's the timing for the two systems:
+
+Tuesday morning into Wednesday morning: Steady precipitation
+will begin along the coast and Olympics, and eventually spread
+inland into the interior. Most of the precipitation with this
+first round is concentrated in the Olympics and Cascades.
+Lowlands will see anywhere from 0.25-0.75", the Pacific coast
+will see 0.75-1.25" of rain, and the Cascades and Olympics will
+see anywhere from 1-3" of QPF. Snow levels with this system will
+hold between 5,000 to 6,000 ft. This will limit heavy snow
+accumulations to the high Cascade peaks. There is also a 20% 
+chance of thunder Tuesday afternoon. South to southwest wind
+gusts of 30 to 40 mph are also likely.
+
+Wednesday afternoon through Friday morning: Heavier
+precipitation with the second system will develop and move
+through. Lowland precipitation will range from 1-1.25 inches,
+the Pacific coast will see 1.5-3 inches of rain, and the
+mountains could see anywhere from 2-4", with localized amounts
+over 4" over some peaks. Snow levels will drop to 2,500-3.00 ft
+with this system, which will likely result in accumulating snow
+in the mountains (including passes). Snow in the passes will
+range from 6-12", with higher amounts of 1-2' at higher
+elevations. Gusty south to southwest winds of 35 to 45 mph are
+also likely with the coast potentially seeing gusts over 50 mph.
+Additionally, astronomic high tides may result in tidal overflow
+and coastal flooding over portions of the Salish Sea, as well 
+as some Puget Sound locations. High surf conditions may also 
+lead to tidal overflow along the Pacific Coast. Lastly, river 
+flooding due to rainfall is possible, as well as concern of 
+possible landslide and debris flow over burn scar. More can be 
+found in the hydrologic discussion below.
+
+Precipitation will continue Friday into Saturday, but is not
+expected to be as heavy or impactful. Please continue to monitor
+the latest forecast for updates on these systems next week.
+
+HPR
+
+&&
+
+.AVIATION...
+High pressure and light offshore flow will lead to
+stable conditions across western WA tonight. The flow aloft is 
+westerly. Near the surface, the low level air mass remains moist
+with MVFR to IFR conditions returning overnight into Sunday 
+morning, especially over the south sound. VFR conditions are 
+expected by the afternoon in the interior. Light showers are 
+possible near the WA/B.C. border Sunday afternoon due to a weak 
+warm front. 33
+
+KSEA...Mainly mid and high clouds through the TAF period with 
+light S to E wind around 5kt. Low clouds mainly south of the
+terminal Sunday morning. 33
+
+&&
+
+.MARINE...
+Elevated seas continue this weekend with wave heights
+to 10-12 ft covering the coastal waters. South winds will
+increase late Monday and continue through Tuesday with a
+stronger Pacific frontal system. Another strong system cuts 
+through western WA Wednesday and Thursday, with increasing winds
+and building seas. Wind and seas will ease and subside moving 
+into Friday and the weekend. 33
+
+&&
+
+.HYDROLOGY...
+A couple of systems with an atmospheric river pattern are
+expected to produce some hydrologic impacts across portions of
+the region midweek next week. The first system early Tuesday
+into early Wednesday will produce most of the precipitation over
+the mountains, while the second system on Wednesday into
+Thursday will produce heavier precipitation. At this time, the
+only river predicted to have flooding is the Skokomish River
+near Potlatch in Mason County from Wednesday into Saturday, 
+where a hydrologic outlook was issued this afternoon. Additional
+rivers will likely see rises, including a few rivers in the
+North Cascades which are forecasted now to go into action stage,
+including the Skagit and Skykomish Rivers. Additionally, with
+the threat of heavy rainfall (especially with the risk of
+thunderstorms), there will be some potential for burn
+scar debris flow/flash flooding, as well as isolated landslides.
+
+HPR
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...None.
+PZ...Small Craft Advisory until 10 AM PST Monday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

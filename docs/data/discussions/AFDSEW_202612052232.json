@@ -1,0 +1,84 @@
+{
+  "id": "AFDSEW_202612052232",
+  "issued": "2026-12-05T22:32:00+00:00",
+  "headline": "Dry, mild weekend; wet, windy atmospheric river arrives Tuesday and peaks midweek.",
+  "summary": "A ridge of high pressure sits along the West Coast while a deep trough sits over the Rockies. Forecasters call this a meridional pattern, meaning the flow runs mostly north to south. High pressure over eastern Washington keeps the weekend mostly dry. Behind that, the pattern is changing. A plume of moist air over the Pacific is forming an atmospheric river aimed at western Washington from Tuesday through Thursday.\n\nExpect mostly cloudy, mild days with only a few showers near the Olympics and Cascades Sunday and Monday. Snow in the passes will be minor. Tuesday brings steady rain, mostly in the mountains. Wednesday and Thursday bring the heavier rain, mountain snow in the passes, and strong south winds, with the coast seeing the strongest gusts. Rivers in the North Cascades may rise, and high tides and surf could cause coastal flooding. Burn scars may see debris flows.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly cloudy and mild, with patchy fog possible in the south interior.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A weak front brings a few showers mainly to the Olympics and Cascades, with little snow in the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Steady rain starts along the coast and spreads inland, with the mountains getting the most and gusty south winds.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "The heavier atmospheric river rain arrives, with mountain snow, strong winds, and possible river and coastal flooding.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Rain continues but is expected to be lighter and less impactful.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are more confident that a wet atmospheric river arrives midweek, since ensemble models agree more closely, but they give amounts, snow levels, and wind speeds as ranges, so the details could shift.",
+  "hazards": [
+    "Small Craft Advisory for coastal waters until 10 AM Monday.",
+    "Hydrologic outlook for the Skokomish River near Potlatch in Mason County from Wednesday into Saturday, with flooding possible.",
+    "Possible, not yet issued: river rises in the Skagit and Skykomish, coastal flooding from high tides, burn-scar debris flows and landslides, and coastal gusts over 50 mph."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere that can deliver heavy rain and snow when it reaches land."
+    },
+    {
+      "term": "Meridional pattern",
+      "definition": "A large-scale flow pattern in which the jet stream and weather systems move mostly north and south rather than east and west."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of forecast runs from one model with slightly different starting conditions, used to judge how confident forecasters can be."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation over a given period."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which snow is expected to fall, which determines how far down the mountains snow will reach."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area burned by a wildfire, where the soil has lost its ability to absorb rain, so heavy rain can cause debris flows and flash flooding."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The atmospheric river is likely to bring steady rain from Tuesday through Thursday, as the models increasingly agree.",
+      "about": "Tuesday through Thursday",
+      "stance": "expected",
+      "possible": null,
+      "quote": "ensembles are coming into good agreement on atmospheric river conditions beginning Tuesday, and lasting through Thursday",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "High tides combined with the storm could cause coastal flooding in parts of the Salish Sea and Puget Sound.",
+      "about": "Wednesday afternoon through Friday morning",
+      "stance": "possible",
+      "quote": "astronomic high tides may result in tidal overflow and coastal flooding over portions of the Salish Sea",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

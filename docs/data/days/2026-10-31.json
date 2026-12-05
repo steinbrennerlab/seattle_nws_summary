@@ -1,12 +1,10 @@
 {
   "date": "2026-10-31",
-  "headline": "Dense fog and frost early Sunday, then dry through Monday before wetter weather midweek.",
-  "summary": "A weakening low-pressure system is moving inland to the south, and a ridge of high pressure is building over western Washington behind it. That brings a dry stretch through Monday, with cold, clear nights, frost, and fog in the mornings and sun breaks in the afternoons. Temperatures stay near normal, with highs in the low to mid 50s. Sunday morning looks foggy, with dense fog expected across much of the lowlands. Monday brings only a low chance of rain, mainly on the coast and Olympic Peninsula. Light rain is possible Tuesday as a weakening front crosses. From Wednesday on, a series of systems moves through, and Friday's looks strongest, likely bringing breezy winds, widespread lowland rain, and mountain snow. Details later in the week remain uncertain.",
-  "changes": "The evening discussion added a Dense Fog Advisory for Sunday morning across much of the Puget Sound lowlands, which the morning forecast had only hinted at. The outlook for Wednesday through Friday also turned wetter, with a series of systems rather than just a weak one Wednesday.",
-  "signature": "20fd6855960df7cb",
+  "headline": "Dry start to the week after foggy Sunday; wetter, windier weather returns Wednesday.",
+  "summary": "A high-pressure system, which brings calm, sinking air, is holding over the region for now. That means cold, damp air near the ground tonight, with frost and widespread dense fog spreading across the lowlands, including the Seattle area and the Chehalis valleys. Lows will be in the 30s. Through Monday, expect mostly dry weather with near-normal temperatures and morning fog giving way to some sunshine. Light rain may reach the coast and Olympic Peninsula Monday and linger into Tuesday as a weakening front crosses. Wetter, more unsettled weather arrives Wednesday and continues, with the strongest system expected Friday, bringing breezy winds, widespread lowland rain, and mountain snow. Forecasters are less sure about the details next weekend.",
+  "changes": "",
+  "signature": "3290a8c8e7bfdfa6",
   "discussions": [
-    "AFDSEW_202610311531",
-    "AFDSEW_202610312019",
     "AFDSEW_202611010334"
   ]
 }

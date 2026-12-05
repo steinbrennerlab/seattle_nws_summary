@@ -1,10 +1,12 @@
 {
   "date": "2026-12-05",
-  "headline": "Calm, mild weekend; a wetter, windier storm pattern arrives next week.",
-  "summary": "High pressure, which means settled, calm weather, is parked over the region, bringing a quiet, mostly cloudy weekend with patchy fog, highs near 50, and some drizzle along the coast and hills. A few weak disturbances pass through Sunday and Monday, and a light dusting of snow is possible over the Cascade passes Sunday night. The bigger change comes Monday evening, when a series of stronger Pacific storms starts moving in. Forecasters are fairly confident about the quiet weekend but less sure of the exact timing next week, though the models consistently point to heavy rain over the Olympics and Cascades. Expect a wetter, windier stretch with heavy rain in lowlands and mountains, mountain snow, rising rivers, and a chance of isolated landslides on soggy slopes.",
-  "changes": "",
-  "signature": "542a6a4d2966c5cd",
+  "headline": "Dry weekend; wet, windy atmospheric river brings heavy rain and mountain snow Tuesday through Thursday.",
+  "summary": "A high-pressure ridge along the West Coast and a deep trough over the Rockies are steering air mostly north to south. High pressure over eastern Washington keeps the weekend mostly dry and mild, with only a few mountain showers. Then a plume of moist Pacific air forms an atmospheric river, a narrow band of heavy moisture, aimed at western Washington from Tuesday through Thursday. Rain starts Tuesday, mostly in the mountains, and peaks Wednesday and Thursday with snow in the passes and strong south winds. Rivers may rise, high tides could flood the coast, and burn scars could see debris flows. Forecasters are more confident in this midweek wet spell, but exact amounts and winds remain uncertain.",
+  "changes": "The latest update firms up the midweek atmospheric river, now timed from Tuesday through Thursday, and forecasters are more confident in it than before. The weekend also looks drier, with the earlier fog and drizzle no longer mentioned.",
+  "signature": "7758824218103663",
   "discussions": [
-    "AFDSEW_202612051145"
+    "AFDSEW_202612051145",
+    "AFDSEW_202612051640",
+    "AFDSEW_202612052232"
   ]
 }

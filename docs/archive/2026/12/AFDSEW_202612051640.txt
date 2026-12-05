@@ -1,0 +1,172 @@
+FXUS66 KSEW 051640
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+840 AM PST Sat Dec 5 2026
+
+.SYNOPSIS...
+Calmer and more benign weather will settle into the region this
+weekend, with cloudy skies and patchy morning fog. A weak 
+system will bring chances for light precipitation Sunday 
+afternoon into Monday. A pattern change is on track by Monday
+evening as a series of stronger systems bring in breezy winds 
+and heavy lowland rain and mountain snow next week, alongside 
+increasing potential for coastal flooding.
+
+&&
+
+.SHORT TERM /TODAY THROUGH MONDAY/...
+Forecast below remains on track for the morning update. -HPR
+
+High pressure over the region today with drier conditions,
+isolated areas of fog and mostly cloudy skies. Some areas along
+the coast and over higher terrain may see some brief drizzle 
+leading to trace amounts of accumulation. High temperatures
+mainly in the upper 40s to near 50 F this afternoon with
+overnight lows in the mid to upper 30s. A series of shortwave 
+troughs will cross the region Sunday afternoon and Sunday 
+night, bringing chances for light precipitation across western 
+Washington. Chances for light rain increase along the coast 
+during the day Sunday, with an additional disturbance bringing 
+more widespread chances for precipitation Sunday night. With 
+snow levels around 2000-3000 feet, the Cascade Passes will 
+likely see a dusting of snow Sunday night. Temperatures on
+Sunday very similar to Monday with highs in the upper 40s to
+near 50 F and lows in the mid 30s to near 40 F.
+
+Brief upper-ridging on Monday but a few showers are favored to
+linger. High temperatures again in the upper 40s to near 50 F, a
+carbon copy of Saturday and Sunday's as persistence forecasting
+in that regard appears to be the method. Precipitation amounts
+generally light during the day but will increase into the
+evening hours.
+
+&&
+
+.LONG TERM /MONDAY NIGHT THROUGH FRIDAY/...
+A couple of stronger systems are expected to impact the region
+next week. The initial wave of moisture and winds looks to move
+into the region late Monday into Tuesday, with a potential 
+brief lull early Wednesday before an even stronger wave moves 
+in. While the impacts of these storms are highly dependent on 
+the exact track and orientation of these systems, which still 
+remains slightly variable across weather models, a range of 
+impacts are anticipated next week:
+
+* WIND: Breezy conditions are expected to develop at times
+  Tuesday through at least Thursday, with the strongest winds
+  expected along the coast and across the northern interior.
+  Maximum wind gusts midweek could reach the ballpark of 40-60 
+  mph in the windiest spots.
+
+* HEAVY RAIN: The heaviest rain is favored late Monday through
+  Thursday, with a brief lull possible in between systems. Total
+  rainfall amounts will be highly dependent on the exact storm
+  tracks and orientation of incoming precipitation. Incoming
+  heavy rain will also saturate the ground and increase the
+  threat of localized landslides. Burn scars will also face an
+  elevated risk of debris flows in heavy rain and thunderstorms.
+
+* HEAVY SNOW: Snow levels around 4000-5000 feet early Tuesday
+  will lower to near or below 3000-3500 feet by late Tuesday,
+  resulting in periods of heavy snow through the Cascade Passes
+  through next week. Several inches of accumulating snow through
+  the Cascade Passes is possible with each wave of
+  precipitation, with the second wave later Wednesday into
+  Thursday forecast to bring the heaviest snowfall rates.
+  Snowfall accumulations of 1 to 2 feet are possible over higher
+  terrain of the mountains.
+
+* COASTAL FLOODING: Astronomical tides will increase next week
+  and peak midweek, leading to potential tidal overflow. The
+  highest potential will be along the Salish Sea coastlines,
+  with additional tidal overflow possible along the Puget Sound
+  coastlines. Large waves and potential high surf conditions
+  Thursday may also increase potential for tidal overflow along
+  the Pacific coast.
+
+* RIVER FLOODING: Heavy rainfall will cause rises to area
+  rivers, with localized flooding possible. While widespread
+  river flooding is not expected at this time, the Skokomish 
+  River is forecast to enter flood stage by Thursday morning.
+
+15/HPR
+
+&&
+
+.AVIATION...
+High pressure and light offshore flow across western
+WA today. The flow aloft is light SW to W. Pockets of low level
+clouds near the surface is resulting in MVFR to IFR conditions
+this morning. We should see improving conditions by 18-21z with
+VFR conditions expected. MVFR to IFR conditions will return
+overnight under similar conditions. 33
+
+KSEA...MVFR ceilings currently and will persist through at 
+least the morning with most fog likely to remain south of the 
+terminal. Gradual improvement through the morning to VFR in the
+afternoon. Winds remain light from the south/southeast. 33
+
+&&
+
+.MARINE...
+High pressure over the waters this the weekend, with 
+generally benign winds. However, the main impacts in the short 
+term is seas, where a small craft advisory is in effect for the 
+coastal waters and Grays Harbor Bar for seas of 9 to 12 ft. The 
+seas will likely remain elevated into next week as a couple of 
+stronger systems will arrive Monday into Tuesday, and midweek. 
+Seas with these systems will increase to 12 to 14 ft Sunday 
+through Tuesday, and build to 16 to 20 ft Wednesday through 
+Thursday before decreasing towards the week but still above 10 
+ft. The Monday system will bring the next best chance of small 
+craft winds to the coastal waters, and eventually all waters 
+going into Tuesday, and again Wednesday into Thursday. There is 
+a 50-70% chance of gusts getting up to gale force with both of 
+these systems.
+
+&&
+
+.HYDROLOGY...
+A series of weak systems will bring light precipitation to the 
+region Sunday into Monday. No flooding is expected through 
+Monday, through slight rises to area rivers may be possible.
+
+Flooding concerns will increase into the middle and end of next
+week as a series of stronger systems move into the region, 
+bringing periods of heavy precipitation.
+
+The timing and evolution of the weather next week still remains
+somewhat uncertain, though ensembles consistently show 
+potential for several inches of liquid precipitation over the 
+Olympics and Cascades next week. Snow levels will start out 
+relatively higher (4000-5000 ft) on Tuesday, lowering to around 
+3000-3500 ft midweek. This will likely cause rises to area 
+rivers, though the only river currently forecast to reach flood 
+stage later next week is the Skokomish River. Additionally, 
+soils are becoming saturated and are inching closer to landslide
+thresholds; isolated landslides cannot be ruled out if the 
+forecasts for heavy rain pan out next week. Burn scars will also
+need to be monitored, with localized debris flows possible if 
+snow levels are high enough.
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...None.
+PZ...Small Craft Advisory until 4 PM PST this afternoon for Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville Out 
+     10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-Grays Harbor Bar.
+
+     Small Craft Advisory until 4 AM PST Sunday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville 10 To 60 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm.
+
+&&
+
+$$

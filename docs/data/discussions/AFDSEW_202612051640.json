@@ -1,0 +1,81 @@
+{
+  "id": "AFDSEW_202612051640",
+  "issued": "2026-12-05T16:40:00+00:00",
+  "headline": "Calm, cloudy weekend; a stormy stretch with heavy rain and mountain snow arrives next week.",
+  "summary": "High pressure brings a calm, mostly cloudy stretch this weekend, with patches of morning fog. Forecasters expect a pattern change by Monday evening, when a series of stronger storm systems moves in and stays through the middle of next week.\n\nFor most people, the weekend means light rain and drizzle Sunday into Monday, with temperatures holding in the upper 40s to near 50. Next week turns wet and breezy, with heavy rain in lowland and mountain areas, gusty winds along the coast and northern interior, and snow in the Cascade passes. Tides peak midweek, raising the risk of coastal flooding, and rivers will rise.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "High pressure keeps things drier, with mostly cloudy skies, patchy fog, and highs in the upper 40s to near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Weak disturbances bring light rain, with a dusting of snow possible in the Cascade passes Sunday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A few showers linger, with precipitation increasing into the evening as the pattern begins to change.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "Stronger storms bring heavy rain, breezy to gusty winds, heavy mountain snow, and rising tides and rivers.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure about the calm weekend and a wetter pattern next week, but the exact storm tracks still vary between models, so rain totals, wind strength, and snow amounts remain uncertain.",
+  "hazards": [
+    "Small craft advisories for rough seas on the coastal waters, in effect through early Sunday.",
+    "No land watches or warnings are in effect; flood and landslide risks are being watched for next week."
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is expected to fall. When it drops, snow reaches lower valleys and passes."
+    },
+    {
+      "term": "Shortwave trough",
+      "definition": "A small, fast-moving dip in the upper atmosphere that brings clouds and light showers as it passes."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of forecast runs from one computer model, each started slightly differently. When they agree, confidence is higher; when they spread out, the outcome is less certain."
+    },
+    {
+      "term": "Persistence forecasting",
+      "definition": "Predicting that tomorrow will look like today. Forecasters use it when they see no clear reason for a change."
+    },
+    {
+      "term": "Debris flow",
+      "definition": "A fast, muddy slide of rock, soil, and debris down a slope or channel. Burn scars from recent wildfires are especially prone to them in heavy rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Stronger storm systems are expected to arrive next week, a clear shift from the calm weekend.",
+      "about": "Monday night through Friday",
+      "stance": "expected",
+      "quote": "A couple of stronger systems are expected to impact the region next week.",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "The exact storm tracks are still uncertain, so the rain, wind, and snow impacts could shift.",
+      "about": "Tuesday through Thursday",
+      "stance": "uncertain",
+      "quote": "the impacts of these storms are highly dependent on the exact track and orientation of these systems, which still remains slightly variable across weather models",
+      "source": "long_term",
+      "signer": "15"
+    },
+    {
+      "claim": "Heavy snow could bring 1 to 2 feet of accumulation over the higher mountains.",
+      "about": "Next week",
+      "stance": "possible",
+      "quote": "Snowfall accumulations of 1 to 2 feet are possible over higher terrain of the mountains.",
+      "source": "long_term",
+      "signer": "15"
+    }
+  ]
+}
