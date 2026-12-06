@@ -1,26 +1,26 @@
 {
-  "start": "2026-11-28",
-  "end": "2026-12-03",
-  "headline": "A wet, windy Monday storm gave way to quiet weather; forecasters now eye stormier days ahead.",
-  "summary": "Forecasters began the period expecting a break on Saturday, then a Pacific storm arriving Monday with heavy rain, gusty winds, mountain snow and some coastal flooding risk. That call held, though uncertainty over the storm's exact track stayed in the discussions through Sunday. By Monday the storm was weakening as it moved north, and flooding worries shrank to one river and a minor coastal advisory. Forecasters also kept trimming the rest of the week. High pressure aloft and a storm track pushed toward California meant only weak systems, which brought a gray, foggy Wednesday and some rain and mountain snow around Thursday.\n\nLooking ahead, forecasters are confident in a mostly dry, cloudy Friday and Saturday under a ridge of high pressure, with chilly nights and some morning fog. The bigger question is next week. Since Tuesday they have flagged a possible shift to a stormier pattern. By Wednesday that became a specific idea: an atmospheric river, a long band of Pacific moisture, that could bring heavy rain, heavy mountain snow and strong winds. As of Thursday, forecasters expect these to arrive around midweek, a bit later than they thought earlier in the day. Where the storms track, and so how bad things get locally, is still uncertain.\n\nGlossary: Ridge of high pressure: a zone of sinking air aloft that usually means dry weather. Atmospheric river: a long, narrow band of moisture streaming in from the Pacific that can bring heavy rain and mountain snow. Convergence zone: a band where winds meet over Puget Sound and set off showers. Upper-level low: an area of low pressure high in the atmosphere.",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "headline": "Forecasters kept a calm weekend in view while next week's atmospheric river came into focus.",
+  "summary": "The week began with a string of weak Pacific systems separated by brief ridges of high pressure. A low moved ashore Monday night with gusty winds, and the only real flood concern was the Skokomish River. Over the next few days the picture stayed steady: some rain and mountain snow Thursday, then a ridge of high pressure building for a mostly dry, cloudy, foggy weekend. Forecasters held to that call throughout, and by Sunday they described a large high over Idaho keeping things calm and cool, with highs in the 50s.\n\nThe bigger story was the pattern change expected next week. Early in the week forecasters only hinted at a stormier stretch and were unsure about it. By Wednesday they pointed to a possible atmospheric river (a long stream of Pacific moisture) but said it was aimed at British Columbia and could shift. By Friday and Saturday they were fairly confident of heavy lowland rain, heavy mountain snow, gusty winds, and flood risk, mainly Tuesday through Thursday, with the Skokomish River the main concern. The latest outlook says rain returns Monday afternoon, with the strongest weather Wednesday into Thursday. Forecasters remain unsure of rain and snow totals, snow levels, and exactly where flooding will hit.",
   "turning_points": [
     {
-      "date": "Sun Nov 29",
-      "what": "Forecasters still disagreed on the Monday storm's track, leaving wind strength uncertain, while the later-week outlook turned mostly dry."
-    },
-    {
-      "date": "Mon Nov 30",
-      "what": "Flood worries narrowed to one river and a minor coastal advisory, and the late-week system was expected to fall apart with little impact."
-    },
-    {
       "date": "Wed Dec 2",
-      "what": "Talk of a more active pattern became a specific possible atmospheric river by Tuesday, though it was aimed at British Columbia."
+      "what": "Vague hints of a more active pattern became a specific possible atmospheric river by Tuesday, though it was aimed at British Columbia and its track could shift."
     },
     {
       "date": "Thu Dec 3",
-      "what": "The stormy pattern's start slipped back to around midweek, while the dry Friday and Saturday held steady."
+      "what": "The start of the wet pattern moved back from as early as Monday night to around midweek, while the dry Friday and Saturday held steady."
+    },
+    {
+      "date": "Fri Dec 4",
+      "what": "Forecasters narrowed the strongest storms to Tuesday through Thursday and added a forecast for the Skokomish River to reach flood stage by Thursday morning."
+    },
+    {
+      "date": "Sat Dec 5",
+      "what": "Confidence rose that an atmospheric river would hit Tuesday through Thursday, with heavy rain, mountain snow, and flood and debris-flow risks."
     }
   ],
-  "signature": "94b7d56c6ba1d064",
-  "written": "2026-12-04"
+  "signature": "2ce48a44969c74b4",
+  "written": "2026-12-06"
 }

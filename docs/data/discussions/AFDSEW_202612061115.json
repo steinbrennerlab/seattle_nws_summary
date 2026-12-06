@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612061115",
+  "issued": "2026-12-06T11:15:00+00:00",
+  "headline": "Dry weather holds through Monday, then a wet, windy atmospheric river pattern arrives midweek.",
+  "summary": "A large area of high pressure centered over Idaho is keeping western Washington calm and mostly dry through Monday. A weak front brings only a slight chance of showers to the coast and Cascades. Midweek, the high shifts south, and a low pressure system over the Gulf of Alaska pulls a plume of Pacific moisture, called an atmospheric river, toward the region. Forecasters expect a brief lull Friday, then another, weaker front Saturday night.\n\nThe weekend will be cool and mostly dry, with highs in the 50s and chilly, foggy mornings. Rain returns Monday afternoon and lasts into Tuesday, with more falling in the Cascades. The bigger change comes Wednesday into Thursday, when breezy winds and heavier rain arrive. Snow will fall in the mountains, and snow levels will drop toward the passes. The Skokomish River on the Olympic Peninsula is the main flooding concern, and some North Cascades rivers may rise.",
+  "timeline": [
+    {
+      "when": "Today through Tonight",
+      "what": "Mostly dry, with patchy morning fog and a few light showers possible on the north coast and northern Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday afternoon into Tuesday",
+      "what": "Rain returns and lasts into Tuesday, with more falling in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "Breezy winds and heavier atmospheric river rain arrive, with snow levels falling to pass level by Thursday evening.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into Saturday night",
+      "what": "Rain tapers off Friday, then a weaker front reaches the coast Saturday night.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the dry weekend and the wetter midweek pattern, but less sure of the details: models disagree on whether a brief Wednesday morning break in the rain will happen, and possible wind headlines will be judged closer to the time.",
+  "hazards": [
+    "Small Craft Advisory for coastal waters from Cape Flattery to Point Grenville until 10 AM Monday.",
+    "Hydrologic outlook for the Skokomish River near Potlatch, where flooding is possible from Wednesday into Saturday.",
+    "Possible, not yet issued: heavy rain could bring debris flows in burn scars, isolated landslides, and river rises in the North Cascades."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A long area of high pressure high in the atmosphere that usually brings calm, dry weather at the surface."
+    },
+    {
+      "term": "Shortwave",
+      "definition": "A small, fast-moving disturbance in the upper atmosphere that can trigger showers or clouds."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A narrow band of concentrated moisture flowing from the Pacific that can produce heavy, prolonged rain and snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation, usually in inches of rain."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of forecast model runs with slightly different starting conditions, used to show how much uncertainty there is."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A wet, windy atmospheric river pattern is expected to arrive midweek.",
+      "about": "Wednesday through Thursday",
+      "stance": "expected",
+      "quote": "to give rise to an atmospheric river style scenario",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Forecasters doubt that the models' brief Wednesday morning break in the rain will happen.",
+      "about": "Wednesday",
+      "stance": "doubtful",
+      "quote": "the ensembles introduce enough noise to the pattern to almost make any break null and void",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Flooding on the Skokomish River is possible with the midweek heavy rain.",
+      "about": "Wednesday through Thursday",
+      "stance": "possible",
+      "quote": "These sort of amounts could give rise to hydrologic concerns, especially for the Skokomish River.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}
