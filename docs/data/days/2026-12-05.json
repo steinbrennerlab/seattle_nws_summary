@@ -1,12 +1,13 @@
 {
   "date": "2026-12-05",
-  "headline": "Dry weekend; wet, windy atmospheric river brings heavy rain and mountain snow Tuesday through Thursday.",
-  "summary": "A high-pressure ridge along the West Coast and a deep trough over the Rockies are steering air mostly north to south. High pressure over eastern Washington keeps the weekend mostly dry and mild, with only a few mountain showers. Then a plume of moist Pacific air forms an atmospheric river, a narrow band of heavy moisture, aimed at western Washington from Tuesday through Thursday. Rain starts Tuesday, mostly in the mountains, and peaks Wednesday and Thursday with snow in the passes and strong south winds. Rivers may rise, high tides could flood the coast, and burn scars could see debris flows. Forecasters are more confident in this midweek wet spell, but exact amounts and winds remain uncertain.",
-  "changes": "The latest update firms up the midweek atmospheric river, now timed from Tuesday through Thursday, and forecasters are more confident in it than before. The weekend also looks drier, with the earlier fog and drizzle no longer mentioned.",
-  "signature": "7758824218103663",
+  "headline": "Dry weekend; an atmospheric river brings heavy rain, mountain snow, and flood risk midweek.",
+  "summary": "A ridge of high pressure off the West Coast and a deep dip in the upper-level winds over the Rockies are steering air north to south. That keeps western Washington mostly dry this weekend, with cloudy skies and a few showers possible over the Olympics and north Cascades. Early next week a weak front fades, then a long plume of Pacific moisture, called an atmospheric river, aims at the region Tuesday through late next week. Tuesday brings steady rain, mostly in the mountains. Wednesday and Thursday look wettest, with heavy rain, snow in the passes, and gusty south winds. Coastal and river flooding is possible, and debris flows could hit recent burn scars. Forecasters are fairly confident in the wet midweek pattern, but totals, snow levels, and flood locations are still uncertain.",
+  "changes": "Morning discussions described a calm weekend with drizzle and left the timing of next week's storms open. By the evening discussion, the storms were pinned to an atmospheric river from Tuesday through Thursday, and confidence in a wet midweek had risen.",
+  "signature": "3466930248c2ad7f",
   "discussions": [
     "AFDSEW_202612051145",
     "AFDSEW_202612051640",
-    "AFDSEW_202612052232"
+    "AFDSEW_202612052232",
+    "AFDSEW_202612060354"
   ]
 }

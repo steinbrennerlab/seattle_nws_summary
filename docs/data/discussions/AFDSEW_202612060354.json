@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612060354",
+  "issued": "2026-12-06T03:54:00+00:00",
+  "headline": "Dry weekend, then an atmospheric river brings heavy rain, mountain snow, and flood risk midweek.",
+  "summary": "A ridge of high pressure along the West Coast and a deep trough over the Rockies are keeping western Washington mostly dry this weekend, with high pressure inland. A weak front offshore weakens as it nears land early next week. After that, the pattern shifts: a long plume of moisture from the Pacific, called an atmospheric river, aims at the region and brings a series of stronger systems from Tuesday into late next week.\n\nThis weekend stays quiet, with clouds, cool nights, and perhaps a few showers over the Olympics and north Cascades. Tuesday through Thursday looks like the wettest stretch, with steady rain, heavier rain Wednesday into Thursday, gusty south winds, and snow in the passes. Coastal and river flooding is possible, and burn scars face debris flow and landslide concerns.",
+  "timeline": [
+    {
+      "when": "Tonight through Sunday",
+      "what": "Mostly dry and cloudy, with patchy fog inland and a few showers near the Olympics and north Cascades Sunday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night",
+      "what": "The next system arrives, and rain spreads across the whole region by Tuesday morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "Steady rain starts Tuesday, then heavier rain Wednesday into Thursday, with mountain snow, gusty winds, and flood risk.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Rain continues but is expected to be less heavy and less impactful.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident a wet, stormy midweek pattern is coming because the models are increasingly in agreement, but the exact rain totals, snow levels, and which rivers flood are less settled, so they urge people to watch for updates.",
+  "hazards": [
+    "Small Craft Advisory for Washington coastal waters until 10 AM Monday",
+    "Hydrologic outlook for the Skokomish River in Mason County, Wednesday into Saturday",
+    "Expected midweek flood risk for rivers, Puget Sound and Salish Sea shorelines, burn scars, and steep terrain",
+    "Expected gusty south winds, with gusts over 50 mph possible on the coast Wednesday into Thursday"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the air, often flowing from the Pacific toward the coast, that can produce heavy rain and snow."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that typically brings drier, calmer weather where it sits."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere that often brings clouds, unsettled weather, and storms."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, which is the forecast amount of liquid precipitation expected over a period."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area burned by a wildfire, where soil has lost its ability to absorb water, so heavy rain can cause debris flows and landslides."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The region is expected to see a series of progressively stronger weather systems in the second half of next week.",
+      "about": "later half of the coming week",
+      "stance": "expected",
+      "quote": "This will open the door for a series of progressively stronger systems to impact the region into the later half of the coming week.",
+      "source": "short_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Skokomish River is the only river forecast to flood at this time.",
+      "about": "Wednesday into Saturday",
+      "stance": "expected",
+      "quote": "the only river predicted to have flooding is the Skokomish River near Potlatch in Mason County from Wednesday into Saturday",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "High tides could cause coastal flooding in parts of the Salish Sea and Puget Sound.",
+      "about": "Wednesday into Thursday",
+      "stance": "possible",
+      "quote": "astronomic high tides may result in tidal overflow and coastal flooding over portions of the Salish Sea, as well as some Puget Sound locations.",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}
