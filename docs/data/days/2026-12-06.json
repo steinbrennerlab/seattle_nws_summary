@@ -1,10 +1,12 @@
 {
   "date": "2026-12-06",
-  "headline": "Dry, cool weekend ahead; a wet, windy storm pattern arrives midweek, with river flooding possible.",
-  "summary": "A large high pressure system over Idaho keeps western Washington calm and mostly dry through Monday. Midweek, that high shifts south, and a low over the Gulf of Alaska pulls a plume of Pacific moisture toward the region. The weekend stays cool and mostly dry, with highs in the 50s and foggy mornings. Rain returns Monday afternoon and continues into Tuesday, with more in the Cascades. The bigger change comes Wednesday into Thursday, with breezy winds, heavier rain, and snow in the mountains, dropping toward the passes. The Skokomish River on the Olympic Peninsula is the main flooding concern, and some North Cascades rivers may rise. Forecasters are fairly confident in the overall pattern but less sure of the details.",
-  "changes": "",
-  "signature": "4de8248e50784183",
+  "headline": "Atmospheric river brings wet, windy, possibly snowy weather Tuesday through Thursday.",
+  "summary": "A high-pressure system that kept western Washington dry is weakening and moving east. A strong jet stream, the fast band of wind high in the atmosphere, is setting up off British Columbia and pulling Pacific moisture toward us, forming an atmospheric river, a long plume of moisture aimed at the coast. Monday is a brief lull. Tuesday brings steady rain, mountain snow, and gusty south winds. Wednesday is a break before a stronger Thursday storm with heavy rain, snow levels dropping to around 2,000 feet, and possible gusts over 50 mph in the northwest. Flooding is most likely on the Skokomish River, and conditions should ease Friday. Forecasters are confident about Tuesday but less sure about Thursday and the weekend.",
+  "changes": "Rain now holds off until Tuesday rather than starting Monday afternoon, and the atmospheric river is named outright as the driver. Thursday's storm has become the main concern, with snow levels lower and wind gusts possibly over 50 mph.",
+  "signature": "e288ef90e36a814f",
   "discussions": [
-    "AFDSEW_202612061115"
+    "AFDSEW_202612061115",
+    "AFDSEW_202612061639",
+    "AFDSEW_202612062206"
   ]
 }

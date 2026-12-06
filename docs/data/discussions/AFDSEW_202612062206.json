@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612062206",
+  "issued": "2026-12-06T22:06:00+00:00",
+  "headline": "Atmospheric river brings wet, windy, possibly snowy weather Tuesday through Thursday.",
+  "summary": "A high-pressure system that has kept things mostly dry is weakening and moving east. A strong jet stream, the fast band of wind high in the atmosphere, is setting up off British Columbia and northwest Washington and pulling moisture from the southwest Pacific. That creates an atmospheric river, a long plume of moisture aimed at our coast, which keeps western Washington wet from Tuesday through Thursday.\n\nMonday brings a brief lull, with only a few mountain showers. Tuesday brings steady rain, mountain snow, and gusty south winds. Wednesday is a break before Thursday's stronger storm, with heavy rain, snow levels dropping to about 2,000 feet, and gusts over 50 mph possible in the northwest. Flooding is most likely on the Skokomish River, and conditions should ease Friday.",
+  "timeline": [
+    {
+      "when": "Tonight through Monday",
+      "what": "A weak front brings a slight chance of showers to the coast and mountains, then a lull on Monday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "The first atmospheric river system brings steady rain, heaviest in the northern Cascades and west Olympics, plus mountain snow and gusty winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break comes between the two systems.",
+      "source": "long_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The stronger second system brings the heaviest rain, snow levels near 2,000 feet, possible gusts over 50 mph, and high surf on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into the weekend",
+      "what": "The atmospheric river winds down Friday, with showers possible but significant weather unlikely.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters sound confident the wet pattern arrives Tuesday, but the stronger Thursday system and the outlook for the weekend carry more uncertainty, with the weekend threat described as low for now.",
+  "hazards": [
+    "Winter storm watch for the Cascades of Whatcom and Skagit counties above 4,000 feet, from Monday afternoon through late Tuesday night.",
+    "Small craft advisory for coastal waters until 4 PM Monday.",
+    "Moderate flooding forecast on the Skokomish River, with the Skagit and Skykomish rivers rising but staying below flood stage.",
+    "Possible debris flows from burn scars and isolated landslides during heavy rain.",
+    "Possible high tides causing overflow in Puget Sound and high surf on the Pacific Coast Thursday.",
+    "Wind gusts over 50 mph possible Thursday in northwest areas."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere that can produce heavy rain and snow when it reaches land."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast-moving current of air high in the atmosphere that steers weather systems and often marks where storms form or strengthen."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere, usually linked to unsettled weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is expected to fall, below which precipitation will be rain."
+    },
+    {
+      "term": "QPF (quantitative precipitation forecast)",
+      "definition": "A forecast of how much liquid precipitation, measured in inches of rain or melted snow, will fall over a set area and time."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of forecast model runs with slightly different starting conditions, used to gauge how confident forecasters can be about a future outcome."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The second system on Thursday is expected to be stronger and wetter than the first.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "This second system is the stronger of the two systems, with more moisture",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Showers may linger into next weekend, but significant weather looks unlikely.",
+      "about": "next weekend",
+      "stance": "uncertain",
+      "quote": "ensembles keep the chance of precipitation going through next weekend",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

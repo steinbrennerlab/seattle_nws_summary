@@ -1,0 +1,170 @@
+FXUS66 KSEW 061639
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+839 AM PST Sun Dec 6 2026
+
+.SYNOPSIS...
+Dry conditions for most of western Washington will continue today 
+into Monday thanks to inland high pressure while a weak front brings
+a slight chance of showers to the Olympic Coast and Cascades. 
+Stronger systems starting midweek will bring active weather back to 
+the area. Significant rainfall will be possible via a developing 
+atmospheric river setup. This will increase the risk of flooding, 
+mountain snow, gusty winds for portions of the region.
+
+&&
+
+.SHORT TERM /TODAY THROUGH TUESDAY/...
+Areas of dense fog continue this morning in the south sound,
+though WSDOT cameras show some improvement in some areas. This
+will linger through late this morning. The remainder of the
+forecast below is on track for the morning update. -HPR
+
+Pervasive upper level ridging with the ridge axis centered over
+W ID will keep conditions benign over W WA for much of the 
+weekend. Latest satellite imagery showing only high clouds over 
+much of the CWA this early morning and this has allowed the more
+fog prone locations to see some reduced visibilities that will 
+likely linger beyond sunrise. This has also allowed for some 
+brisk morning temperatures with obs around the area getting down
+into the lower to mid 30s...while locations along the Strait 
+and down the coast are reporting lower to mid 40s.
+
+An upper level low plunging down to the CA coast will deform the 
+ridge enough to allow a shortwave to develop off the WA coast this 
+morning. Models largely fizzle this feature out as it shifts 
+eastward throughout the day and upper level ridging builds over the 
+eastern Pacific. Still, enough moisture remains present which could 
+result in low-grade PoPs along the north coast and in the northern 
+half of the Cascades, but generally dry conditions are expected to 
+persist elsewhere.
+
+Although the ridge pushes inland Monday, a frontal system almost 
+directly behind the ridge axis will bring better chances for 
+rainfall starting Monday afternoon and continuing into Tuesday as 
+the associated shortwave lingers. Lowland rainfall is expected to 
+reflect typical autumn amounts while the position of the lingering 
+shortwave has increased amounts expected over the Cascades. With 
+snow levels exceeding 5000 ft, there is no particular concern for 
+snow related headlines at this time for this time frame.
+
+Daytime highs for the short term expected to remain fairly 
+stationary, mainly in the upper 40s to lower 50s in the lowlands. 
+Increasing clouds from the incoming system will allow for overnight 
+lows to increase each night, starting off in the lower to mid 40s 
+tonight, then in the mid 40s to around 50 Monday and Tuesday nights.
+
+18
+
+&&
+
+.LONG TERM /TUESDAY NIGHT THROUGH SATURDAY/...
+Although the overall flow pattern would suggest ridging, the upper 
+level high ends up being too far south to make any significant 
+impact to W WA. Thus, the aforementioned shortwave continues to 
+stubbornly linger into Wednesday. This may allow for a brief break 
+from precip in the morning hours, but rainfall returns post haste by 
+the afternoon. The deterministic ECMWF is perhaps the clearest 
+proponent of this solution, however the ensembles introduce enough 
+noise to the pattern to almost make any break null and void. As 
+such, forecast includes slightly lower PoPs during this period, but 
+certainly nothing indicating a significant lull in the action.
+
+By late Wednesday night/Thursday morning, an upper level low 
+positions itself in the Gulf of Alaska to facilitate rotating in 
+enough moisture to give rise to an atmospheric river style scenario. 
+Just in advance of this during the overnight hours Wednesday, should 
+see winds ramp up over W WA creating breezy conditions and the 
+potential for wind headlines, but that can be evaluated as mid-week 
+draws closer. Snow levels at least at the onset remain pretty high, 
+again above 5000 ft...but these will fall to around pass level 
+Thursday evening. QPF values over the eastern lowlands generally 
+around one-half to three-quarters of an inch while over the Olympic 
+Peninsula, amounts look to reach an inch to an inch and a quarter 
+for the time frame running Wednesday afternoon throughout the day 
+Thursday. These sort of amounts could give rise to hydrologic 
+concerns, especially for the Skokomish River. See the Hydrology 
+discussion below for more details.
+
+A strong ridge builds over the Pacific for the end of the week, 
+allowing activity to taper off throughout the day Friday and into 
+Saturday, though not eliminating PoPs completely. This reprieve is 
+short-lived, with another frontal system, albeit weaker, reaching 
+the coast Saturday night. Overnight lows follow a similar pattern, 
+starting off in the mid to upper 40s, then plunging down into the 
+mid to upper 30s.
+
+18
+
+&&
+
+.AVIATION...
+High pressure over the region will lead to stable conditions 
+across western WA. The flow aloft is westerly. The low level air
+mass remains moist with pockets of low clouds and fog in the 
+interior. Conditions in the interior will return to VFR this 
+afternoon, with MVFR cigs persisting along the coast. A weak 
+front and trough will move inland tonight with the flow turning 
+onshore. This will result in isolated to scattered showers and 
+MVFR cigs. 33
+
+KSEA...Low clouds and fog in the vicinity this morning with a
+return to VFR this afternoon. Winds south 5-10 kt. MVFR ceilings
+return 06-12z tonight. 33
+
+&&
+
+.MARINE...
+Elevated seas continue today with wave heights to 10-12 ft 
+covering the coastal waters. A series of stronger systems are 
+still set to arrive Monday evening into Tuesday, with an additional
+one around midweek. Seas will range between 15 to 20 ft Monday 
+night through Thursday. Enhanced winds are also favored throughout
+this time as SCAs and Gales are appearing likely across marine 
+zones. Wind and seas will ease and subside moving into Friday 
+and the weekend.
+
+41
+
+&&
+
+.HYDROLOGY...
+A couple of systems with an atmospheric river pattern are
+expected to produce some hydrologic impacts across portions of
+the region this week. The first system early Tuesday into early
+Wednesday will produce the heaviest of the precipitation over 
+the mountains, while the second system on Wednesday into 
+Thursday will produce more widespread heavy precipitation for
+the lowlands and mountains. At this time, the only river 
+predicted to have flooding is the Skokomish River near Potlatch 
+in Mason County from Wednesday into Saturday (see the hydrologic
+outlook). Additional rivers will likely see rises, including 
+the Skagit and Skykomish Rivers (forecasted to go into action).
+Additionally, with the threat of heavy rainfall (especially 
+with the risk of thunderstorms), there will be some potential 
+for burn scar debris flow/flash flooding, as well as isolated 
+landslides.
+
+HPR
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...None.
+PZ...Small Craft Advisory until 4 PM PST Monday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 10 AM PST Monday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612061639",
+  "issued": "2026-12-06T16:39:00+00:00",
+  "headline": "Dry, chilly weekend gives way to a wet, windy stretch midweek with flood risk.",
+  "summary": "A ridge of high pressure centered over Idaho keeps western Washington mostly dry through Monday, apart from a slight chance of showers on the coast and northern Cascades. After that, a low dropping toward California and a string of Pacific systems turn the pattern wetter, with a stronger atmospheric river setup developing midweek.\n\nDry, cool days continue through Monday, with highs in the upper 40s to lower 50s. Rain returns Monday afternoon into Tuesday, heaviest in the mountains. The bigger concern is Wednesday into Thursday, when heavy rain, gusty winds, and falling snow levels are possible, with flooding risk on the Skokomish River. Activity tapers off Friday before a weaker front arrives Saturday night.",
+  "timeline": [
+    {
+      "when": "Today into Monday",
+      "what": "Mostly dry, with morning fog in the south Sound and a slight chance of showers on the coast and northern Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday afternoon into Tuesday",
+      "what": "Rain returns, with more falling in the mountains than in the lowlands.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "A strong atmospheric river brings heavy rain, breezy winds, and snow levels falling toward the passes.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Activity tapers off, then a weaker front reaches the coast Saturday night.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the dry weather through Monday and the wetter pattern that follows, but less sure of the details: the ECMWF model favors a brief dry spell Wednesday morning while the ensembles disagree, and whether wind warnings will be needed is still undecided.",
+  "hazards": [
+    "Flood risk on the Skokomish River from Wednesday into Saturday, with other rivers such as the Skagit and Skykomish rising toward action stage.",
+    "Possible debris flows, flash flooding in recent burn scars, and isolated landslides during heavy rain midweek.",
+    "Small craft advisories for coastal waters through Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that tends to bring dry, settled weather to the surface below."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A narrow corridor of concentrated moisture in the atmosphere that can produce heavy, prolonged rain or snow when it reaches land."
+    },
+    {
+      "term": "Shortwave",
+      "definition": "A small, fast-moving disturbance in the upper atmosphere that can trigger showers or storms as it passes."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation over a period, usually in inches."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Groups of computer model runs with slightly different starting conditions, used to gauge how confident the forecast can be."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A stronger series of wet systems is expected to bring an atmospheric river to the region midweek.",
+      "about": "By late Wednesday night/Thursday morning",
+      "stance": "expected",
+      "quote": "By late Wednesday night/Thursday morning, an upper level low positions itself in the Gulf of Alaska",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "A brief dry break Wednesday morning is doubtful because models disagree on it.",
+      "about": "Wednesday morning",
+      "stance": "doubtful",
+      "quote": "the ensembles introduce enough noise to the pattern to almost make any break null and void",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "The Skokomish River could flood from the midweek rain, which is a possible but not certain outcome.",
+      "about": "Wednesday into Thursday",
+      "stance": "possible",
+      "quote": "These sort of amounts could give rise to hydrologic concerns, especially for the Skokomish River.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

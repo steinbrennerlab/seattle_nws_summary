@@ -1,12 +1,10 @@
 {
   "date": "2026-11-01",
-  "headline": "Dry through Monday with patchy fog; wetter, windier weather midweek, possibly heavy rain next weekend.",
-  "summary": "A ridge of high pressure is keeping western Washington dry through Monday, though cloudy. Patchy fog or low cloud is possible Monday morning, and forecasters are unsure which. Light showers may reach the coast Monday night, then Tuesday turns drier and slightly warmer. Wetter weather arrives Wednesday with rain in the lowlands and snow in higher terrain, mostly on the Olympics and North Cascades. A stronger system follows into Friday, bringing a tenth or two of rain to the lowlands and a few inches of snow in the mountains. Next weekend could bring the heaviest rain of the fall, but that depends on how far north the ridge builds, and the storm could miss the area.",
-  "changes": "Monday morning fog was described as widespread and possibly dense in the early discussion, but later discussions softened it to patchy. The outlook for next weekend's rain has stayed uncertain, and forecasters have said the heaviest rain could miss the area.",
-  "signature": "00777bfd140c01af",
+  "headline": "Cloudy, foggy Monday, then wetter midweek with possible heavy rain next weekend.",
+  "summary": "A high-pressure system parked over the region is keeping western Washington dry but gray through Monday, with patchy morning fog possible in spots where it tends to form. Drier, slightly milder air arrives Tuesday, though sunshine will be scarce. Then storms from the Pacific bring rain and mountain snow starting Wednesday, mostly over the Olympics and North Cascades, with little rain east of the Olympics. A stronger system follows into Friday, bringing a fair amount of rain to the mountains, lighter totals in the lowlands, and new snow at higher elevations. Forecasters are fairly confident in that sequence. Next weekend could bring the fall's heaviest rain so far, but it hinges on how far north a ridge of high pressure builds, and confidence is low.",
+  "changes": "",
+  "signature": "7b1a2731f364e358",
   "discussions": [
-    "AFDSEW_202611011745",
-    "AFDSEW_202611012226",
     "AFDSEW_202611020434"
   ]
 }
