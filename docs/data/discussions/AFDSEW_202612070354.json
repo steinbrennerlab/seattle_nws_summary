@@ -1,0 +1,82 @@
+{
+  "id": "AFDSEW_202612070354",
+  "issued": "2026-12-07T03:54:00+00:00",
+  "headline": "Atmospheric river brings a wet, windy, snowy stretch Tuesday through Thursday.",
+  "summary": "A weak front crosses western Washington tonight as high pressure moves east. Then a strong jet stream sets up off the coast, carrying moisture from the southwest Pacific. This forms an atmospheric river, a long, narrow band of concentrated moisture, arriving Tuesday, with a stronger second system Thursday.\n\nExpect a wet, breezy stretch from Tuesday through Thursday, with the heaviest rain in the northern Cascades, the west Olympics, and along the coast. Mountain snow is likely, with snow levels falling toward 2,000 feet Thursday. Gusty winds are expected, especially in the mountains and the Strait, and the Skokomish River is forecast to flood moderately. Wednesday brings only a brief break.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A weak front brings a few showers, with a slight chance along the coast and in the mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief lull with a few mountain showers, then rain reaches the coast by evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "The first atmospheric river system spreads steady rain inland, with mountain snow and gusty south winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The stronger second system brings the heaviest rain, snow to the passes, and the strongest winds.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into the weekend",
+      "what": "The atmospheric river winds down Friday, with some showers lingering but no significant weather expected.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters say the trends are on track for the wet Tuesday-through-Thursday stretch, but the weekend is less certain, since ensemble forecasts keep some showers going while significant weather looks unlikely.",
+  "hazards": [
+    "Winter storm watch for the Cascades of Whatcom and Skagit counties above 4,000 feet, from Monday afternoon through late Tuesday night.",
+    "Small craft advisory for coastal waters from Cape Flattery to Grays Harbor, until 4 PM Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving in from the ocean, which can bring heavy rain and snow to the region."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast-moving current of air high in the atmosphere that steers weather systems and can carry moisture along with it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation, usually as rain-equivalent inches."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Groups of model runs with slightly different starting conditions, used to gauge how confident a forecast is."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "An elongated area of low pressure high in the atmosphere that often brings unsettled weather as it moves through."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The second system will be stronger than the first, with more moisture and a more potent front.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "This second system is the stronger of the two systems, with more moisture,",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Significant weather is unlikely going into the weekend, though some showers may persist.",
+      "about": "Weekend",
+      "stance": "expected",
+      "quote": "At this time the threat of any significant weather going into the weekend is low.",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

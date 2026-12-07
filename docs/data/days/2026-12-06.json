@@ -1,12 +1,13 @@
 {
   "date": "2026-12-06",
-  "headline": "Atmospheric river brings wet, windy, possibly snowy weather Tuesday through Thursday.",
-  "summary": "A high-pressure system that kept western Washington dry is weakening and moving east. A strong jet stream, the fast band of wind high in the atmosphere, is setting up off British Columbia and pulling Pacific moisture toward us, forming an atmospheric river, a long plume of moisture aimed at the coast. Monday is a brief lull. Tuesday brings steady rain, mountain snow, and gusty south winds. Wednesday is a break before a stronger Thursday storm with heavy rain, snow levels dropping to around 2,000 feet, and possible gusts over 50 mph in the northwest. Flooding is most likely on the Skokomish River, and conditions should ease Friday. Forecasters are confident about Tuesday but less sure about Thursday and the weekend.",
-  "changes": "Rain now holds off until Tuesday rather than starting Monday afternoon, and the atmospheric river is named outright as the driver. Thursday's storm has become the main concern, with snow levels lower and wind gusts possibly over 50 mph.",
-  "signature": "e288ef90e36a814f",
+  "headline": "Atmospheric river brings wet, windy, snowy stretch Tuesday through Thursday, with Skokomish flooding.",
+  "summary": "A high-pressure system that kept western Washington dry is moving east, and a strong jet stream, the fast band of wind high in the atmosphere, is setting up off the coast. It is steering Pacific moisture into a long plume called an atmospheric river, aimed at our region. Monday brings only a brief lull with a few mountain showers. Tuesday turns steady rain with mountain snow and gusty south winds. Wednesday is a break before a stronger storm Thursday, with heavy rain, snow levels dropping low, and strong winds in the mountains and the Strait. The Skokomish River is forecast to flood moderately. Conditions should ease Friday, and the weekend looks mostly quiet, though some showers may linger.",
+  "changes": "Rain was earlier expected to start Monday afternoon, but later discussions moved the steady rain to Tuesday and made Monday a brief lull. A winter storm watch for North Cascades peaks above 4,000 feet was added, and flood and wind concerns firmed up.",
+  "signature": "45c9c0d181508559",
   "discussions": [
     "AFDSEW_202612061115",
     "AFDSEW_202612061639",
-    "AFDSEW_202612062206"
+    "AFDSEW_202612062206",
+    "AFDSEW_202612070354"
   ]
 }
