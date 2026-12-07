@@ -1,34 +1,34 @@
 {
-  "start": "2026-11-01",
-  "end": "2026-11-30",
-  "headline": "Forecasters tracked a stormy November, with one dry midmonth pause and a wet finish.",
-  "summary": "November opened quietly, with cloudy, foggy weather under high pressure. Within days, forecasters saw a string of Pacific storms lining up. Early on, the strongest storm was expected Thursday night into Friday, but by Tuesday Nov 3 its start slid to Friday. Forecasters grew steadily more confident in a strong windstorm for Saturday night, Nov 7, with the worst winds on the coast and north of Whidbey Island. Leaves still on the trees raised the risk of scattered power outages. A long plume of moisture, called an atmospheric river, kept the rain and wind coming through about Nov 10, and forecasters repeatedly flagged the Skokomish River near Hood Canal as at risk of flooding. A mild Thursday on Nov 12 was expected to come close to a Seattle record.\n\nThe forecast for mid-November swung back and forth. A stalled area of high pressure, a blocking pattern, was expected to bring drier midweek weather. A low-pressure system forecast to come close to the coast was later expected to drop south into California and mostly miss Washington. That led to dry, foggy, gray days around Nov 18 to 21, with a ridge of high pressure overhead. Even then, forecasters warned that a broad dip in the jet stream over the Pacific would steer a stronger series of storms toward Washington the following week. That held, and confidence grew in strong coastal winds.\n\nThe last week was the most active. Wind, heavy rain, and coastal flooding were the main worries, because some of the year's highest tides coincided with the storms. The peak shifted to late Wednesday into Thursday, Nov 25 to 26, and expected gusts on the outer coast rose to around 60 mph. A possible strong storm for the holiday weekend was dropped, then replaced by a Monday system whose track the computer models disagreed on. By Nov 30, that storm was arriving as a wet, windy Monday with flood watches for the Olympics and Hood Canal. Forecasters now expect a brief Wednesday break, a storm passing mostly to the south, and a drier, cooler weekend. They are less sure about the weak systems that could still clip the area.",
+  "start": "2026-11-08",
+  "end": "2026-12-07",
+  "headline": "A month of Pacific storms, a calm late-November break, and a new atmospheric river now taking aim",
+  "summary": "Forecasters opened the period expecting a wet, windy November. An atmospheric river, a long plume of Pacific moisture, and a string of storms were lined up behind a deep low far out over the ocean. The main concerns were strong coastal winds, mountain snow, high tides, and a rising Skokomish River. The forecast held for the first week, but the timing of the strongest weekend storm kept shifting. A blocking high-pressure pattern was then expected to bring a drier spell, and by mid-month forecasters saw the stormiest weather mostly missing Washington.\n\nThe mid-November lull held up well, with dry, foggy days under a ridge of high pressure. Forecasters then became steadily more confident that the active pattern would return. From about November 21, a stalled low offshore merged into a broad dip in the jet stream, and confidence grew in a stormy week with coastal flooding. The peak was pinned to late Wednesday into Thursday, November 25-26. It coincided with some of the year's highest tides, and forecasts for outer-coast gusts rose to about 60 mph. After that the models agreed on a brief weekend break. Another low around November 30 was the next question, and disagreement over its track left its winds uncertain. It ended up weakening as it moved north.\n\nDecember began with weak systems and a calm, mostly dry first weekend. The outlook for next week firmed up from \"possibly more active\" to a specific atmospheric river, first aimed at British Columbia, then at our region. The latest discussions expect a wet, windy, snowy stretch from Tuesday through Thursday, strongest midweek. Heavy North Cascades snow and moderate Skokomish River flooding are expected. Rain totals, timing, and exact flood locations are still uncertain. A brief weekend break is possible, but forecasters say it is too far out to trust.",
   "turning_points": [
     {
-      "date": "Tue Nov 3",
-      "what": "The strongest storm's start shifted from Thursday night to Friday, and forecasters added power-outage risk from leafy trees."
+      "date": "Nov 14",
+      "what": "Forecasters had expected the storm track to stay well south for a dry, cool midweek. They now saw a deep low approaching the coast Wednesday, with uncertainty about how close it would come."
     },
     {
-      "date": "Thu Nov 5",
-      "what": "Saturday night's wind forecast was raised from a 50-50 chance of strong gusts to likely advisory-level winds, possibly reaching Puget Sound."
+      "date": "Nov 17",
+      "what": "By afternoon, forecasters added a wetter, windier pattern for early the following week, as the jet stream dipped deeply over the Pacific."
     },
     {
-      "date": "Sun Nov 15",
-      "what": "A midweek low that had looked closer was expected to miss Washington, so the week turned drier, with wetter weather pushed to the weekend."
+      "date": "Nov 22",
+      "what": "The main coastal flooding concern moved up to Monday morning's high tide. Wind and flood products for the coast were upgraded to warnings."
     },
     {
-      "date": "Tue Nov 17",
-      "what": "Forecasters added a wetter, windier pattern for early the next week, after a quiet, dry Thursday and Friday."
+      "date": "Nov 24",
+      "what": "The peak of the storm series was set for Thursday, with major coastal flooding possible at a few sites and a Winter Storm Watch for the North Cascades."
     },
     {
-      "date": "Tue Nov 24",
-      "what": "The peak of the stormy stretch moved to Thursday, with some of the year's highest tides adding a serious coastal flooding risk."
+      "date": "Nov 28",
+      "what": "The two main models began to agree on a wet, windy Monday storm. The following week was expected to be drier, with the storm track shifting south."
     },
     {
-      "date": "Thu Nov 26",
-      "what": "A possible strong holiday-weekend storm was dropped, and the focus moved to a Monday system whose track was uncertain."
+      "date": "Dec 5",
+      "what": "Forecasters pinned the stormy pattern to an atmospheric river from Tuesday through Thursday, and confidence in a wet midweek rose."
     }
   ],
-  "signature": "b8f71981ba1f2228",
-  "written": "2026-11-30"
+  "signature": "07d2bd03969a70d6",
+  "written": "2026-12-07"
 }

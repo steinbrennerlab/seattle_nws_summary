@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612071100",
+  "issued": "2026-12-07T11:00:00+00:00",
+  "headline": "Wet, windy week: a front tonight, then a rain-heavy atmospheric river midweek.",
+  "summary": "A slow-moving front reaches western Washington tonight and stays through Tuesday. Forecasters expect a stronger push midweek: an atmospheric river, a long band of moisture streaming in from over the Pacific, is likely to set up by Wednesday and last through late week. A brief dry break is possible this weekend.\n\nFor most people, that means several wet, breezy days. Wednesday looks heaviest, with 1 to 2.5 inches of rain possible in the west, and more rain Thursday. Winds pick up tonight, with wind advisories for parts of the north coast and northwest Washington. Significant snow is likely in the North Cascades, and the Skokomish River is forecast to flood. Highs stay in the 50s.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers ease for a while, then the front reaches the coast and winds start to build.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "The front moves inland, winds become breezy to locally windy, and mountain snow watches begin.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Steady rain lasts most of the day, with windy conditions spreading.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "The atmospheric river brings the heaviest rain and strongest winds, with rivers rising.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Another round of heavy rain, expected to be the wetter of the two systems.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the wet pattern holds, since the newest model runs match earlier ones, but they call rainfall totals very broad and the exact timing of wind and rain uncertain, and they say the weekend and beyond is too far out to trust.",
+  "hazards": [
+    "Winter Storm Watch for the Cascades of Whatcom and Skagit Counties, from this afternoon through late Tuesday night",
+    "Wind Advisories for parts of the north coast, western Whatcom and Skagit Counties, Island County, northwest Snohomish County, and the Port Townsend area, beginning this afternoon and ending Tuesday morning or afternoon; an extension is possible",
+    "Gale Warning for northern inland waters, including the San Juan Islands, through early Tuesday",
+    "Small Craft Advisories for Puget Sound, the Strait of Juan de Fuca, Hood Canal, and coastal waters through Tuesday",
+    "Possible river flooding: the Skokomish River is forecast to reach moderate flood levels, and the Skagit and Skykomish may rise near action stage",
+    "Possible burn scar debris flows and isolated landslides from heavy rain"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow stream of moisture moving from the Pacific toward land. It often brings heavy rain and heavy mountain snow."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high pressure high in the atmosphere. It usually means drier, calmer weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling. Lower snow levels mean snow reaches farther down the mountains."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, meaning the expected amount of rain or melted snow over a period."
+    },
+    {
+      "term": "Burn scar debris flow",
+      "definition": "A fast-moving slurry of mud and debris that can rush down slopes burned by wildfire during heavy rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Wednesday system is the one most likely to bring atmospheric river conditions, with the strongest winds and widespread heavy rain.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "This Wednesday system shows the best support for atmospheric river conditions with moisture teleconnections extending well back into the Pacific.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "The Tuesday wind advisories may need to be extended because winds are spreading more widely.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "an extension for this headline may need to be considered",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Another atmospheric river may hit the weekend, but forecasters do not yet trust that model solution.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "While long range models are hinting at the potential for another atmospheric river event, at this time it is too far out to put any weight behind this solution.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}
