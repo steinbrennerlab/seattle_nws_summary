@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612081742",
+  "issued": "2026-12-08T17:42:00+00:00",
+  "headline": "Two Pacific storms bring rain and gusty winds, with the wetter one arriving Wednesday.",
+  "summary": "Two strong storm systems are moving across western Washington this week, one after the other. The second one is tied to an atmospheric river, a band of concentrated moisture from the Pacific, which makes it the wetter of the two. A brief ridge of high pressure separates them, and the pattern should turn drier from Friday into the weekend. Forecasters say active weather may return next week.\n\nToday brings gusty southwest winds, rain, and a small chance of isolated thunderstorms, with a wind advisory in effect until 4 PM. Lowland rain will be steady, and mountain snow is possible in the North Cascades. The heavier rain comes Wednesday into Thursday, which raises the risk of river rises and coastal flooding. Highs stay in the 50s, and lows swing from the 40s to near 50 and then drop into the upper 30s to around 40.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Gusty southwest winds peak this afternoon, with steady rain and a small chance of isolated thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Rain fades overnight during a brief break, while snow levels fall in the North Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "The second, wetter system brings atmospheric river moisture, heavy rain, and a risk of river rises and coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Rain tapers off gradually as the system exits and a strong ridge begins to build.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday into Monday",
+      "what": "Mostly dry weather is possible, though another system may bring showers back Saturday night and Monday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the overall pattern of two storms, but unsure about timing: the latest model runs slowed the midweek system, and they kept their original timing for now, and the models disagree on when the next system arrives this weekend.",
+  "hazards": [
+    "Wind advisory in effect until 4 PM today for much of western Washington's lowlands and foothills.",
+    "Winter weather advisory for Cascades above 4,000 feet in Whatcom and Skagit counties until 4 AM Wednesday.",
+    "Flood watch from late tonight through Saturday afternoon for the Olympics, Olympia and southern Puget Sound, southern Hood Canal, and nearby valleys.",
+    "Skokomish River near Potlatch is likely to reach minor to near moderate flooding.",
+    "Possible coastal flooding risk with the midweek system.",
+    "Gale warnings for inland and coastal waters through this afternoon, with high seas along the coast."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture flowing from the Pacific that can bring heavy, prolonged rain to the coast and mountains."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that usually brings drier, calmer weather."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow area where winds from different directions meet, often producing focused rain or showers."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of forecast model runs with slightly different starting conditions, used to show how much forecasts could vary."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The midweek system may arrive later than earlier forecasts showed, and the timing could change.",
+      "about": "Wednesday and Thursday",
+      "stance": "uncertain",
+      "quote": "not entirely sure how hard to bite on this newest solution as it is significantly slower than prior runs.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Isolated afternoon thunderstorms are possible but not likely today.",
+      "about": "Today",
+      "stance": "possible",
+      "quote": "Thus, a slight chance for isolated afternoon thunderstorms cannot be ruled out.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Models disagree on whether the next system arrives Saturday afternoon or later.",
+      "about": "Saturday",
+      "stance": "uncertain",
+      "quote": "Solutions start to see a split Saturday afternoon and beyond.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

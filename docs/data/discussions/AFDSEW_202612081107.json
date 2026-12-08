@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612081107",
+  "issued": "2026-12-08T11:07:00+00:00",
+  "headline": "Two Pacific storms bring heavy rain and wind this week, with a drier weekend ahead.",
+  "summary": "Two strong Pacific storm systems are lining up this week, both fed by a plume of moisture called an atmospheric river. A brief ridge of high pressure separates them, and the second system, arriving Wednesday, looks to be the wetter of the two. Forecasters say newer model runs have slowed its arrival, but they are keeping the earlier timing for now.\n\nFor the Seattle area, expect rain and gusty winds today, a short break tonight, then the heaviest rain Wednesday into Thursday, with mountain snow and rising rivers. Highs stay in the 50s, and it gets cold again Thursday night. Rain tapers off Friday, and the weekend looks mostly dry, though another system could arrive late Saturday and more active weather returns next week.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain and gusty winds peak this afternoon as the first front stalls over the Cascades, with a slight chance of isolated thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "A brief break arrives as a weak ridge moves in, but rain lingers and snow levels drop in the North Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "The second, wetter system brings the heaviest rain, mountain snow, and gusty winds, with a risk of coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Rain tapers off as a strong ridge builds in, leaving most areas dry.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday into Monday",
+      "what": "Mostly dry, though another system may arrive Saturday night, with more rain possible by Monday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident a wet pattern holds through Thursday, but they are unsure how fast the midweek system arrives because newer model runs slowed it, and the weekend timing is split between models.",
+  "hazards": [
+    "Wind Advisory until 4 PM today for the coast, Puget Sound lowlands, and parts of the Seattle area.",
+    "Winter Weather Advisory until 4 AM Wednesday for North Cascades areas of Whatcom and Skagit counties above about 4,000 feet.",
+    "Flood Watch from late tonight through Saturday afternoon for the Olympics, southern Puget Sound, southern Hood Canal, and the Chehalis valley, with the Skokomish River the main river concern.",
+    "Gale and small craft advisories on coastal and inland waters, with seas around 15 to 20 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture flowing from the subtropical Pacific toward the coast, often producing heavy rain and mountain snow."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that tends to bring drier, calmer weather to the area beneath it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Forecasts made by running a computer model many times with slightly different starting conditions, which shows how much the outcome could vary."
+    },
+    {
+      "term": "Probability of precipitation (PoPs)",
+      "definition": "The forecast chance that measurable rain or snow will fall at a given place during a set period."
+    },
+    {
+      "term": "Burn scar debris flow",
+      "definition": "A fast-moving slurry of mud and debris that can flow down slopes burned by wildfire when heavy rain falls on them."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters are unsure whether the midweek system will arrive later than newer models suggest, so the timing could change.",
+      "about": "Wednesday into Thursday",
+      "stance": "uncertain",
+      "quote": "not entirely sure how hard to bite on this newest solution as it is significantly slower than prior runs",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Isolated thunderstorms are possible this afternoon, though they are not strongly favored.",
+      "about": "Today",
+      "stance": "possible",
+      "quote": "Thus, a slight chance for isolated afternoon thunderstorms cannot be ruled out.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "A brief ridge may bring a pause Sunday night into Monday, but more systems are expected to return by midday Monday.",
+      "about": "Sunday night into Monday",
+      "stance": "expected",
+      "quote": "Another ridge looks to provide some respite come Sunday night into Monday, however the caravan of systems looks to continue once more by mid-day.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

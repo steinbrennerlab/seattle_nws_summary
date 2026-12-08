@@ -1,26 +1,26 @@
 {
-  "start": "2026-11-30",
-  "end": "2026-12-06",
-  "headline": "Forecasters kept a calm weekend in view while next week's atmospheric river came into focus.",
-  "summary": "The week began with a string of weak Pacific systems separated by brief ridges of high pressure. A low moved ashore Monday night with gusty winds, and the only real flood concern was the Skokomish River. Over the next few days the picture stayed steady: some rain and mountain snow Thursday, then a ridge of high pressure building for a mostly dry, cloudy, foggy weekend. Forecasters held to that call throughout, and by Sunday they described a large high over Idaho keeping things calm and cool, with highs in the 50s.\n\nThe bigger story was the pattern change expected next week. Early in the week forecasters only hinted at a stormier stretch and were unsure about it. By Wednesday they pointed to a possible atmospheric river (a long stream of Pacific moisture) but said it was aimed at British Columbia and could shift. By Friday and Saturday they were fairly confident of heavy lowland rain, heavy mountain snow, gusty winds, and flood risk, mainly Tuesday through Thursday, with the Skokomish River the main concern. The latest outlook says rain returns Monday afternoon, with the strongest weather Wednesday into Thursday. Forecasters remain unsure of rain and snow totals, snow levels, and exactly where flooding will hit.",
+  "start": "2026-12-02",
+  "end": "2026-12-08",
+  "headline": "Forecasters went from a vague stormy hint to a confident midweek atmospheric river.",
+  "summary": "A calm, mostly dry weekend was the steadiest part of the forecast all week. High pressure aloft (a zone of sinking air that usually means quiet weather) was expected to hold over western Washington, with clouds, some morning fog, and only light showers. What changed was the storm pattern behind it. On Dec 2, forecasters mentioned only a possible atmospheric river, a long stream of Pacific moisture, and said it was aimed at British Columbia. Over the next few days the jet stream (the fast band of wind high in the atmosphere) was expected to steer that moisture at western Washington. The start of the wet spell slid from early in the week to midweek, then settled on Tuesday. Confidence rose over the weekend.\n\nBy Dec 6 and 7 the picture was two storms. The first would bring steady rain and gusty winds Tuesday. A stronger one would arrive Wednesday into Thursday, with heavy mountain snow, gusts above 50 mph, and a risk of coastal and river flooding, especially on the Olympic Peninsula and around southern Puget Sound. A cold front Thursday was expected to pull the snow level (the elevation where snow begins) down to around 2,000 feet, which prompted a winter storm watch for the Cascade passes. Things should ease Friday, and the next weekend looks cooler and drier. Models hint at another system early the following week, but forecasters are not sure about it.",
   "turning_points": [
     {
-      "date": "Wed Dec 2",
-      "what": "Vague hints of a more active pattern became a specific possible atmospheric river by Tuesday, though it was aimed at British Columbia and its track could shift."
+      "date": "Dec 2",
+      "what": "Forecasters first singled out a possible atmospheric river for Tuesday, but said it was aimed at British Columbia and could shift."
     },
     {
-      "date": "Thu Dec 3",
-      "what": "The start of the wet pattern moved back from as early as Monday night to around midweek, while the dry Friday and Saturday held steady."
+      "date": "Dec 4",
+      "what": "The storm window narrowed to Tuesday through Thursday, and forecasters added a flood forecast for the Skokomish River."
     },
     {
-      "date": "Fri Dec 4",
-      "what": "Forecasters narrowed the strongest storms to Tuesday through Thursday and added a forecast for the Skokomish River to reach flood stage by Thursday morning."
+      "date": "Dec 6",
+      "what": "Monday became a brief lull, steady rain moved to Tuesday, and a stronger second storm was expected Thursday."
     },
     {
-      "date": "Sat Dec 5",
-      "what": "Confidence rose that an atmospheric river would hit Tuesday through Thursday, with heavy rain, mountain snow, and flood and debris-flow risks."
+      "date": "Dec 8",
+      "what": "A winter storm watch was added for the Cascade passes as a Thursday cold front was expected to drop snow levels. Forecasters also raised a possible new system early next week."
     }
   ],
-  "signature": "2ce48a44969c74b4",
-  "written": "2026-12-06"
+  "signature": "2fc22944cd531fbb",
+  "written": "2026-12-08"
 }

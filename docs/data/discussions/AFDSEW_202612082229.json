@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612082229",
+  "issued": "2026-12-08T22:29:00+00:00",
+  "headline": "Two wet, windy storm systems this week, with heavy mountain snow Thursday and a break Friday.",
+  "summary": "Western Washington is under an atmospheric river, a long plume of Pacific moisture feeding a pair of storm systems this week. The first system moved through today with gusty winds and showers. A second, stronger system arrives Wednesday afternoon, and a cold front on Thursday drops snow levels to around 2,000 feet and brings another round of wind. Conditions taper off Friday into the weekend, though models hint at another system early next week.\n\nThe biggest concerns for most people are wind and rain. Tonight brings a brief lull before the second system. Wednesday night through Thursday looks wettest in the Olympics, Cascades, and Pacific Coast, with heavy snow likely over the passes. Gusts of 45 to 55 mph are likely again, mostly along the coast and in the northwest interior. Lows drop into the 30s by Friday night.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A brief lull between systems, with most rain ending early Wednesday and winds easing to light southerly breezes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday afternoon through Thursday",
+      "what": "The second system brings moderate to heavy rain, then a cold front turns rain to snow in the mountains with gusty winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Showers taper off, mostly confined to the Cascades and foothills, and temperatures cool.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "Models suggest a couple of possible systems that could bring more rain and precipitation to the mountains and coast.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the wet, windy second system Wednesday through Thursday, but less sure about Sunday and Monday, since models only introduce those systems and the forecast uses hedged wording like \"may.\"",
+  "hazards": [
+    "Wind Advisory for much of western Washington, in effect until 4 PM today",
+    "Winter Weather Advisory for the north Cascades until 4 AM Wednesday",
+    "Winter Storm Watch for the Cascades from Thursday afternoon through Friday evening, for heavy snow including most passes",
+    "Flood Watch for the Skokomish River, the Olympics, and parts of southwest Washington, from tonight through Saturday afternoon",
+    "High Surf Advisory on the northern and Grays Harbor coasts until 10 PM tonight",
+    "Coastal flooding from high tides expected Thursday into Friday for northern inland waters",
+    "Gale and Small Craft advisories and warnings for coastal and inland waters through Thursday"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere, often flowing from the subtropical Pacific toward the coast, that can produce heavy rain and snow."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing brief, concentrated showers or storms in a line over the Puget Sound area or foothills."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF (quantitative precipitation forecast)",
+      "definition": "A forecast of how much liquid precipitation, usually rain melted from snow, will fall over a given area and time."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which bring moist marine air inland."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Remaining precipitation on Friday will likely be limited to a convergence zone, keeping rain and snow going in the Cascades and foothills.",
+      "about": "Friday",
+      "stance": "expected",
+      "quote": "Remaining precipitation will likely be confined to a convergence zone, keeping rain and snow continuing in the Cascades and foothills.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Models show a couple of systems possibly passing through on Sunday and into Monday.",
+      "about": "Sunday and Monday",
+      "stance": "possible",
+      "quote": "however models introduce a couple of systems passing through on Sunday and into Monday.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Additional high surf conditions could develop along the coast on Thursday.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "Additional high surf conditions are possible on Thursday.",
+      "source": "short_term",
+      "signer": "HPR"
+    }
+  ]
+}

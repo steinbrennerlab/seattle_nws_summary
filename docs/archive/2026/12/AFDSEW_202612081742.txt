@@ -1,0 +1,234 @@
+FXUS66 KSEW 081742
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+942 AM PST Tue Dec 8 2026
+
+.SYNOPSIS...
+A pair of strong systems will move through western Washington this 
+week with atmospheric river conditions setting up with the secondary 
+system midweek. While both systems will bring significant lowland 
+rains, mountain snow and gusty winds, the midweek system will be 
+wetter and give rise to a risk for coastal flooding as well as rises 
+on area rivers. Rains will gradually taper off Friday with generally 
+dry conditions possible for the weekend. Active weather may return 
+next week.
+
+&&
+
+.UPDATE...
+A couple isolated areas of thunder have developed in the south
+Puget Sound/South Interior this morning, and will continue to
+push to the east. Light to moderate rain will continue to move
+across the region, with activity consolidating into a
+convergence zone over the Cascades going into the evening. Gusty
+southwest winds will peak later this morning and afternoon, with
+gusts up to or exceeding 50 mph in several locations. The wind
+advisory will continue through the afternoon.
+
+HPR
+
+&&
+
+.SHORT TERM /TODAY THROUGH THURSDAY/...
+Latest radar imagery showing initial wave of rainfall making its way 
+eastward through the CWA. As the front passes through, winds have 
+increased as expected, with gusts within the Wind Advisory areas 
+already reaching speed criteria. While not reaching those speeds 
+just yet, forecast models have put the south coast very borderline 
+to criteria and as such have opted to include them in the Advisory 
+areas until 4 PM this afternoon. Models remain consistent on having 
+the front stall out over the Cascades today before starting to 
+fizzle out late tonight. This will not only allow rainfall to 
+persist, but SPC has indicated that there is a general thunderstorm 
+threat. Neither CAPE nor LIs look terribly convincing for this to 
+occur, but there are some indications that enough instability may be 
+present to warrant this concern. Thus, a slight chance for isolated 
+afternoon thunderstorms cannot be ruled out.
+
+It is worth noting that as snow levels fall throughout the day today 
+and into tonight, the North Cascades could see snow levels dip down 
+to 3500 ft. Given the amounts of precip expected and the 
+aforementioned stalling of the front, Winter Weather Advisory there 
+for elevations above 4000 ft still looks good as the quick 
+transition down then back up with the next system /discussed below/ 
+will serve as a good limiting factor on any potential snowfall.
+
+While the shortwave associated with the front remains stationary 
+over the Cascades during the overnight hours, an minor ridge will 
+allow for a brief break in the action. Emphasis on brief however as 
+by mid-morning Wednesday, the next frontal system will already be 
+pushing inland for the second of the systems to impact the area this 
+week. Both ensembles and deterministic models are picking up on the 
+aforementioned minor ridge potentially keeping precip more moderate 
+with the initial front, instead waiting until deeper atmospheric 
+river moisture kicks in on Thursday. That said, not entirely sure 
+how hard to bite on this newest solution as it is significantly 
+slower than prior runs. At this time, will opt to stick with 
+original timing, with best chances for atmospheric river support and 
+thus best potential for heavier rainfall being throughout the day 
+Wednesday and persisting into Thursday. If this new solution remains 
+consistent in future runs, then forecast will certainly need to be 
+altered to take this new timing into account. 
+
+Whether new or old timing, the system starts to make its exit 
+Thursday, allowing precip to persist throughout the day before very 
+slowly starting to taper off Thursday night.
+
+Daytime highs during this active period will remain consistent, 
+generally in the lower to mid 50s. Overnight lows will see some 
+fluctuation however, with lows tonight in the lower to mid 40s, 
+increasing sharply Wednesday night in the upper 40s to around 50, 
+then plunging Thursday night into the upper 30s to around 40.
+
+18
+
+&&
+
+.LONG TERM /THURSDAY NIGHT THROUGH MONDAY/...
+Long term models remain pretty consistent in their solutions. The 
+parent upper level trough will linger over the area Friday, keeping 
+rain in the forecast but also allowing associated moisture to 
+diminish...showing a gradual yet noticeable decrease in PoPs 
+throughout the day. A strong ridge begins to impact the area as 
+early as Friday night and at least into Saturday afternoon...and 
+while it looks to bring generally dry conditions during this time 
+frame, ensembles suggest it will not be strong enough to purge 
+lingering moisture completely, keeping some PoPs in place over W WA. 
+Solutions start to see a split Saturday afternoon and beyond. 
+Deterministic models lean toward bringing the next system into the 
+area by Saturday evening while ensembles are favoring more of an 
+overnight arrival. Moisture profile with this system not nearly as 
+impressive as the activity earlier in the week, however it will be 
+enough to allow for PoPs to go on the rise. Another ridge looks to 
+provide some respite come Sunday night into Monday, however the 
+caravan of systems looks to continue once more by mid-day.
+
+Daytime highs will be a little below climo to start the short term, 
+ranging in the lower to mid 40s Friday and Saturday before 
+rebounding Sunday and Monday into the upper 40s to lower 50s. 
+
+18
+
+&&
+
+.AVIATION...
+A cold front is currently moving across the area. Widespread rain 
+and scattered thunderstorms will continue across the area ahead of 
+the frontal passage, around 20-22Z this afternoon. MVFR to IFR cigs 
+and visibility are being observed, and will continue until 22Z when 
+the front passes through. PROB30 groups have been introduced to 
+cover the thunder threat, as well. Conditions should improve to VFR 
+this evening as rain tapers off and ceilings improve. Ceilings will 
+begin to lower back to MVFR early Wednesday morning with the next 
+round of rain across the area. Gusty southwest to westerly winds 
+up to 25-40 kt will peak around mid-day and will ease this evening. 
+Winds turn more due south tonight and will begin to increase again 
+Wednesday morning. 
+
+KSEA...Rain with isolated thunderstorms until a front passes through 
+around 22Z. MVFR to IFR conditions will improve to VFR behind the 
+front and continue through this evening. Gusty S/SW wind gusts to 25 
+kt, peaking to around 30-35 kt between 19-22z. Winds will gradually 
+subside Tuesday night with sustained winds 8 to 10 kt with gusts 
+around 15-20 kt by Wednesday morning. 
+
+62
+
+&&
+
+.MARINE...
+A pair of strong Pacific storm systems will impact the region today 
+through Thursday bringing gusty winds and high seas to western WA. 
+Gale warning will continue through this afternoon as the first 
+frontal system tracks across the area. A strong westerly push 
+is also expected through the Strait of Juan de Fuca this afternoon 
+before tailing off later tonight. This will set-up a brief lull as 
+we'll be in between systems. However, another system will 
+arrive Wednesday morning and lead well into Thursday as widespread 
+gusty to strong winds envelope area waters. Seas around 14-18 ft at 
+18-20 seconds this morning will peak this afternoon before then 
+easing to around 13-15 ft this evening. Seas will rise again 
+Wednesday night into Thursday. More benign conditions are favored to 
+set up late Friday night into Saturday before conditions deteriorate 
+again Saturday night into Sunday.
+
+41/62
+
+&&
+
+.HYDROLOGY...
+Atmospheric river conditions are expected to develop this week,
+beginning tonight and lasting through early Friday. Periods of
+moderate to heavy precipitation are expected, especially over
+the mountains, and the Pacific Coast. The second system from
+Wednesday into Thursday is expected to be the wetter of the two
+systems. The only flooding concern at this point remains the
+Skokomish River near Potlatch, with minor to near moderate
+flooding likely. The hydrologic outlook was replaced with a
+flood watch. Additional area rivers will see rises due to heavy
+rain, but no additional rivers are expected to see rises above
+action stage at this time. Heavy rain from any convective areas
+of precipitation may lead to isolated instances of burn scar
+debris flows, as well as isolated instances of landslides.
+
+HPR
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 4 PM PST this afternoon for City of 
+     Seattle-Downtown Everett / Marysville Area-Eastern Kitsap 
+     County-Eastern Strait of Juan de Fuca-Eastside-Foothills 
+     and Valleys of Central King County-Foothills and Valleys 
+     of Pierce and Southern King Counties-Foothills and 
+     Valleys of Snohomish and Northern King Counties-Grays 
+     Harbor County Coast-Island County-Lowlands of Pierce and 
+     Southern King Counties-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-Northern Hood Canal-Northern Washington 
+     Coast-Olympia and Southern Puget Sound-Port Townsend Area-
+     San Juan County-Shoreline / Lynnwood / South Everett Area-
+     Southern Hood Canal-Western Strait of Juan de Fuca.
+
+     Winter Weather Advisory until 4 AM PST Wednesday for Cascades 
+     of Whatcom and Skagit Counties.
+
+     Flood Watch from late tonight through Saturday afternoon for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+PZ...Small Craft Advisory until 10 PM PST this evening for Grays 
+     Harbor Bar.
+
+     Gale Warning until 4 PM PST this afternoon for Admiralty Inlet-
+     Coastal Waters From Cape Flattery To James Island 10 To 
+     60 Nm-Coastal Waters From Cape Flattery To James Island 
+     Out 10 Nm-Coastal Waters From James Island To Point 
+     Grenville 10 To 60 Nm-Coastal Waters From James Island To 
+     Point Grenville Out 10 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater 10 To 60 Nm-Coastal Waters 
+     From Point Grenville To Cape Shoalwater Out 10 Nm-
+     Northern Inland Waters Including The San Juan Islands-
+     Puget Sound and Hood Canal-West Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Gale Warning until 7 PM PST this evening for Central U.S. 
+     Waters Strait Of Juan De Fuca-East Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 4 PM this afternoon to 4 AM PST 
+     Wednesday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From Cape Flattery To 
+     James Island Out 10 Nm-Coastal Waters From James Island 
+     To Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$
