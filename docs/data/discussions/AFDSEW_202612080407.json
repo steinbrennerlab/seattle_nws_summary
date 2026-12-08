@@ -1,0 +1,81 @@
+{
+  "id": "AFDSEW_202612080407",
+  "issued": "2026-12-08T04:07:00+00:00",
+  "headline": "Two Pacific storms bring wind, heavy mountain rain and snow, and river rises this week.",
+  "summary": "A moisture plume from the South Pacific, an atmospheric river, is returning to western Washington. The jet stream is dipping south from British Columbia, steering two storm systems across the region: a first one Tuesday, and a stronger one Wednesday into Thursday. Drier weather arrives this weekend, though wet weather may return next week.\n\nTuesday brings steady rain and gusty winds, strongest across Puget Sound and the foothills. Rain is heaviest in the Cascades and Olympics. Thursday and Friday look wettest and windiest, with heavy snow over the passes, possible gusts over 50 mph, and possible coastal flooding at high tide. The weekend turns cooler and mostly dry.",
+  "timeline": [
+    {
+      "when": "Tonight into Tuesday",
+      "what": "Rain becomes steadier, and a front brings strong, gusty winds Tuesday afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief lull early in the day, then the second system arrives in the afternoon, focused on the Cascades, coast, and Olympics.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "The stronger system brings heavy rain and mountain snow, gusts possibly over 50 mph, and possible coastal flooding.",
+      "source": "long_term"
+    },
+    {
+      "when": "Weekend",
+      "what": "Conditions dry out and turn cooler, with a slight chance of showers in the mountains and on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Wet weather may return as another moisture plume could reach western Washington.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the Tuesday and Wednesday-through-Thursday systems, since the forecast is on track and wind advisories are already in place, but the return of wet weather on Monday is less certain because the models show only some potential for it.",
+  "hazards": [
+    "Wind advisories for Tuesday across the Puget Sound lowlands, Seattle, Everett, the Strait of Juan de Fuca, and the Olympia area, with gusts of 40 to 50 mph expected.",
+    "Winter weather advisory for the Cascades of Whatcom and Skagit counties until early Wednesday morning, due to snow.",
+    "Flood watch from late Tuesday night through Saturday afternoon for the Olympics, Olympia and southern Puget Sound, Hood Canal, the middle Chehalis River valley, and the Willapa and Black Hills.",
+    "Possible coastal flooding Thursday into Friday for the northern inland waters, Puget Sound, and Hood Canal, due to very high tides.",
+    "Possible isolated landslides and debris flows from burn scars where heavy rain falls."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow plume of concentrated moisture moving through the sky from the subtropics, which can produce heavy, prolonged rain and snow when it reaches land."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow current of air high in the atmosphere that steers weather systems. Its position largely determines where storms track."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain. It drops when colder air moves in behind a front."
+    },
+    {
+      "term": "QPF (quantitative precipitation forecast)",
+      "definition": "A forecast of how much liquid precipitation, usually rain melted from snow, will fall over a given area and time."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of forecast runs from one model with slightly different starting conditions. When the runs disagree, forecasters have less confidence in the outcome."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Snow levels are expected to fall to around 2,000 feet by Friday morning, so much of the mountain precipitation should fall as snow and may affect travel over the passes.",
+      "about": "Thursday into Friday",
+      "stance": "expected",
+      "quote": "Snow levels will drop as a result of the cold front moving through, with levels down to 2,000 ft by Friday morning.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Wet weather may return to western Washington on Monday, but this is only a possibility.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "The ensembles are also showing a return to wet conditions on Monday with some potential",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

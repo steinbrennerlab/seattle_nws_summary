@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202612071650",
+  "issued": "2026-12-07T16:50:00+00:00",
+  "headline": "Wet, windy week ahead; atmospheric river likely midweek into Friday.",
+  "summary": "A slow-moving front is approaching the coast and will bring steady rain tonight into Tuesday. Behind it, forecasters expect an atmospheric river, a long plume of moisture streaming in from the Pacific, to set up over the area by midweek and persist through the second half of the week. A brief ridge of high pressure aloft may give a short break this weekend, though another wet system is possible by Sunday.\n\nWhat you'll notice is several days of rain, with the wettest push expected Thursday. Winds will pick up tonight and Tuesday, and wind advisories cover parts of northwest Washington. Significant snow is expected in the North Cascades early in the week. River and coastal flooding are possible, especially on the Skokomish River, and forecasters describe their rain totals as broad estimates.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain eases for a time, then a front reaches the coast this afternoon as winds start to build.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "The front pushes inland, winds pick up, and snow builds in the North Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Steady rain and breezy to windy conditions spread across the area.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday through Thursday",
+      "what": "Rain and gusty winds return with the atmospheric river, and Thursday may be the wetter of the two systems.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through Sunday",
+      "what": "Rain eases to scattered showers Friday under a ridge, then another front brings rain Sunday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the front, the wind, and the midweek rain, but their rain totals are very broad estimates and the weekend outlook is uncertain.",
+  "hazards": [
+    "Wind Advisory from 4 PM today to 4 PM Tuesday for the north coast, southern San Juan Islands area, and western Whatcom County.",
+    "Wind Advisory from 4 PM today to 4 AM Tuesday for Island County, western Skagit and northwest Snohomish counties, and the Port Townsend area.",
+    "Winter Weather Advisory from 10 PM tonight to 4 AM Wednesday for the Cascades of Whatcom and Skagit counties. The text also mentions a winter storm watch for the North Cascades.",
+    "Moderate river flooding is forecast for the Skokomish River near Potlatch, and the Skagit and Skykomish rivers may rise near action stage.",
+    "Small craft advisories and a gale warning for local and coastal waters."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture flowing from the subtropical Pacific toward the coast. It can produce heavy, prolonged rain and snow."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-pressure area in the upper atmosphere, usually bringing drier and calmer weather at the surface. It often moves in as a break between storms."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip or dent in the upper atmosphere's wind flow, usually linked to unsettled or stormy weather below. Troughs that dig farther south often steer storms into a region."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow. When it drops, snow reaches lower and more populated areas."
+    },
+    {
+      "term": "Action stage",
+      "definition": "A river level set by the National Weather Service below flood stage at which local officials are alerted that flooding could begin soon."
+    },
+    {
+      "term": "Burn scar debris flow",
+      "definition": "A fast-moving slurry of mud, rock, and debris that can rush down slopes burned by recent wildfires during heavy rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The wettest push of the week may come Thursday, when the atmospheric river begins moving east.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "this will finally be the push to start moving the atmospheric river eastward",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Another atmospheric river could bring rain Sunday, but forecasters do not yet trust that model solution.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "While long range models are hinting at the potential for another atmospheric river event, at this time it is too far out to put any weight behind this solution.",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Wind advisories may need to be expanded to cover more areas on Tuesday.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "an extension for this headline may need to be considered",
+      "source": "short_term",
+      "signer": "18"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+FXUS66 KSEW 072229
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+229 PM PST Mon Dec 7 2026
+
+.SYNOPSIS...
+Atmospheric river conditions will return to western Washington
+this week, as a combo of systems move through the region. The
+first system will swing through tonight into Tuesday, with a
+second system moving through Wednesday into Thursday. Heavy
+rainfall and mountain snow, gusty winds, coastal flooding, and
+rises on area rivers are expected at times through the week.
+Conditions will dry out significantly this weekend, although 
+active weather may return again next work week.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH WEDNESDAY NIGHT/...
+Radar this afternoon has some shower activity associated with a
+weaker front just off the coast to the northwest (off of B.C.).
+These showers will continue to traverse the interior/north coast
+through the afternoon. The jet stream will start to nose from
+B.C. down to Washington tonight into Tuesday. This combined with
+a moisture plume coming in from the south Pacific will increase
+the amount of precipitable water ahead of a couple of stronger
+surface systems expected to move through this week. As such, it
+will be an active week with unsettled weather.
+
+First system (tonight through Tuesday): A trough/surface system
+behind the weak front today will push through. Most will see
+rain start to become steadier tonight into Tuesday, with this
+system tapering down Tuesday night/Wednesday morning, The
+Cascades and Olympics will take the bulk of the moisture with
+this system, with total QPF in these areas ranging from 1-3".
+The Pacific Coast will see anywhere from 0.50-1" of rain, and
+the interior lowlands will see around a tenth in the Seattle
+metro, to 0.25-0.75" the north interior, Cascade foothills, and
+south interior. Snow levels will rise from 4,000-5,500 ft 
+Tuesday, although snow impacts remain on track for the north 
+Cascades (including Mt. Baker where a winter weather advisory 
+continues). The biggest change with the afternoon update is the 
+increase confidence in more widespread wind gusts across the 
+Puget Sound and Cascade/east Olympic foothills. The inherited 
+wind advisory was expanded to include these areas for Tuesday, 
+as many will see winds initially out of the south at 20 to 30 
+with gusts to 45 to 50 mph, and then turn more to the southwest 
+Tuesday afternoon, becoming more of an issue for areas near the 
+Strait of Juan de Fuca. 
+
+Wednesday: The first system will depart and leave a little
+reprieve early in the morning before the second system arrives
+late morning/afternoon. This system is expected to be the
+stronger one of the two systems, with the initial warm front
+arriving a little earlier than previously forecasted. The bulk
+of the QPF/precipitation again is going to be focused in the
+Cascades, Pacific Coast and Olympics. More details on this
+system can be found in the long-term discussion below. 
+
+&&
+
+.LONG TERM /THURSDAY THROUGH MONDAY/...
+The models have the warm front passing through late Wednesday,
+with Washington remaining in the warm/moist sector much of the
+day Thursday before the trailing cold front sweeps through. Snow
+levels will drop as a result of the cold front moving through,
+with levels down to 2,000 ft by Friday morning. As a result, 
+much of the QPF/precipitation falling in the Cascades/Olympics 
+(2-5" of precipitable water) will fall as snow. This will likely
+lead to accumulating snow for these areas, which may also 
+affect travel across the passes. Forecasted snow for the passes 
+is around 6-12" from Thursday into Friday morning. The Pacific 
+Coast will likely see anywhere from 2-4", with higher amounts
+possible from the chance of thunder. The interior will see
+1-1.25" of rain with this second system. Additional gusty winds
+are also likely, with an increasing potential for gusts over 50
+mph for portions of the northwest interior and the Pacific
+Coast. Potential hydrologic impacts can be found in the
+hydrology discussion below. Gusty winds again are likely, with 
+increasing potential for gusts over 50 mph for portions of the 
+northwest interior, and the Pacific Coast. Additionally, coastal
+flooding is possible Thursday into Friday for portions of the
+northern interior waters, as well as Puget Sound and Hood Canal
+due to astronomically high tides.
+
+Conditions will become drier on Friday going into the weekend as
+the atmospheric river conditions subside. Ensembles have ridging
+taking shape across the region, although a slight chance of
+showers will remain in the mountains and the coast going into
+the weekend. Temperatures will cool off this weekend with lows 
+dipping into the 30s, and highs only in the 40s for most. The
+ensembles are also showing a return to wet conditions on Monday
+with some potential that another moist conveyor belt transports
+some moisture back into western Washington by Monday.
+
+HPR
+
+&&
+
+.AVIATION...
+A strong frontal system will shift inland on 
+Tuesday for gusty winds and rain. The flow aloft is westerly. 
+Most terminals will see gusty S/SW winds through the period with
+gusts to 25-40kt. Winds peak in the interior Tuesday afternoon 
+with winds gradually subsiding Tuesday night. Rain will keep 
+cigs within MVFR range, with VFR behind the front 21z Tue-00z 
+Wed.
+
+KSEA...Rain filling in overnight with ongoing MVFR ceilings.
+Gusty S/SW wind to 25kt with a peak to 30-40kt 18-21z Tues. 33
+
+&&
+
+.MARINE...
+A pair of strong Pacific storm systems will impact the region 
+tonight through Thursday bringing elevated wind and seas to 
+western WA. A strong westerly push is forecast through the 
+Strait of Juan de Fuca on Tuesday. Wednesday will see a brief 
+lull, then more wind and building seas Wednesday night and 
+Thursday. Seas will peak on Thursday with west swells 15-20 ft 
+covering the coastal waters. Winds gradually ease on Friday but 
+additional weather systems this weekend will keep the overall 
+pattern active. 33
+
+&&
+
+.HYDROLOGY...
+Atmospheric river conditions are expected to develop this week,
+beginning tonight and lasting through early Friday. Periods of
+moderate to heavy precipitation are expected, especially over
+the mountains, and the Pacific Coast. The second system from
+Wednesday into Thursday is expected to be the wetter of the two
+systems. The only flooding concern at this point remains the
+Skokomish River near Potlatch, with minor to near moderate
+flooding likely. The hydrologic outlook was replaced with a
+flood watch. Additional area rivers will see rises due to heavy
+rain, but no additional rivers are expected to see rises above
+action stage at this time. Heavy rain from any convective areas
+of precipitation may lead to isolated instances of burn scar
+debris flows, as well as isolated instances of landslides.
+
+HPR
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 4 PM PST Tuesday for Island County-
+     Lowlands of Western Skagit and Northwestern Snohomish 
+     Counties-Lowlands of Western Whatcom County-Northern 
+     Washington Coast-San Juan County.
+
+     Winter Weather Advisory from 10 PM this evening to 4 AM PST 
+     Wednesday for Cascades of Whatcom and Skagit Counties.
+
+     Wind Advisory from 4 AM to 4 PM PST Tuesday for City of 
+     Seattle-Downtown Everett / Marysville Area-Eastern Kitsap 
+     County-Eastern Strait of Juan de Fuca-Eastside-Foothills 
+     and Valleys of Central King County-Foothills and Valleys 
+     of Pierce and Southern King Counties-Foothills and 
+     Valleys of Snohomish and Northern King Counties-Lowlands 
+     of Pierce and Southern King Counties-Northern Hood Canal-
+     Olympia and Southern Puget Sound-Shoreline / Lynnwood / 
+     South Everett Area-Southern Hood Canal-Western Strait of 
+     Juan de Fuca.
+
+     Flood Watch from late Tuesday night through Saturday afternoon 
+     for Foothills of the Western and Southern Olympic 
+     Peninsula-Middle Chehalis River Valley-Olympia and 
+     Southern Puget Sound-Olympics-Southern Hood Canal-Willapa 
+     and Black Hills.
+
+     Wind Advisory until 4 AM PST Tuesday for Port Townsend Area.
+
+PZ...Small Craft Advisory until 4 PM PST Tuesday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 4 AM PST Tuesday for Central U.S. 
+     Waters Strait Of Juan De Fuca-Coastal Waters From Cape 
+     Flattery To James Island 10 To 60 Nm-Coastal Waters From 
+     Cape Flattery To James Island Out 10 Nm-Coastal Waters 
+     From James Island To Point Grenville 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville Out 10 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-East Entrance U.S. Waters Strait Of 
+     Juan De Fuca-Puget Sound and Hood Canal-West Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 4 AM to 4 PM PST Tuesday for Central U.S. 
+     Waters Strait Of Juan De Fuca-Coastal Waters From Cape 
+     Flattery To James Island 10 To 60 Nm-Coastal Waters From 
+     Cape Flattery To James Island Out 10 Nm-Coastal Waters 
+     From James Island To Point Grenville 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville Out 10 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-East Entrance U.S. Waters Strait Of 
+     Juan De Fuca-Puget Sound and Hood Canal-West Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 4 PM PST Tuesday for Admiralty Inlet-
+     Northern Inland Waters Including The San Juan Islands.
+
+&&
+
+$$

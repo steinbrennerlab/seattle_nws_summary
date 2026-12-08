@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202612072229",
+  "issued": "2026-12-07T22:29:00+00:00",
+  "headline": "Two atmospheric river storms bring heavy rain, mountain snow, and gusty winds this week.",
+  "summary": "A wet, windy pattern sets up this week. The jet stream, a fast band of wind high in the atmosphere, is dipping south from British Columbia into Washington and steering a plume of Pacific moisture toward the region. That moisture stream, called an atmospheric river, will feed two storm systems: a first one Tuesday and a stronger second one Wednesday into Thursday. Forecasters expect high pressure to build this weekend, bringing drier and cooler weather, though more moisture could return Monday.\n\nFor most people, the week means breezy, wet days. Tuesday brings strong south winds across Puget Sound and the foothills, with gusts up to 45 to 50 mph. The mountains and coast get the heaviest rain. Snow levels drop Thursday into Friday, so the passes could see up to a foot of snow. Coastal flooding is possible with high tides, and the Skokomish River may flood. The weekend turns cold, with lows in the 30s and highs mostly in the 40s.",
+  "timeline": [
+    {
+      "when": "Tonight into Tuesday",
+      "what": "Rain becomes steadier, and strong south winds arrive Tuesday across the lowlands and foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief lull early in the day gives way to the stronger second system by the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "Heavy mountain snow falls as snow levels drop, with strong gusts and possible coastal flooding.",
+      "source": "long_term"
+    },
+    {
+      "when": "This weekend",
+      "what": "Drier, cooler weather returns, with a slight chance of showers in the mountains and on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Wet conditions may return as another surge of moisture arrives.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the week will be wet and windy, but the timing of the Wednesday system has moved earlier, and the Monday return of wet weather is only a possibility.",
+  "hazards": [
+    "Wind advisory until 4 PM Tuesday for much of the Puget Sound lowlands, including Seattle, plus parts of the north coast and San Juan Islands.",
+    "Winter weather advisory tonight through early Wednesday for the north Cascades in Whatcom and Skagit counties, including Mount Baker.",
+    "Flood watch from late Tuesday night through Saturday for the Olympics, southern Puget Sound, Hood Canal, and the Chehalis River valley, with the Skokomish River expected to reach minor to moderate flooding.",
+    "Gale warnings on the Strait of Juan de Fuca and northern inland waters through Tuesday afternoon."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere, moving from the Pacific toward land. When it stalls over mountains, it can produce heavy rain and snow."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow current of wind high in the atmosphere. Its position steers storms and shapes the weather at the surface below it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain. Forecasters use it to judge where snow will accumulate."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Many computer model runs with slightly different starting conditions. When the runs agree, forecasters have more confidence; when they spread apart, the outcome is less certain."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass advancing over cooler air. Rain often becomes steadier as it passes, and a cold front usually follows behind it."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The second storm system is expected to be stronger than the first.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "This system is expected to be the stronger one of the two systems",
+      "source": "short_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Wet weather may return on Monday as another moisture surge reaches western Washington.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "The ensembles are also showing a return to wet conditions on Monday with some potential that another moist conveyor belt transports some moisture back",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Coastal flooding is possible from high tides combined with the storm surge from the second system.",
+      "about": "Thursday into Friday",
+      "stance": "possible",
+      "quote": "coastal flooding is possible Thursday into Friday for portions of the northern interior waters",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}
