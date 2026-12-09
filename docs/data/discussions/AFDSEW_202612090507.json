@@ -1,0 +1,70 @@
+{
+  "id": "AFDSEW_202612090507",
+  "issued": "2026-12-09T05:07:00+00:00",
+  "headline": "Two Pacific storms bring gusty winds, heavy rain, and mountain snow through Thursday.",
+  "summary": "A pair of Pacific storm systems, carried by an atmospheric river (a long plume of moisture streaming in from the ocean), is crossing the region this week. The first system is moving out, and a second, wetter one arrives Wednesday into Thursday, followed by a cold front. Weather tapers off Friday into the weekend, but models hint at a couple more systems on Sunday and Monday.\n\nTonight should be calmer after earlier strong winds, with a few showers and a chance of gusts. Wednesday brings a brief lull, then rain builds in the afternoon. Thursday is the stormiest day: heavy rain on the coast and Olympics, one to three inches in the Cascades, gusts to around 45 to 55 mph in windy spots, and snow in the mountains and passes as the snow level drops. Coastal flooding and high surf are also possible.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Winds ease, with occasional gusts near 20 mph and a few lingering showers in the Cascade foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A brief break, then the second storm brings rain back in the afternoon and evening, with gusty winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The stormiest day: several rounds of heavy rain, mountain snow as the snow level falls, and the windiest conditions on the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into next week",
+      "what": "Showers taper off and it turns cooler, with a chance of more systems on Sunday and Monday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the Wednesday through Friday storms, but they are less sure about the Sunday and Monday systems, which only appear in model guidance.",
+  "hazards": [
+    "Winter Storm Watch for the Cascades from Thursday afternoon through Friday night, for heavy snow including most mountain passes.",
+    "Flood Watch from Wednesday morning through Saturday afternoon for the Olympics, foothills, Hood Canal, Olympia area, Chehalis valley, and southwest Washington hills.",
+    "Flood watch for the Skokomish River near Potlatch, where minor to near-moderate flooding is likely.",
+    "Winter Weather Advisory for the Whatcom and Skagit Cascades until 4 AM Wednesday.",
+    "High surf advisory for the coast through Tuesday evening, with more high surf possible Thursday.",
+    "Coastal flooding from high tides expected Thursday into Friday for northern inland waters.",
+    "Small craft advisories and a gale watch for area waters from Wednesday evening through Thursday morning."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A narrow band of concentrated moisture in the sky, often flowing from the subtropical Pacific, that can produce heavy, prolonged rain and snow when it reaches land."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing a short, localized burst of showers or thunderstorms."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain. It drops when colder air moves in."
+    },
+    {
+      "term": "QPF (quantitative precipitation forecast)",
+      "definition": "The forecast amount of liquid precipitation, usually given as inches of rain or melted snow, expected over a set period."
+    },
+    {
+      "term": "Burn scar debris flow",
+      "definition": "A fast flow of mud and debris that can occur after heavy rain on land recently burned by wildfire, because the soil no longer absorbs water well."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Two more systems may bring additional rain and mountain snow to the coast and mountains on Sunday and Monday.",
+      "about": "Sunday and Monday",
+      "stance": "possible",
+      "quote": "These systems may produce additional amounts of precipitation across the mountains and the coast.",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

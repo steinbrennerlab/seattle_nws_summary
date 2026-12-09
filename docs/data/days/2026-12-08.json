@@ -1,12 +1,13 @@
 {
   "date": "2026-12-08",
-  "headline": "Wet, windy storms through Thursday, heavy mountain snow, then a drier weekend.",
-  "summary": "A long plume of Pacific moisture, an atmospheric river, is feeding two storm systems over western Washington this week. The first brought gusty winds and showers today. A stronger second system arrives Wednesday afternoon, and a cold front Thursday brings more wind and drops the snow level, the elevation where snow begins, to around 2,000 feet. Wednesday night through Thursday looks wettest in the Olympics, Cascades, and along the coast, with heavy snow likely over the passes. Gusts of 45 to 55 mph are likely again, and flood watches cover the Olympics and southern Puget Sound through Saturday. Conditions ease Friday, and the weekend looks drier, though models hint at another system early next week that forecasters are less sure about.",
-  "changes": "The latest discussion added a Winter Storm Watch, meaning heavy snow is possible, for the Cascades passes from Thursday through Friday, along with a Thursday cold front that lowers snow levels. It also raised the possibility of another system early next week, which earlier updates had described only as active weather returning next week.",
-  "signature": "dd9474b58f4ed93b",
+  "headline": "Two Pacific storms bring heavy rain, wind, and mountain snow through Thursday.",
+  "summary": "A pair of Pacific storm systems, fed by an atmospheric river (a long plume of moisture streaming in from the ocean), is crossing western Washington this week. The first system is moving out. A second, wetter system arrives Wednesday, with a brief lull to start the day and rain building in the afternoon, followed by a cold front. Thursday is the stormiest day, with heavy rain on the coast, the Olympics, and the Cascades, strong gusts in windy spots, and snow in the mountains and passes as the snow level drops. Coastal flooding and high surf are possible. Conditions taper off Friday, and the weekend looks mostly drier, though models hint at more systems on Sunday and Monday. Forecasters are less sure about those.",
+  "changes": "The latest discussion is largely consistent with the afternoon one. It adds that high surf is possible again Thursday and that the Sunday and Monday systems appear only in model guidance, so forecasters are less certain about them.",
+  "signature": "eb943e6241885ee2",
   "discussions": [
     "AFDSEW_202612081107",
     "AFDSEW_202612081742",
-    "AFDSEW_202612082229"
+    "AFDSEW_202612082229",
+    "AFDSEW_202612090507"
   ]
 }
