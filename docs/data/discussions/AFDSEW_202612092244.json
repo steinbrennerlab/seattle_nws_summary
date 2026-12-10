@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612092244",
+  "issued": "2026-12-09T22:44:00+00:00",
+  "headline": "Wind and rain peak Thursday, then a cold, showery Friday with heavy mountain snow.",
+  "summary": "A cold front and an atmospheric river of moisture from the Pacific are crossing western Washington, steered by a dip in the high-altitude winds called an upper-level trough. The front brings the strongest winds and heavy rain on Thursday, and then the air turns colder. Forecasters expect the pattern to stay active into next week, with a series of systems bringing rounds of rain, mountain snow, and breezy weather.\n\nThursday's winds will gust widely to 30 to 40 mph, with brief stronger bursts north of Everett, and heavy snow will fall at the passes once the rain changes over. Friday is cooler and showery, with a convergence zone near Stevens Pass bringing more heavy snow there. Lowland residents will mostly notice wind and rain Thursday, followed by cold, damp weather.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain tapers off this evening, then another front brings stronger winds and rain late tonight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Peak winds and heavy rain come in the morning, and heavy snow falls at the passes as the air cools.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Cooler and showery, with a convergence zone bringing heavy snow to Stevens Pass.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Saturday into Sunday",
+      "what": "Another system brings breezy winds and significant snow at the passes.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "More systems arrive, and the period through December 21 looks moderately risky for heavy rain, snow, and wind.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about Thursday's wind and rain, but less sure about exactly where the snow will fall and how heavy it will be, and they say next week's systems and the outlook through December 21 remain uncertain.",
+  "hazards": [
+    "Wind advisory through 10 AM Thursday for much of the north Sound, Skagit and Snohomish lowlands, Island County, Whatcom lowlands, and coastal areas.",
+    "Coastal flood advisory 5 to 10 AM Thursday for low-lying shores of northern Whatcom and San Juan counties.",
+    "Winter storm warning 1 PM Thursday to 10 PM Friday for Cascade passes from Pierce and Lewis counties north to Whatcom and Skagit counties.",
+    "Winter weather advisory 1 PM Thursday to 10 PM Friday for the southern King County Cascades.",
+    "Gale warnings for Puget Sound and parts of the Strait of Juan de Fuca early Thursday, affecting ferries and boats.",
+    "Skokomish River is forecast to stay in flood stage through Friday, with elevated landslide risk on saturated slopes."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the Pacific, which can produce heavy, prolonged rain."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and squeeze out extra showers or snow, often in one place for hours."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a cooler air mass, which often brings a sharp wind shift and a burst of rain or showers."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that helps steer storms and encourages them to form and strengthen."
+    },
+    {
+      "term": "Mesolow",
+      "definition": "A small, short-lived area of low pressure, often near a front, that can cause brief, strong gusts."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A convergence zone is expected to set up near Stevens Pass and bring heavy snow there.",
+      "about": "Friday",
+      "stance": "expected",
+      "quote": "The convergence zone will be the primary location for continued precipitation during the day Friday",
+      "source": "short_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Brief, stronger northerly gusts may hit north of Everett during the front's passage, though this is not yet certain.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "Hi-res models are showing the potential for a quick burst of northerly winds",
+      "source": "short_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Heavy snow at the passes by Sunday afternoon is possible, with a moderate chance of at least 6 inches.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "50-70% chance of seeing at least 6 inches of snow through the passes by Sunday afternoon",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

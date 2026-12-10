@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612091708",
+  "issued": "2026-12-09T17:08:00+00:00",
+  "headline": "Second wet, windy storm arrives today, with heavy rain Thursday and Friday.",
+  "summary": "Two Pacific storm systems are lining up one after another over western Washington, and the second is fed by an atmospheric river, a long plume of moisture from the ocean. The first brings rain this morning, and the wetter, windier part arrives early Thursday and lasts into Friday. A ridge of high pressure then gives a brief break Friday night, but another front arrives Saturday, and the active pattern looks to continue into next week.\n\nFor most people, that means rain this morning, gusty winds along the coast, islands and north Sound, and steady, heavy rain Thursday into Friday. Snow levels drop sharply Thursday, so the mountain passes could see significant snow. Highs stay in the 50s through Thursday, then cool into the 40s. Forecasters are less sure about Sunday, when another wet system may arrive.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain returns this morning and winds ramp up, with the rain tapering off tonight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Heavier rain from the atmospheric river arrives, winds ease by late morning or early afternoon, and snow reaches the passes by late afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Rain gradually tapers off through the day, and a ridge starts to build Friday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A new front brings rain Saturday afternoon and evening before it tapers off that night.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Another round of rain is possible, potentially with another atmospheric river.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the wet, windy pattern through Friday, but they are unsure how much snow the Cascades will get because the change to snow comes at the tail end of the rain, and they are uncertain about Sunday because the models disagree.",
+  "hazards": [
+    "Wind Advisory until 10 AM Thursday for the north Sound lowlands from Everett north, the coast, the islands, and the Strait of Juan de Fuca",
+    "Winter Storm Watch from Thursday afternoon through Friday evening for the Cascades",
+    "Flood Watch through Saturday afternoon for the Olympic foothills, Chehalis Valley, south Sound, Hood Canal, and surrounding areas, with minor flooding likely on the Skokomish River",
+    "Elevated risk of debris flows near burn scars and isolated landslides from heavy rain",
+    "Gale warnings and small craft advisories on coastal and Strait waters"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere that can deliver heavy, prolonged rain when it reaches land."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "An area of high pressure high in the atmosphere that usually brings drier, calmer weather as it moves over a region."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the amount of liquid precipitation, usually rain melted from snow, expected over a set period."
+    },
+    {
+      "term": "Ensemble members",
+      "definition": "Many slightly different versions of one computer forecast model, run together to show how much the possible outcomes vary."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Snow totals in the Cascades may be held back because the change to snow comes late, near the end of the rain.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "This kind of timing could be a limiting factor in snowfall to be considered.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Saturday's front looks much like the Wednesday and Thursday pair of systems.",
+      "about": "Saturday",
+      "stance": "expected",
+      "quote": "this system bears more than a passing resemblance to the two-fer system expected for Wednesday and Thursday",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Sunday's system could bring another atmospheric river, but the models disagree, so this is uncertain.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "This potential will need to be monitored, however, as there are significant differences among the ensemble members",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

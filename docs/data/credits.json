@@ -1,5 +1,5 @@
 {
-  "judged_through": "2026-11-29",
+  "judged_through": "2026-12-06",
   "credits": [
     {
       "category": "early",
@@ -174,6 +174,64 @@
       "id": "clear:AFDSEW_202611272346:36e892e3",
       "week": "2026-11-23",
       "awarded": "2026-12-02"
+    },
+    {
+      "category": "early",
+      "signer": "15",
+      "discussion": "AFDSEW_202611302333",
+      "issued": "2026-11-30T23:33:00+00:00",
+      "quote": "extended models show increasing potential for active weather returning next week that could bring heavy rain and snow alongside strong winds",
+      "claim": "Heavy rain, snow, and strong winds could return next week, though this depends on longer-range models.",
+      "why": "On Nov 30 it flagged increasing potential for heavy rain, snow and strong winds the following week, and later discussions confirmed an atmospheric river with two storms bringing heavy rain, wind and mountain snow Tuesday through Friday.",
+      "id": "early:AFDSEW_202611302333:fd46daae",
+      "week": "2026-11-30",
+      "awarded": "2026-12-09"
+    },
+    {
+      "category": "early",
+      "signer": "15",
+      "discussion": "AFDSEW_202612020423",
+      "issued": "2026-12-02T04:23:00+00:00",
+      "quote": "Additional impacts like localized river flooding also cannot be ruled out next week.",
+      "claim": "Localized river flooding could happen next week, though forecasters cannot yet say how likely it is.",
+      "why": "On Dec 1 evening it said localized river flooding could not be ruled out next week, and later discussions forecast and then described the Skokomish River in flood stage through Friday.",
+      "id": "early:AFDSEW_202612020423:ec958933",
+      "week": "2026-11-30",
+      "awarded": "2026-12-09"
+    },
+    {
+      "category": "uncertainty",
+      "signer": "15",
+      "discussion": "AFDSEW_202612022137",
+      "issued": "2026-12-02T21:37:00+00:00",
+      "quote": "The forecast will be highly dependent on the track of the atmospheric river, which is currently aimed at British Columbia.",
+      "claim": "How much rain and snow western Washington gets next week depends on exactly where the atmospheric river goes.",
+      "why": "It cautioned that the atmospheric river was aimed at British Columbia and its track was uncertain, and later discussions showed it shifting onto western Washington with heavy rain, wind and flooding.",
+      "id": "uncertainty:AFDSEW_202612022137:0c1c501f",
+      "week": "2026-11-30",
+      "awarded": "2026-12-09"
+    },
+    {
+      "category": "clear",
+      "signer": "18",
+      "discussion": "AFDSEW_202612061115",
+      "issued": "2026-12-06T11:15:00+00:00",
+      "quote": "Although the overall flow pattern would suggest ridging, the upper level high ends up being too far south to make any significant impact to W WA. Thus, the aforementioned shortwave continues to stubbornly linger into Wednesday.",
+      "why": "It explains why the expected dry break midweek may not happen: the high-pressure ridge sits too far south, so a disturbance lingers over the region, and it notes that the models disagree on how much of a lull there will be.",
+      "id": "clear:AFDSEW_202612061115:46a07de2",
+      "week": "2026-11-30",
+      "awarded": "2026-12-09"
+    },
+    {
+      "category": "clear",
+      "signer": "HPR",
+      "discussion": "AFDSEW_202612062206",
+      "issued": "2026-12-06T22:06:00+00:00",
+      "quote": "The main event is with an upper level jet setting up along the southern B.C./northwest WA coast going into Tuesday morning, with ample moisture being transported with the jet from the southwest Pacific.",
+      "why": "It names the large-scale cause of the coming wet, windy week, a jet stream aimed at the region and carrying Pacific moisture, in a way that readers can connect to the rain and mountain snow that follow.",
+      "id": "clear:AFDSEW_202612062206:be73ce37",
+      "week": "2026-11-30",
+      "awarded": "2026-12-09"
     }
   ]
 }

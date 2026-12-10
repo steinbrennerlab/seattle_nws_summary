@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612091040",
+  "issued": "2026-12-09T10:40:00+00:00",
+  "headline": "Second storm brings wind, heavy rain through Friday; mountain snow Thursday",
+  "summary": "Forecasters see a conveyor belt of Pacific storms. A second system arrives today, fed by an atmospheric river, a narrow band of concentrated moisture that produces heavy rain. Short breaks come Friday night and Monday, when upper-level ridges briefly settle in. New fronts arrive Saturday, Sunday, and Tuesday, and the Sunday system may also bring atmospheric river moisture.\n\nToday brings breezy to locally windy conditions, strongest on the coast and in the north interior. Rain is heavy at times Thursday and Friday, and the Skokomish River may flood. As snow levels drop Thursday, the Cascade passes could get snow. Highs stay in the 50s through Thursday, then cool to the 40s Friday and into the weekend.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain returns this morning and tapers off tonight, while wind picks up on the coast and north interior.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The heaviest rain of the pair arrives, snow levels fall to the passes by afternoon, and winds ease later in the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Rain gradually tapers off, with a possible break Friday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Sunday",
+      "what": "A new front brings rain Saturday, and another system with possible atmospheric river moisture arrives Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday through Tuesday",
+      "what": "A brief break comes Monday, then a front reaches the coast Tuesday morning and spreads rain inland.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the wind and rain through Friday, but less sure how quickly rain turns to snow in the Cascades Thursday, and models differ significantly on the Sunday system.",
+  "hazards": [
+    "Wind Advisory for the coast, islands, and north interior from Everett to the Canadian border, from late this morning through Thursday morning.",
+    "Winter Storm Watch for Cascades passes from Thursday afternoon through Friday evening, with snow amounts near advisory or low-end warning levels possible.",
+    "Winter Weather Advisory for the Whatcom and Skagit Cascades, ending early this morning.",
+    "Flood Watch through Saturday afternoon for the Olympics, Chehalis Valley, Olympia area, Hood Canal, and surrounding foothills, with minor to moderate flooding likely on the Skokomish River.",
+    "Isolated debris flows in recent burn scars and isolated landslides are possible from heavy rain.",
+    "Marine: Gale Warning for coastal and northern waters Wednesday night into Thursday morning, with seas building to 15 to 18 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the subtropical Pacific toward the coast, often producing heavy rain and mountain snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A elongated area of high pressure in the upper atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Ensemble members",
+      "definition": "Many versions of one forecast model, each started from slightly different conditions, used to show how much a forecast could vary."
+    },
+    {
+      "term": "Deterministic models",
+      "definition": "Single forecast model runs that give one specific prediction rather than a range of possible outcomes."
+    },
+    {
+      "term": "Burn scar debris flows",
+      "definition": "Fast-moving mixtures of mud, rock, and debris that can slide down slopes where wildfires have stripped vegetation."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Sunday system may bring atmospheric river moisture, but forecasters are unsure because models disagree.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "This potential will need to be monitored, however, as there are significant differences among the ensemble members as well as the various deterministic models.",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Snow levels will drop to the passes Thursday afternoon and keep falling after that.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "Snow levels reach the passes by late afternoon Thursday and only continue to sink from there.",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Snow totals in the Cascades may be limited because the change to snow comes late in the storm.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "This kind of timing could be a limiting factor in snowfall to be considered.",
+      "source": "short_term",
+      "signer": "18"
+    }
+  ]
+}
