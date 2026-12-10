@@ -1,0 +1,77 @@
+{
+  "id": "AFDSEW_202612100335",
+  "issued": "2026-12-10T03:35:00+00:00",
+  "headline": "Wet, windy Thursday with heavy mountain snow, then cooler, with more storms into next week.",
+  "summary": "A moisture-rich plume of Pacific air, known as an atmospheric river, is spreading rain across western Washington. A strong cold front moves through Thursday morning, bringing a short, intense burst of wind and rain, then easing as showers continue. Forecasters expect more systems to arrive from the Pacific through next week, so the active pattern is likely to continue rather than end after this storm.\n\nFor most people, the main effects are gusty winds Thursday morning, strongest in the north, and heavy snow in the mountain passes during the frontal passage. Snow levels drop sharply Thursday and continue lowering overnight. A convergence zone may bring heavy snow around Stevens Pass Friday. Lowland highs fall into the 40s Friday, and another round of rain, breezy winds, and mountain snow arrives late Saturday into Sunday.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain eases and turns to scattered showers and drizzle, with breezy, gusty winds still blowing.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A strong cold front brings the strongest winds in the morning, heavy rain and heavy mountain snow, then showers by evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday night into Friday",
+      "what": "Winds ease, showers linger, and a convergence zone sets up over Snohomish County and then near Stevens Pass.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Saturday into Sunday",
+      "what": "Another system brings rain, breezy winds, and significant snow to the passes.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in Thursday's storm, but less sure about exact snow and rain amounts and timing for the systems next week, since those depend on how the pattern unfolds.",
+  "hazards": [
+    "Wind advisory until Thursday morning for parts of the north Puget Sound area, the northern coast, and the islands, with gusts of 45 to 50 mph and possibly 55 to 60 mph in brief bursts.",
+    "Coastal flood advisory for high tide Thursday morning in northern Whatcom and San Juan County lowlands.",
+    "Winter storm warning from Thursday afternoon through Friday night for Cascade passes in Pierce, Lewis, Snohomish, northern King, Whatcom, and Skagit counties.",
+    "Winter weather advisories for the southern King County Cascades and the Olympics.",
+    "Skokomish River forecast to reach flood stage, and elevated risk of landslides and debris flows, especially near burn scars.",
+    "Gale and small craft advisories on Puget Sound, the Strait of Juan de Fuca, and coastal waters through Friday."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture moving from the tropics or subtropics toward the coast, often producing heavy rain and snow."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow line where winds from different directions meet, often producing a band of heavier rain or snow that stays in one area for hours."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Mesolow",
+      "definition": "A very small, short-lived area of low pressure that forms along a front and can briefly bring strong, localized winds."
+    },
+    {
+      "term": "Debris flow",
+      "definition": "A fast-moving slurry of mud, rock, and water, usually triggered by heavy rain on steep, recently burned slopes."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Another system late Saturday into Sunday could bring significant snow to the mountain passes.",
+      "about": "Late Saturday into Sunday",
+      "stance": "possible",
+      "quote": "there could be some minor hydrologic impacts and another round of significant snowfall at the passes",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A stormy stretch late next week may bring more heavy rain, snow, and wind, though this is far from certain.",
+      "about": "The end of next week through December 21",
+      "stance": "possible",
+      "quote": "highlighting the end of next week through December 21 as a period with a Moderate (40-60%) risk",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

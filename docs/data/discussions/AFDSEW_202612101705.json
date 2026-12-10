@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612101705",
+  "issued": "2026-12-10T17:05:00+00:00",
+  "headline": "Gusty wind and rain today, a brief Friday-Saturday break, then more rain into next week.",
+  "summary": "A series of Pacific weather systems is moving across western Washington, each one a cold front followed by a wet, moisture-rich stream of air called an atmospheric river. A short ridge of high pressure aloft brings a brief break Friday into Saturday, but forecasters say the pattern is repeating, with the next system arriving Saturday night. Models agree on the general pattern but differ on details, especially later in the week.\n\nToday brings the last of this round: gusts of 35 to 55 mph, strongest near Hood Canal and north of Everett, plus heavy mountain snow as snow levels drop by afternoon. Winds ease tonight and showers taper through Friday, when it turns cooler. Expect another round of rain Saturday night, continuing Sunday and shifting north by Monday. Tuesday may bring a brief breather, while Wednesday's weather is unclear.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Strong south winds peak late morning, with rain and heavy mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Winds ease and showers taper off, and the weather turns cooler.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night",
+      "what": "Another round of widespread rain arrives from the next frontal system.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Rain continues, possibly with atmospheric river moisture, then shifts north by Monday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Forecast is unclear, with models disagreeing on whether another front arrives or a drier break develops.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today's winds and snow and the Friday-Saturday break, but confidence drops after Saturday night because models disagree on whether systems keep coming or pause, especially by Wednesday.",
+  "hazards": [
+    "Winter Storm Warning for the Cascades, from 1 PM today to 10 PM Friday",
+    "Winter Weather Advisory for the Olympics until 7 AM Friday and for the southern King County Cascades until 10 PM Friday",
+    "Wind Advisories for much of the Puget Sound area and coast until late morning or noon today, with gusts up to 55 mph",
+    "Gale Warning for Puget Sound and Hood Canal until 1 PM today",
+    "Coastal Flood Advisory for western Whatcom and San Juan counties until 10 AM today",
+    "Elevated risk of landslides and debris flows on saturated slopes and burn scars, especially Thursday evening",
+    "Skokomish River in minor flood stage, with its crest expected this afternoon or evening"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture moving from the subtropical Pacific toward the coast, often bringing heavy rain and snow to the mountains."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and forced upward motion produces focused showers."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Deterministic models",
+      "definition": "Single forecast runs from a computer weather model that produce one specific forecast, as opposed to ensemble runs that show a range of possibilities."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area of land where a recent wildfire burned off vegetation, making it more prone to flash flooding and debris flows when heavy rain falls."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Wednesday's weather is hard to predict because the main models disagree sharply on whether another front arrives.",
+      "about": "Wednesday",
+      "stance": "uncertain",
+      "quote": "Wednesday looks interesting as deterministic models diverge radically in their solutions.",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Tuesday could bring a brief break as a ridge of high pressure builds over the Pacific Northwest.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "Activity does taper off Monday night with an upper level ridge holding court over the Pac NW Tuesday allowing for a possible breather.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

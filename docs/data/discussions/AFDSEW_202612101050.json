@@ -1,0 +1,96 @@
+{
+  "id": "AFDSEW_202612101050",
+  "issued": "2026-12-10T10:50:00+00:00",
+  "headline": "Another wet, windy round today, then a brief break before more rain next week.",
+  "summary": "Forecasters describe a busy, repetitive pattern: one Pacific storm after another, with each short break cut off by the next system. A moist stream of air called an atmospheric river is feeding today's rain. A ridge of high pressure aloft will bring a mostly dry spell on Saturday before the next front arrives Saturday night. The active pattern is expected to continue into next week, though the forecast for Wednesday is unclear.\n\nFor the Seattle lowlands, today will be wet and breezy, with gusty winds easing by late morning and rain arriving around the morning commute. Friday brings cooler weather and lingering showers. Highs in the 50s today drop to the 40s over the weekend. In the mountains, heavy snow is likely, with snow levels falling sharply this afternoon to around 2,000 to 3,000 feet, including Stevens Pass.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Gusty winds ease by late morning, while rain and heavy mountain snow arrive around the morning commute.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Winds calm down and the rain begins to taper off, though showers continue.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Showers gradually taper off on a cooler day, with a break from the rain arriving overnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry during the day, with the next frontal system reaching the coast by evening and bringing widespread rain Saturday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday through Wednesday",
+      "what": "Repeated rounds of rain and mountain snow are likely through Monday, followed by a possible dry break Tuesday and an uncertain Wednesday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today's wind, rain, and mountain snow, and about the timing of the next front, but they are uncertain about how much rain the systems next week will bring and about Wednesday, where the models disagree sharply.",
+  "hazards": [
+    "Wind Advisory until 10 AM today for Seattle, the Eastside, and parts of the north coast and lowlands.",
+    "Winter Storm Warning from 1 PM today to 10 PM Friday for the Cascades from Pierce and Lewis counties north to Whatcom and Skagit counties.",
+    "Winter Weather Advisory from 1 PM today to 10 PM Friday for the southern Cascades of King County.",
+    "Winter Weather Advisory until 7 AM Friday for the Olympics.",
+    "Coastal Flood Advisory until 10 AM today for the Whatcom County lowlands and San Juan County.",
+    "Gale Warnings and Small Craft Advisories on the Strait of Juan de Fuca, Puget Sound, and the coastal waters.",
+    "Minor flooding on the Skokomish River, expected to crest this afternoon.",
+    "Elevated landslide risk on saturated soils, and a risk of debris flows if heavy rain hits burn scars Thursday evening."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the atmosphere that can produce heavy rain or snow when it reaches land."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A elongated area of high pressure in the upper atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of many model runs with slightly different starting conditions, used to show the range of possible outcomes."
+    },
+    {
+      "term": "Deterministic model",
+      "definition": "A single forecast run from a computer model that gives one specific outcome rather than a range of possibilities."
+    },
+    {
+      "term": "Burn scar",
+      "definition": "An area of land that has recently burned in a wildfire, where the soil absorbs less water and rain can trigger mudslides and debris flows."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Snow levels should drop steeply this afternoon, bringing snow down to mountain pass levels.",
+      "about": "Today",
+      "stance": "expected",
+      "quote": "by late afternoon there should be a pretty steep crash down to around 2000-3000 ft",
+      "source": "short_term",
+      "signer": "18"
+    },
+    {
+      "claim": "The models disagree on the pattern for Sunday and Monday, so there may be gaps in the moisture feed.",
+      "about": "Sunday and Monday",
+      "stance": "possible",
+      "quote": "It also is not quite as convinced on the teleconnections however, allowing for some potential gaps in the moisture flow to occur.",
+      "source": "long_term",
+      "signer": "18"
+    },
+    {
+      "claim": "Wednesday's weather is highly uncertain, since the models disagree on whether another front arrives or the area stays dry.",
+      "about": "Wednesday",
+      "stance": "uncertain",
+      "quote": "Wednesday looks interesting as deterministic models diverge radically in their solutions.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

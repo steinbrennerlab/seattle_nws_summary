@@ -1,12 +1,13 @@
 {
   "date": "2026-12-09",
-  "headline": "Wind and rain peak Thursday, then cold showers and heavy mountain snow Friday.",
-  "summary": "A cold front and an atmospheric river, a long plume of moisture from the Pacific, are crossing western Washington, steered by an upper-level trough, a dip in the high-altitude winds. Thursday is the peak, with gusty winds and heavy rain across the lowlands. Mountain passes turn to heavy snow once the rain changes over. Friday is colder and showery, with a convergence zone near Stevens Pass, where converging winds enhance snowfall, bringing more heavy snow there. The Skokomish River is expected to stay in flood stage through Friday, and saturated slopes raise landslide risk. The pattern stays active into next week, with more rounds of rain and mountain snow, though forecasters are uncertain about details.",
-  "changes": "Compared with the earlier discussions, the winter storm watch for the Cascades was upgraded to a warning, and Friday is now described as cold and showery with a convergence zone near Stevens Pass. The Skokomish flood watch became a forecast of flood stage through Friday, and the Sunday system is no longer singled out.",
-  "signature": "e4cc8b5d1d000eea",
+  "headline": "Thursday brings wind, rain, and heavy mountain snow; cooler, showery Friday; more storms next week.",
+  "summary": "An atmospheric river, a plume of moist Pacific air, and a strong cold front are moving through western Washington, and more storms are expected to follow into next week. Thursday morning brings a short, intense burst of wind and rain, with the strongest gusts in the north. Snow levels drop sharply that day, so the mountain passes should see heavy snow. Friday is cooler and showery, with lowland highs in the 40s and a convergence zone, where winds collide and enhance showers, bringing more heavy snow near Stevens Pass. Another round of rain, breezy winds, and mountain snow arrives late Saturday into Sunday. The Skokomish River is forecast to reach flood stage, and saturated slopes raise landslide risk.",
+  "changes": "Earlier discussions expected heavy rain through Friday, but the latest forecast calls for a short, intense burst Thursday morning followed by showers and a cooler Friday. The Sunday system, which forecasters had been unsure about, is now expected to bring rain, wind, and mountain snow.",
+  "signature": "40a51d42a6dbdb0a",
   "discussions": [
     "AFDSEW_202612091040",
     "AFDSEW_202612091708",
-    "AFDSEW_202612092244"
+    "AFDSEW_202612092244",
+    "AFDSEW_202612100335"
   ]
 }

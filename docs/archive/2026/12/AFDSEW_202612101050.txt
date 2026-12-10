@@ -1,0 +1,252 @@
+FXUS66 KSEW 101050
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+250 AM PST Thu Dec 10 2026
+
+.SYNOPSIS...
+Another round of gusty winds, rain, and heavy mountain snow is 
+expected today. Winds will ease tonight, but rain showers and 
+mountain snow showers will linger into Friday. Cooler conditions 
+Friday through the weekend. Active weather continues this weekend 
+through next week with multiple systems bringing rounds of rain, 
+mountain snow, and breezy winds.
+
+&&
+
+.SHORT TERM /TODAY THROUGH SATURDAY/...
+If there is one way to phrase the forecast period ahead, it is 
+lather, rinse, repeat. Just like 24 hours ago, activity over W WA 
+has calmed with very little on the radar worth noting. That said, 
+wind speeds over the CWA remain elevated with locations under 
+current Wind Advisories behaving as expected. Adding zones 315 and 
+314 /City of Seattle and Eastside respectively/ was a last-minute 
+call, but between observed urban effects and forecast speeds 
+expected to be borderline for Advisory, opted to go better safe than 
+sorry. Winds are still on track to ease outside of Advisory criteria 
+by late this morning, however some gusts may linger into the early 
+afternoon.
+
+This quiet part to the forecast will be short-lived as W WA moves on 
+to the rinse and repeat portion as advertised above. Models remain 
+in agreement on bringing the next round of rainfall to the area in 
+the 7 AM to 10 AM time frame...and just like 24 hours ago, just in 
+time for the morning commute. Models also remain consistent in 
+clearly showing atmospheric river support for precip today. Ensemble 
+forecasts remained locked on to this, ramping up precip amounts 
+somewhat when compared to yesterday, however WPC guidance falls a 
+little short with these solutions, instead opting for amounts a 
+little less than those of yesterday. Ultimately, given the amount of 
+rainfall the area has seen over the past few days, this squabble is 
+of minimal importance as it ultimately boils down to what is a tenth 
+of an inch or so between friends. 
+
+Also remaining on script is the expectation for the parent upper 
+level trough to move into the area overnight tonight, keeping enough 
+moisture in place to allow for a very gradual tapering off of 
+activity throughout the day Friday. Models in better agreement 
+regarding the next upper level ridge...bringing it in during the 
+overnight hours Friday and actually keeping it in place for the bulk 
+of the day Saturday. Unfortunately, like every short break the area 
+has seen so far this week, its time over W WA is limited, with the 
+next frontal system making it to the coast by Saturday evening and 
+bringing another round of widespread rain Saturday night.
+
+Addressing winter weather risks for the mountains, forecast remains 
+on track with regards to today starting out with some pretty high 
+snow levels in excess of 5000 ft, however by late afternoon there 
+should be a pretty steep crash down to around 2000-3000 ft, bringing 
+snow potential to pass level...including Stevens Pass. As such, 
+conditions continue to look favorable for inherited Winter Storm 
+Warnings and Winter Weather Advisories for both the Olympics and the 
+Cascades. As such, no plans to alter these headlines for the morning 
+forecast package.
+
+Daytime highs today will be the last gasp of the 50s in the short 
+term period, ranging once more in the lower to mid 50s. After that, 
+it is a chilly start to the weekend with temperatures ranging in the 
+lower to mid 40s and overnight lows in the mid to upper 30s.
+
+18
+
+&&
+
+.LONG TERM /SUNDAY THROUGH WEDNESDAY/...
+That sense of deja vu does not go away any time soon, as activity in 
+the long term appears to echo what has been either in the recent 
+past or within the short term. Widespread rain from Saturday night 
+persists into Sunday with forecast models once again hinting at some 
+atmospheric river teleconnections. Deterministic models do a good 
+job of displaying this with the GFS displaying a scenario very akin 
+to current weather picture: FROPA then a short break followed by AR 
+influenced second front. ECMWF smears it all together with one 
+prolonged event stretching from Saturday night, throughout the day 
+Sunday and shifting northward Monday. It also is not quite as 
+convinced on the teleconnections however, allowing for some 
+potential gaps in the moisture flow to occur. Activity does taper 
+off Monday night with an upper level ridge holding court over the 
+Pac NW Tuesday allowing for a possible breather. Wednesday looks 
+interesting as deterministic models diverge radically in their 
+solutions. GFS projects the pattern to continue with yet another 
+frontal system crashing into the area while the ECMWF actually 
+introduces split flow, pushing systems to the north and south and 
+leaving the Pac NW in a bit of a no-mans-land and more of a 
+prolonged break. Current ensemble guidance seems to look down on 
+that notion...however with a multitude of divergent solutions, the 
+ensemble mean does at least indicate a downward trend in precip. 
+Will be interesting to see how future runs resolve this discrepancy.
+
+Daytime highs for the extended show s slight warming trend...with 
+mid 40s to around 50 Sunday and upper 40s to lower 50s for Monday, 
+Tuesday and Wednesday. Overnight lows Sunday and Monday linger in 
+the lower to mid 40s, however drop back into the mid 30s to around 
+40 for the rest of the long term period.
+
+18
+
+&&
+
+.AVIATION...A vigorous cold front will be moving through the area 
+later this morning, with strong south to southwesterly winds 
+expected ahead of it. Winds will be accelerating between 15Z-18Z 
+across the area, and will be the strongest in areas from KPAE north 
+through KBLI. Expect sustained winds between 15-20 kts with gusts 
+upward of 30 to 35 kts. Presently, VFR to MVFR cigs will continue, 
+with some degradation expected in the heaviest rain for brief 
+periods of time. Visbys between 2-4SM are possible in the heaviest 
+rain. Winds and rain will begin to taper off late this evening 
+(after 03Z-06Z). Westerly winds through the Strait of Juan de Fuca 
+will continue longer in the post-frontal environment.  
+
+KSEA...VFR cigs and southerly winds at the terminal early this 
+morning. There have been some observations with gusts to 20 kts so 
+far, but will become more frequent with higher sustained surface 
+winds as the cold front moves through the region. Expect winds to 
+increase at the terminal around 18Z and continue through much of the 
+valid TAF period. Some vis reductions (4-5SM) are expected this 
+afternoon as heavier precipitation makes its way into the area. MVFR 
+cigs likely after 18Z. Rain and winds will slowly begin to taper 
+this evening. 
+
+21
+
+&&
+
+.MARINE...
+A frontal system will continue to bring increased winds and seas 
+throughout the day. South winds will remain elevated along the 
+coastal waters and eastern Strait of Juan de Fuca, Admiralty Inlet, 
+and northern inland waters. Widespread strong southerly winds late 
+this morning will bring gale force wind gusts to most waters. Winds 
+in Puget Sound will be strongest in the far south Sound and from 
+areas of Seattle north. Post-frontal westerly winds also increase 
+through the Strait of Juan de Fuca through the afternoon, with a 
+Gale Watch having been upgraded to a warning for the central and 
+eastern Strait of Juan de Fuca this evening. There is also a 10-15% 
+chance of thunderstorms over the coastal waters this afternoon in 
+the post-frontal environment.
+
+Winds slowly subside for the interior waters tonight. Northwest 
+winds increase along the Coastal Waters tonight through Friday with 
+SCA wind gusts expected for the outer coastal waters during this 
+period. An additional weather system Saturday night through Sunday 
+brings the return of increasing winds and potential SCA wind gusts.
+Seas of 15 to 20 feet through this morning, easing to 12 to 15 feet 
+Friday before briefly dropping below 10 feet Saturday. 
+
+21
+
+
+&&
+
+.HYDROLOGY...
+An atmospheric river will bring moderate to heavy rain across the 
+area through today. While most of the precipitation is now aimed at 
+Vancouver Island and British Columbia, there will still be 
+appreciable moisture that makes it into the Olympic Peninsula 
+through the day. Notably, snow levels will also lower, becoming as 
+low as 1500-2000 ft by Friday. Flooding concerns will be limited to 
+the Skokomish River, which is already in Minor flood stage. The 
+forecast will need to be monitored based on the rainfall, but as of 
+now, the crest is expected to occur late this afternoon before 
+beginning to recede on Friday. Other area rivers, including the 
+Snoqualmie River at Carnation have risen, but are expected to stay 
+in action stage or lower. Saturated soils will allow for an elevated 
+risk for landslides across the area. Heavier rain and convectively 
+driven precipitation Thursday evening will pose an elevated risk of 
+debris flows if they set up over any of the area burn scars.
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 10 AM PST this morning for City of Seattle-
+     Downtown Everett / Marysville Area-Eastside-Grays Harbor 
+     County Coast-Island County-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-Northern Washington Coast-Port Townsend 
+     Area-San Juan County-Shoreline / Lynnwood / South Everett 
+     Area-Western Strait of Juan de Fuca.
+
+     Coastal Flood Advisory until 10 AM PST this morning for 
+     Lowlands of Western Whatcom County-San Juan County.
+
+     Winter Storm Warning from 1 PM this afternoon to 10 PM PST 
+     Friday for Cascades of Pierce and Lewis Counties-Cascades 
+     of Snohomish and Northern King Counties-Cascades of 
+     Whatcom and Skagit Counties.
+
+     Winter Weather Advisory from 1 PM this afternoon to 10 PM PST 
+     Friday for Cascades of Southern King County.
+
+     Winter Weather Advisory from 10 AM this morning to 7 AM PST 
+     Friday for Olympics.
+
+PZ...Small Craft Advisory until 4 AM PST Friday for Grays Harbor 
+     Bar.
+
+     Gale Warning until 10 AM PST this morning for Admiralty Inlet-
+     Coastal Waters From Cape Flattery To James Island 10 To 
+     60 Nm-Coastal Waters From Cape Flattery To James Island 
+     Out 10 Nm-Coastal Waters From James Island To Point 
+     Grenville 10 To 60 Nm-Coastal Waters From James Island To 
+     Point Grenville Out 10 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater 10 To 60 Nm-Coastal Waters 
+     From Point Grenville To Cape Shoalwater Out 10 Nm-
+     Northern Inland Waters Including The San Juan Islands-
+     West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 10 AM this morning to 4 AM PST 
+     Friday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From Cape Flattery To 
+     James Island Out 10 Nm-Coastal Waters From James Island 
+     To Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm-
+     West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 10 AM PST this morning for Central 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 10 PM this evening to 4 AM PST 
+     Friday for Central U.S. Waters Strait Of Juan De Fuca-
+     East Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 10 AM this morning to 10 PM PST this evening 
+     for Central U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 10 PM PST this evening for East Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 4 AM PST early this morning for 
+     Puget Sound and Hood Canal.
+
+     Gale Warning until 1 PM PST this afternoon for Puget Sound and 
+     Hood Canal.
+
+&&
+
+$$
