@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612102302",
+  "issued": "2026-12-10T23:02:00+00:00",
+  "headline": "Showers and mountain snow ease Friday, then wetter, windier systems return Sunday through next week.",
+  "summary": "A cold front has moved east of the area, and a colder air mass is settling in behind it. Onshore flow off the Pacific keeps showers and mountain snow going into Friday. A convergence zone, a narrow band of heavier precipitation, sets up over Snohomish County Friday morning and drifts south toward Snoqualmie Pass. Forecasters expect the pattern to turn active again. A warm front and an atmospheric river, a long stream of moisture-rich Pacific air, should bring rain Sunday, then a cold front Monday night into Tuesday. A brief dry break is favored Tuesday, and models disagree on whether another strong system arrives later in the week.\n\nFor most lowland areas, Friday should be mostly dry by evening, with highs in the low to mid 40s and cold, foggy nights. Saturday looks mostly dry, but rain returns Saturday night. The mountains will see heavy snow, especially at the passes. Sunday through Tuesday brings a wetter stretch, with snow levels climbing to around 5,000 to 6,000 feet. Winds could gust to 40 to 50 mph Monday. Flooding and landslides are possible on rivers and hillsides that are already saturated.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers and heavy mountain snow continue, with winds easing overnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "The convergence zone brings heavy snow to Stevens Pass, then Snoqualmie Pass, before the weather dries out by evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry during the day, with rain returning Saturday night and some mountain snow in the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday through Tuesday",
+      "what": "An atmospheric river brings two rounds of rain and mountain snow, with the strongest winds Monday and a brief break Tuesday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday and beyond",
+      "what": "Another strong system could arrive, or it could weaken as it approaches, and models disagree on which.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident that wet, active weather will continue through next weekend, but timing and amounts are less certain, and model solutions split for Wednesday and beyond.",
+  "hazards": [
+    "Winter Storm Warning until 10 PM Friday for the Cascades of Pierce, Lewis, Snohomish, northern King, Whatcom, and Skagit counties",
+    "Winter Weather Advisory until 10 PM Friday for the Cascades of southern King County",
+    "Winter Weather Advisory until 7 AM Friday for the Olympics",
+    "Wind Advisory until noon today for Seattle, the Eastside, and parts of Kitsap, Pierce, South King, and Snohomish counties",
+    "Gale Warning until 1 PM today for Puget Sound and Hood Canal",
+    "Small Craft Advisory until 4 AM Friday for coastal and northern inland waters",
+    "Gale Warning until 4 AM Friday for the Strait of Juan de Fuca",
+    "Minor river flooding on the Skokomish River, expected to peak near moderate flood stage this evening and then fall",
+    "Possible flooding on the Skokomish River and rising rivers Sunday through Tuesday"
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and squeeze out heavier precipitation, often over a small area for several hours."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow corridor of moisture from the subtropical Pacific that can deliver heavy rain and snow when it reaches the coast."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow. When it rises, rain reaches higher into the mountains."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which typically bring cool, moist air and clouds to the coast and Cascades."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled water droplets that freeze on contact with cold surfaces, leaving a coating of ice on roads, trees, and other objects."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Flooding and landslides become more likely Sunday through Tuesday as rain falls on already saturated soils.",
+      "about": "Sunday through Tuesday",
+      "stance": "expected",
+      "possible": "",
+      "quote": "Landslides will become increasingly likely as well, with additional rainfall and snowmelt atop saturated soils.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Forecasters expect a brief dry period on Tuesday, since models keep favoring it.",
+      "about": "Tuesday",
+      "stance": "expected",
+      "quote": "Models continue to favor another brief dry period in-between systems on Tuesday.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "It is unclear whether another strong system will arrive midweek or weaken before reaching the area.",
+      "about": "Wednesday and beyond",
+      "stance": "uncertain",
+      "quote": "Wednesday and beyond, model solutions split between another strong upper level trough bringing another strong system through the area",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

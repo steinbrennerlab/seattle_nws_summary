@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612110253",
+  "issued": "2026-12-11T02:53:00+00:00",
+  "headline": "Cold, showery, snowy Friday; a wetter, windier stretch arrives Sunday through Tuesday.",
+  "summary": "A cold front has moved east of the region, leaving cooler air behind it along with showers and mountain snow. Forecasters expect the pattern to stay active, with a run of Pacific weather systems, including a moist atmospheric river, arriving through next week with repeated rounds of rain, mountain snow, and breezy winds.\n\nFriday will feel raw, with lingering showers and heavy snow in the mountains, especially near Stevens Pass where a convergence zone sets up. Lowlands stay mostly dry with highs in the low to mid 40s, and skies clear by evening, bringing fog and freezing fog. Saturday stays mostly dry until a weak front brings rain Saturday night. The bigger concern is Sunday through Tuesday, when rain, rising snow levels, and strong gusts could push rivers up and trigger landslides, especially on the Skokomish.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Winds ease gradually while showers continue, with the heaviest snow in the mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "A convergence zone drifts south over the Cascades with the heaviest snow near Stevens Pass, while the lowlands stay mostly dry and cool.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry during the day, with a weak front bringing rain Saturday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday through Tuesday",
+      "what": "An atmospheric river brings two rounds of rain and snowmelt, with strong winds peaking Monday night.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday and beyond",
+      "what": "Another strong system may arrive, or it may weaken, but wet and windy weather is still favored through next weekend.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about Friday and the weekend, but less sure about Wednesday and beyond, because computer models disagree on whether a strong system will reach the area or weaken before arriving.",
+  "hazards": [
+    "Winter Storm Warning until 10 PM Friday for the Cascades of Pierce, Lewis, Snohomish, northern King, Whatcom, and Skagit counties.",
+    "Winter Weather Advisory until 10 PM Friday for the Cascades of southern King County.",
+    "Winter Weather Advisory until 7 AM Friday for the Olympics.",
+    "Gale Warning for the Strait of Juan de Fuca until 4 AM Friday.",
+    "Small Craft Advisories on coastal and inland waters through Friday.",
+    "The Skokomish River is in moderate flood stage and is expected to fall below flood stage by Saturday evening.",
+    "Flooding and landslides are possible Sunday through Tuesday, and the Climate Prediction Center shows a moderate risk of heavy rain, heavy mountain snow, and strong winds through the 21st."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, producing concentrated showers or snow that can stay in one area for hours."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moist air flowing in from the Pacific that can bring heavy rain and snowmelt when it reaches land."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which usually bring moist, cloudy weather to the coast and western slopes."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of tiny supercooled water droplets that freeze on contact with cold surfaces, creating a glaze of ice on roads and trees."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The convergence zone will drift south and focus the heaviest snow on Stevens Pass on Friday.",
+      "about": "Friday",
+      "stance": "expected",
+      "quote": "This will be the focus for the heaviest snow on Friday, in particular for Stevens Pass.",
+      "source": "short_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Another weak atmospheric river setup will bring rain and rising snow levels from Sunday through Tuesday.",
+      "about": "Sunday through Tuesday",
+      "stance": "possible",
+      "quote": "creating another marginal atmospheric river type setup until the cold front traverses the area Monday night into early Tuesday.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Computer models disagree on whether a strong system will arrive midweek or weaken before reaching the area.",
+      "about": "Wednesday and beyond",
+      "stance": "uncertain",
+      "quote": "Wednesday and beyond, model solutions split between another strong upper level trough bringing another strong system through the area",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

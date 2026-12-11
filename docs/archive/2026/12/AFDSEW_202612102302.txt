@@ -1,0 +1,202 @@
+FXUS66 KSEW 102302
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+302 PM PST Thu Dec 10 2026
+
+.SYNOPSIS...
+Winds will continue to ease tonight, but rain showers and 
+mountain snow showers will linger into Friday, heavy at times
+with a convergence zone over the passes. Cooler conditions 
+Friday through the weekend. Active weather continues this 
+weekend through next week with multiple systems bringing rounds 
+of rain, mountain snow, and breezy winds.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH SATURDAY NIGHT/...
+The cold front has pushed east of the area this afternoon, with
+the main band of precipitation following close behind it. The
+peak winds for the vast majority of places have also passed--the
+exception being the westerly push down the Strait of Juan de
+Fuca this afternoon, but that will also ease this evening. Winds
+will remain elevated with gusts to 15-30 mph overnight, but will
+begin to noticeably ease area-wide on Friday. Low temperatures
+tonight cooler into the mid 30s to near 40 in the metro area.
+
+There is a low (10-15%) chance for some isolated thunderstorms
+in the showers behind the frontal passage this afternoon. A few
+strikes have been observed in Lewis County, and a few more
+cannot be ruled out, but the coverage should remain isolated.
+The developing convergence zone over the north-central Cascades
+could be another location that could see a few lightning strikes
+as well this evening.
+
+The biggest weather impact now turns towards snow, as snow
+levels plummet behind the frontal passage, heavy snow will occur
+this afternoon through much of Friday. For most of the
+mountains, the heaviest snow will be seen tonight, tapering off
+to lighter showers through much of Friday. Through this evening,
+wind gusts up to 25-35 mph will limit visibility at times, and 
+snowfall rates may approach 1"/hr. Early on Friday, a
+convergence zone is forecast to develop over Snohomish County
+and slowly drift southward through the day. This will be the
+focus for the heaviest snow on Friday, in particular for Stevens
+Pass. Snow rates of 1-2"/hr will be possible at times under the
+convergence zone. As it continues southwards towards Snoqualmie
+Pass by Friday evening, it will begin to dissipate, but it may
+squeeze out a few extra inches of snow over the pass by the end
+of the day.
+
+Outside of the mountains, most of the western WA lowlands should
+remain mostly dry, except in locations near the western edge of
+the convergence zone in Snohomish or northern King counties.
+With the colder air mass in place, high temperatures will be
+around 5-10 degrees cooler than today, in the low to mid 40s. 
+
+Conditions finally dry out area-wide by Friday evening. With
+light winds, some breaks in the clouds, and the cooler air mass
+in place, expect the areas of fog and freezing fog. Lows in the
+upper 20s to mid 30s.
+
+Saturday morning and afternoon also looks to remain mostly dry
+with weak upper level ridging overhead, but a weak cold front
+(with the parent low well north and moving up towards Alaska)
+will brush by the area Saturday night for increasing chances of
+rain across the area. Temperatures still remain fairly cool, 
+with highs in the low to mid 40s and lows in the mid to upper 
+30s. Snow levels will be around 1500 to 2000 ft Saturday night 
+but will be rising. The Cascade passes have around a 40-70%
+chance of seeing an additional 6 inches of accumulating snow
+through Sunday morning. Winds will also increase again, though
+the most likely range will be around 20-30 mph, in particular
+for the coast and northern interior locations.
+
+&&
+
+.LONG TERM /SUNDAY THROUGH THURSDAY/...
+The warm front from a developing low pressure system well
+offshore will quickly nose into the area early Sunday behind the
+aforementioned cold front, creating another marginal 
+atmospheric river type setup until the cold front traverses the
+area Monday night into early Tuesday. Snow levels will rise 
+back up to 5000-6000 ft again during this time. Again it appears
+that there will be two main rounds of precipitation with a bit 
+of a break early on Monday as we lie in the warm sector and the 
+warm front lifts into British Columbia. NBM probabilities of 24
+hour precipitation amounts of greater than 2 inches of up to 
+50-70% in the Olympics and central Cascades, as well as some 
+snowmelt, will lead to the potential for hydrologic impacts. 
+More on that in the hydro section. Winds increase again Monday 
+into Monday night, peaking with the frontal passage. Wind gusts 
+40-50 mph will be possible again.
+
+Models continue to favor another brief dry period in-between
+systems on Tuesday. Wednesday and beyond, model solutions split
+between another strong upper level trough bringing another
+strong system through the area, or if it digs well down the
+coast, leaving the Pacific northwest under split flow aloft,
+allowing for the incoming system to move south and weaken as it
+approaches the area. Nevertheless, wet conditions and additional
+active, impactful weather remains favored through the end of the
+week and next weekend. The CPC continues to highlight western WA
+for a moderate (40-60%) risk for heavy rain, heavy mountain
+snow, and strong winds through the 21st.
+
+62
+
+&&
+
+.AVIATION...
+We're in post-frontal onshore flow tonight with
+ongoing showers and a convergence zone in Snohomish County.
+Expect gusty winds to 20-30 kt. There's a 10-15 percent chance 
+of thunderstorms along the coast and within the convergence 
+zone. Cigs are mostly VFR with MVFR in the convergence zone. 
+Showers continue on Friday, mainly coast and mountains, with a 
+trough passing through. 33
+
+KSEA...Showers in the vicinity tonight. Gusty winds S/SW to 20-30
+kt easing overnight. VFR conditions expected. 33
+
+&&
+
+.MARINE...
+We're in post-frontal onshore flow with strongest
+winds through the Strait of Juan de Fuca - a Gale Warning
+remains in effect. Winds and seas will ease and subside late
+tonight into Friday. Coastal Water seas will remain over 10 ft.
+High pressure will bring lighter winds moving into Saturday.
+Winds will then increase Saturday night into Sunday as our next
+Pacific frontal system moves in. Another strong system arrives
+next Monday and Tuesday, leading to elevated winds and seas. 33
+
+&&
+
+.HYDROLOGY...
+The main band of heavy precipitation from today's system has
+largely traversed the area, with scattered showers continuing
+through Friday. Snow levels will continue to lower to around
+1500 to 2000 ft by Friday. The Skokomish River, in minor flood
+stage continues to rise and is expected to peak just short or
+right at moderate (17.5 ft) flood stage this evening. The river
+will slowly fall, reaching below flood stage by Saturday
+afternoon/evening. Other rivers running high in the central
+Cascades (Snoqualmie at Carnation) may return briefly to action
+stage, but should decrease quickly tonight as precip turns to
+snow.
+
+There will be a weak system that moves through early Saturday,
+but the next hydrologically impactful system will be the next
+atmospheric river that moves through from early Sunday through
+early Tuesday. It looks to have two main rounds of
+precipitation, one on Sunday and another late Monday. Snow
+levels will quickly rise on Sunday up to 5000-5000 ft through
+Monday before lowering to around 3000 ft on Tuesday. Additional
+rises on area rivers will be possible, additionally, flooding 
+on the Skokomish will be possible during this period. Landslides
+will become increasingly likely as well, with additional
+rainfall and snowmelt atop saturated soils.
+
+62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning until 10 PM PST Friday for Cascades of 
+     Pierce and Lewis Counties-Cascades of Snohomish and 
+     Northern King Counties-Cascades of Whatcom and Skagit 
+     Counties.
+
+     Winter Weather Advisory until 10 PM PST Friday for Cascades of 
+     Southern King County.
+
+     Wind Advisory until noon PST today for City of Seattle-Eastern 
+     Kitsap County-Eastside-Lowlands of Pierce and Southern 
+     King Counties-Northern Hood Canal-Shoreline / Lynnwood / 
+     South Everett Area.
+
+     Winter Weather Advisory until 7 AM PST Friday for Olympics.
+
+PZ...Small Craft Advisory until 4 AM PST Friday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-Grays Harbor Bar-
+     Northern Inland Waters Including The San Juan Islands-
+     West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 4 AM PST Friday for Central U.S. Waters 
+     Strait Of Juan De Fuca-East Entrance U.S. Waters Strait 
+     Of Juan De Fuca.
+
+     Gale Warning until 1 PM PST this afternoon for Puget Sound and 
+     Hood Canal.
+
+&&
+
+$$
