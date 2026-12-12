@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-04",
-  "end": "2026-12-10",
-  "headline": "Forecasters moved from a calm weekend to a stormy week, and expect more storms to follow.",
-  "summary": "Early on Friday, Dec 4, forecasters saw a calm, mostly dry weekend, then a stormy turn from Tuesday through Thursday as the jet stream, a fast band of high-altitude wind, steered Pacific storms in. That broad idea held all week. By Saturday they tied the storms to an atmospheric river, a long plume of moist Pacific air aimed at western Washington. Over the next few days they adjusted the details. Steady rain was pushed from Monday to Tuesday. Wednesday became a lull before a stronger Thursday storm. Flood watches and a winter storm watch were issued. The Skokomish River was a steady flood concern all week. By Wednesday the heavy rain was expected to come as a short, intense burst Thursday morning, with heavy mountain snow as snow levels dropped, followed by a cooler, showery Friday.\n\nThe biggest change was in the outlook for next week. Early in the week, forecasters expected a mostly dry weekend, and the possible systems for Sunday and Monday showed up only in computer models, so they were unsure about them. By Wednesday they expected rain, wind, and mountain snow from Saturday night into Sunday. On Thursday, Dec 10, they described a repeating pattern of storms, with only a brief drier spell Friday into Saturday as high pressure builds. Rain should shift north by Monday, Tuesday may bring a short break, and Wednesday is unclear. The main question now is whether storms keep coming or pause after Saturday night.",
+  "start": "2026-12-06",
+  "end": "2026-12-11",
+  "headline": "Forecasters tracked a Pacific storm train all week, with the pattern holding while timing shifted.",
+  "summary": "The week began with a dry high-pressure ridge moving out and a strong jet stream setting up over the Pacific. Forecasters saw it aiming a long plume of moisture, an atmospheric river, at western Washington, and that call never wavered. What changed was the timing. Rain was first expected Monday, then moved to Tuesday. Thursday became the stormiest day, with heavy mountain snow, strong wind, and flooding worries on the Skokomish River. By Wednesday, forecasters expected the worst to come as a short, intense burst Thursday morning, followed by a cooler, showery Friday, rather than rain lasting through Friday.\n\nThe weekend outlook changed more. Early on it looked mostly dry, but by midweek forecasters saw another round of storms coming, first as a hint in model guidance and then as a firmer forecast. By Thursday and Friday, they expected a dry Saturday, then wet, snowy systems from Sunday through Tuesday. The strongest rain and wind are expected Monday night into Tuesday, with flooding and landslide concerns on saturated ground. They are fairly confident through Tuesday but unsure about Wednesday and later, because computer models disagree on whether a strong storm or a weakened one arrives.",
   "turning_points": [
     {
-      "date": "Sat Dec 5",
-      "what": "The vague stormy turn was pinned to an atmospheric river from Tuesday through Thursday, and confidence in a wet midweek rose."
-    },
-    {
-      "date": "Sun Dec 6",
-      "what": "Steady rain was pushed back from Monday to Tuesday, and a stronger Thursday storm became the main event, with flood and wind concerns firming up."
-    },
-    {
       "date": "Mon Dec 7",
-      "what": "Forecasters named Thursday and Friday as the wettest and windiest days, and the weekend outlook shifted from a possible wet system to mostly dry."
+      "what": "Forecasters settled on two storms, with Thursday and Friday the wettest and windiest. The weekend turned from a possible wet system to mostly dry."
     },
     {
       "date": "Wed Dec 9",
-      "what": "The heavy rain was narrowed to a short, intense burst Thursday morning, and the Sunday storm, once doubtful, was now expected to bring rain, wind, and mountain snow."
+      "what": "The Thursday storm was reshaped into a short, intense burst, with a cooler, showery Friday. The Sunday system firmed up as a real threat."
+    },
+    {
+      "date": "Thu Dec 10",
+      "what": "The outlook grew wetter, with a stormy Sunday through Tuesday, high snow levels, and rising concern about rivers and landslides."
+    },
+    {
+      "date": "Fri Dec 11",
+      "what": "Forecasters grew confident in the weekend and early-week storms. Doubt grew about Wednesday as models split on storm strength."
     }
   ],
-  "signature": "b6cf3c2bbdfad240",
-  "written": "2026-12-10"
+  "signature": "619cc1a27a71e8b0",
+  "written": "2026-12-12"
 }

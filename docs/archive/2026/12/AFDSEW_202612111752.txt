@@ -1,0 +1,146 @@
+FXUS66 KSEW 111752
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+952 AM PST Fri Dec 11 2026
+
+.SYNOPSIS...
+A cool upper trough will continue to produce scattered showers
+in the lowlands today while snow accumulates in the mountains.
+Cool and somewhat drier conditions are expected on Saturday
+before wetter and milder conditions return early in the coming
+week. A series of systems will produce additional rain, 
+mountain snow, and periods of windy conditions throughout next 
+week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH SUNDAY/...
+The convergence zone is currently set up over southern
+Snohomish/northern King County, bringing heavy snow to the
+Stevens Pass area. This will slowly continue to sink southward
+through the day and dissipate this evening. The Winter Storm
+Warning was cancelled for the North Cascades as precipitation
+has largely ended there. 62
+
+Elsewhere, scattered showers will continue to move onshore 
+across Western Washington today as an upper trough axis shifts 
+eastward. Post- frontal onshore flow will pile up additional 
+snow in the mountains today, but shower activity will begin to 
+wind down by this evening. Cool and briefly drier conditions 
+will prevail on Saturday as weak shortwave ridging noses into 
+the region. Precipitation returns to the forecast Saturday night
+into Sunday as a warm front offshore gradually lifts northward 
+across the area. This will lead to a moderation in temperatures 
+with snow levels rising once again. Portions of the Puget Sound 
+lowlands will likely be rain shadowed for much of Sunday with 
+west to northwest flow aloft.
+
+&&
+
+.LONG TERM /SUNDAY NIGHT THROUGH THURSDAY/...
+The air mass will continue to warm heading into Sunday night
+with snow levels rising above all of the passes. The region 
+will be on the southern fringe of an atmospheric river 
+funneling heavy precip into Vancouver Island and points 
+northward. This moisture is expected to eventually sag southward
+into Western Washington by later Monday into Tuesday as a 
+potent frontal system brings another round of locally heavy 
+precip, windy conditions, and snow levels tumbling back down 
+to the passes. Ensembles are in remarkably good agreement with 
+another brief break in the weather (emphasis on the word 
+'brief') Tuesday night into early Wednesday before another 
+system arrives Wednesday night and Thursday in a seemingly 
+endless parade.
+
+27
+
+&&
+
+.AVIATION...
+Mixed ceilings are present this morning, but 
+generally oscillating between VFR/MVFR for most locations. 
+Post- frontal showers continue to move inland from the Pacific 
+coast. Expect shower activity and lingering breezy winds to 
+taper off late this morning. Ongoing convergence zone will keep
+conditions deteriorated, especially at KPAE. Surface winds will
+remain west to southwesterly throughout the period. Expect 
+calmer conditions into Saturday, along with ceilings generally 
+rising to VFR. The next front will arrive late Saturday night 
+into Sunday for additional rain, lower cigs and gusty winds. 
+
+KSEA...MVFR ceilings this morning as recent rains keep
+ceilings at that threshold. VFR ceilings should return this
+afternoon. Surface winds will stay out of the southwest at 5 to
+7 kts before easing further tonight. A reduction in cigs is 
+possible after 06Z tonight, with probabilities of cigs less than
+3,000 ft hovering around 30-35%. The potential for fog will 
+continue to be monitored tonight into Saturday morning. 
+
+21/Mazurkiewicz
+
+&&
+
+.MARINE...
+Winds are beginning to ease below gale strength in the Strait of 
+Juan de Fuca early this morning, with SCA winds and seas lingering 
+for the coastal waters through the day today. For the coast, the SCA 
+threat generally transitions away from wind speed and gusts into 
+seas after around 00Z this afternoon. Expect seas of 10-12 feet with 
+a period of 12 seconds into late tonight. Seas will stay at 10 feet 
+through the weekend. Winds will increase Saturday night into Sunday 
+as the next frontal system arrives. Additional, stronger systems are 
+likely through early next week. 
+
+21
+
+&&
+
+.HYDROLOGY...
+Scattered showers continue moving inland early this morning and will 
+continue to do so through the late morning period. The Skokomish 
+river has dropped below moderate flood and is continuing to recede 
+into minor flood stage. Given that there will be additional rounds 
+of rainfall through the late weekend and early next week time 
+period, it is expected to rise again back into flood stage next 
+week. 
+
+The next hydrologically impactful system will be the next 
+atmospheric river that moves through from early Sunday through early 
+Tuesday. It looks to have two main rounds of precipitation, one on 
+Sunday and another late Monday. Snow levels will quickly rise on 
+Sunday up to 5000-5000 ft through Monday before lowering to around 
+3000 ft on Tuesday. Additional rises on area rivers will be 
+possible, additionally, flooding on the Skokomish will be possible 
+during this period. Landslides will become increasingly likely as 
+well, with additional rainfall and snowmelt atop saturated soils.
+
+21/62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning until 10 PM PST this evening for Cascades 
+     of Pierce and Lewis Counties-Cascades of Snohomish and 
+     Northern King Counties.
+
+     Winter Weather Advisory until 10 PM PST this evening for 
+     Cascades of Southern King County.
+
+PZ...Small Craft Advisory until 4 PM PST this afternoon for Grays 
+     Harbor Bar.
+
+     Small Craft Advisory until 10 PM PST this evening for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+&&
+
+$$

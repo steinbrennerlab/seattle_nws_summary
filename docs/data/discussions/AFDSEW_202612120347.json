@@ -1,0 +1,63 @@
+{
+  "id": "AFDSEW_202612120347",
+  "issued": "2026-12-12T03:47:00+00:00",
+  "headline": "Dry, cooler Saturday, then a string of wet, snowy systems from Sunday onward.",
+  "summary": "A series of Pacific storms is lining up after a quiet, cooler Saturday. The first system arrives Saturday night and brings heavy mountain snow and rain through Sunday. A brief break is possible Monday, then a stronger system pushes through Monday night into Tuesday. Forecasters expect the pattern to stay active through the end of next week, but how the storms track after Tuesday is still unsettled.\n\nFor most people, that means chilly, mostly dry weather Saturday with patchy fog. Sunday brings rain that is heaviest on the coast, in the Olympics, and in the central Cascades, while the Puget Sound lowlands stay mostly dry. Monday winds pick up, and Monday night into Tuesday brings the most significant rain and wind of the stretch, with snow in higher passes. Saturated soils raise flooding and landslide concerns, especially on the Skokomish River.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Snow showers fade overnight, and temperatures drop to the 30s, with freezing around the south Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry and cooler, with highs in the mid 40s and fog possible early.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Rain and heavy mountain snow arrive, while the Puget Sound interior stays mostly dry.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A relatively dry break for most areas, with winds starting to increase.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "A cold front brings the next round of heavier rain, mountain snow, and strong winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the weekend and Monday-into-Tuesday systems, but unsure about Wednesday and later, when models disagree on whether a strong storm or a weakened one reaches the area.",
+  "hazards": [
+    "Winter Storm Watch from Saturday evening through Sunday evening for the Cascades of Snohomish, northern King, Whatcom, and Skagit counties.",
+    "Winter Storm Warning until 10 PM tonight for the Cascades of Pierce, Lewis, Snohomish, and northern King counties.",
+    "Winter Weather Advisory until 10 PM tonight for the Cascades of southern King County.",
+    "Small Craft Advisory for coastal waters, with seas above 10 feet, until 4 AM Saturday."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing localized showers or snow. Tonight's showers in Snohomish and eastern King counties are tied to one."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow stream of moisture from the Pacific that can bring heavy rain and mountain snow when it reaches land."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. A rising snow level means rain reaches higher ground."
+    },
+    {
+      "term": "Split flow",
+      "definition": "Upper-level winds dividing into two streams, which can weaken an incoming storm before it reaches the area."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of droplets that freeze when they touch cold surfaces, leaving a thin glaze on roads and trees."
+    }
+  ],
+  "calls": []
+}

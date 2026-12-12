@@ -1,0 +1,73 @@
+{
+  "id": "AFDSEW_202612112147",
+  "issued": "2026-12-11T21:47:00+00:00",
+  "headline": "Cool, mostly dry Saturday, then a wet, snowy stretch returns Sunday through next week.",
+  "summary": "A busy Pacific storm track is steering weather into the region. A convergence zone, a narrow band of heavy snow or rain that stalls over the mountains, is fading tonight. Behind it, a warm front lifts north Sunday night, and a cold front crosses late Monday night into Tuesday. An atmospheric river, a long plume of moisture streaming in from the Pacific, feeds the Sunday through Tuesday system. Models disagree on the pattern later in the week, but a wet, active pattern is still favored.\n\nFor most of the Seattle area, Saturday is cool and mostly dry, with morning fog possible. Sunday brings rain that is heaviest on the coast and central Cascades, while the Puget Sound lowlands stay mostly dry. Snow piles up in the passes, and rivers could rise, with flooding possible on the Skokomish. Monday is a brief break before a wetter, windier spell Monday night into Tuesday, and more rain and mountain snow are expected later next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Snow at Snoqualmie Pass and the convergence zone fade away, and it turns cold with fog possible overnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mostly dry and cool, with highs in the mid 40s and possible fog early in the morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night into Sunday",
+      "what": "A new system brings heavy mountain snow overnight, and rain is heaviest on the coast and central Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief break in most areas, with winds picking up during the day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "A cold front brings heavier rain, more mountain snow, and the strongest winds.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late next week",
+      "what": "A series of systems keeps conditions wet and breezy, with more rain and mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about a mostly dry Saturday and the Sunday and Monday night systems, but they are unsure beyond Tuesday because models disagree on whether a strong upper-level trough digs down the coast or the flow splits and weakens the systems, though a wet pattern is still favored through the end of the week.",
+  "hazards": [
+    "Winter storm warning until 10 PM tonight for the Cascades of Pierce, Lewis, Snohomish, and northern King Counties",
+    "Winter storm watch from Saturday evening through Sunday evening for the Cascades of Snohomish, northern King, Whatcom, and Skagit Counties",
+    "Winter weather advisory until 10 PM tonight for the southern King County Cascades",
+    "Small craft advisory for coastal waters and the west entrance of the Strait of Juan de Fuca, with high seas through Saturday morning",
+    "Possible river flooding on the Skokomish next week, and landslides becoming more likely as soils saturate"
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and squeeze out extra clouds, rain, or snow, often stalling over the same area for hours."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow stream of moisture in the sky, often coming from the tropics, that can produce heavy rain and snow when it hits land."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass moving into a colder one, usually bringing steady rain or snow as it passes."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a colder air mass pushing into warmer air, often producing a short burst of heavy rain and wind."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds, usually associated with cooler, stormier weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling; when it is high, mountain snow is limited and lowland areas get rain."
+    }
+  ],
+  "calls": []
+}

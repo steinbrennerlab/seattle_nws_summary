@@ -1,0 +1,84 @@
+{
+  "id": "AFDSEW_202612111752",
+  "issued": "2026-12-11T17:52:00+00:00",
+  "headline": "Cool, showery Friday; mild, wet, windy stretch returns Sunday into next week.",
+  "summary": "A cold pocket of air high in the atmosphere, called an upper trough, is moving east today. It keeps showers going in the lowlands and piles up snow in the mountains. Saturday turns cool and briefly drier as a weak ridge of high pressure passes through. After that, a warm front and a moist band of air from the Pacific, known as an atmospheric river, move toward the region. A stronger, wetter front follows for Monday into Tuesday.\n\nFor most people, that means showers in the lowlands today and a quieter, cool Saturday. Sunday brings rain back with milder air, and snow levels rise above the passes. Parts of the Puget Sound lowlands may stay drier than surrounding areas. Monday into Tuesday looks wetter and windier, with snow levels falling back to the passes. A brief break is expected Tuesday night, and more systems follow Wednesday night and Thursday.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers taper off by evening, while heavy snow falls in the mountains, especially near Stevens Pass.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Cool and briefly drier, with a break from the showers.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Rain returns with milder air, and snow levels rise above the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday into Tuesday",
+      "what": "A strong front brings heavy rain, wind, and snow levels falling back to the passes, followed by a brief break Tuesday night.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night and Thursday",
+      "what": "Another system arrives, part of a steady series of storms.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the overall pattern, since the models agree closely on a series of systems next week. They are less sure of the exact timing of the atmospheric river's moisture reaching western Washington and of how much rain and snow falls where.",
+  "hazards": [
+    "Winter Storm Warning until 10 PM tonight for the Cascades of Pierce and Lewis counties, and the Cascades of Snohomish and northern King counties.",
+    "Winter Weather Advisory until 10 PM tonight for the Cascades of southern King County.",
+    "Small craft advisories for coastal and Strait of Juan de Fuca waters, with the Grays Harbor bar advisory ending at 4 PM today.",
+    "Skokomish River is falling but is expected to rise back to flood stage next week, and landslide risk is increasing."
+  ],
+  "glossary": [
+    {
+      "term": "Upper trough",
+      "definition": "A dip in the upper atmosphere where colder, unstable air sits. It often brings showers and cooler temperatures to the surface below."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moist air flowing in from the subtropical Pacific. When it reaches land, it can bring heavy rain and snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls. When it is high, mountain passes get rain instead of snow."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow line where winds from different directions meet and push air upward. It can produce heavy, localized precipitation."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Groups of forecast model runs with slightly different starting conditions. When they agree, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "Rain shadow",
+      "definition": "A drier area on the downwind side of mountains or hills. Air loses much of its moisture while rising over the terrain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A strong front will bring heavy rain, wind, and snow levels dropping to the passes for Monday into Tuesday.",
+      "about": "later Monday into Tuesday",
+      "stance": "expected",
+      "quote": "as a potent frontal system brings another round of locally heavy precip, windy conditions, and snow levels tumbling back down to the passes.",
+      "source": "long_term",
+      "signer": "27"
+    },
+    {
+      "claim": "The break in the weather Tuesday night into Wednesday should be short, with models strongly agreeing on that.",
+      "about": "Tuesday night into early Wednesday",
+      "stance": "expected",
+      "quote": "another brief break in the weather (emphasis on the word 'brief') Tuesday night into early Wednesday",
+      "source": "long_term",
+      "signer": "27"
+    }
+  ]
+}

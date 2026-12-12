@@ -1,10 +1,13 @@
 {
   "date": "2026-12-11",
-  "headline": "Showers ease Saturday, then a wet, windy, stormy pattern returns next week.",
-  "summary": "A dip in the jet stream, the fast-moving band of wind high in the atmosphere, is sending showers across western Washington today and building mountain snow. Saturday brings a brief, cooler, drier break. Then the Pacific turns busy, with storms, some fed by an atmospheric river of moisture streaming in from the ocean, bringing repeated rain, mountain snow, and gusty wind. Sunday turns milder, with snow levels rising. Monday into Tuesday looks like the main event, with a strong front bringing locally heavy rain, wind, and snow that drops back to the passes. More systems arrive Wednesday night and Thursday. Forecasters are fairly confident the wet pattern continues, but the timing and rain totals are less certain. Heavy rain on saturated soils raises landslide risk, and the Skokomish River could rise to flood stage next week.",
-  "changes": "",
-  "signature": "19f3dbbb52e12707",
+  "headline": "Dry, cooler Saturday, then a string of wet, snowy systems from Sunday onward.",
+  "summary": "A string of Pacific storms, some fed by a plume of moisture from the ocean, is lining up after a cool, mostly dry Saturday. The first arrives Saturday night, bringing heavy mountain snow and rain through Sunday, heaviest on the coast and central Cascades while the Puget Sound lowlands stay mostly dry. Monday is a brief break with winds picking up, then a stronger system brings the most significant rain and wind Monday night into Tuesday. Saturated soils raise flooding and landslide concerns, especially on the Skokomish River. Forecasters are fairly confident about the weekend and Monday-into-Tuesday systems, but unsure about Wednesday and later.",
+  "changes": "The weekend picture sharpened: Saturday now looks dry with patchy fog, and Sunday's rain is focused on the coast and central Cascades while the lowlands stay mostly dry. Uncertainty grew beyond midweek, as models now disagree on whether a strong storm or a weakened one reaches the area.",
+  "signature": "855964f55fea00ce",
   "discussions": [
-    "AFDSEW_202612110913"
+    "AFDSEW_202612110913",
+    "AFDSEW_202612111752",
+    "AFDSEW_202612112147",
+    "AFDSEW_202612120347"
   ]
 }
