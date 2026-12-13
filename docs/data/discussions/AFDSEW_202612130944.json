@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202612130944",
+  "issued": "2026-12-13T09:44:00+00:00",
+  "headline": "Wet today, a strong windy storm Monday night, more systems later in the week.",
+  "summary": "A steady stream of Pacific weather systems is moving across Western Washington this week. Each one is a front pushing in from the ocean, with brief ridges of high pressure in between giving short breaks. The pattern stays active through the week, and the systems look stronger toward the end.\n\nToday is soggy and mild, with rain in the lowlands and snow in the Cascades that turns to rain on the passes as snow levels rise. A strong cold front arrives Monday night with rain, gusty winds, and a sharp drop in snow levels, and it may bring a brief burst of very strong wind through the Strait of Juan de Fuca. Tuesday turns cooler, with a short drier spell into Wednesday. Late in the week, two strong systems could bring heavy lowland rain, wind, and deep mountain snow. Soils are already saturated, so landslide risk is a concern.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "A warm front brings a soggy, mild day, with snow levels rising and snow above the passes turning to rain.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "A strong cold front brings rain, windy conditions, and falling snow levels, with a possible short burst of high wind in the Strait.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "A brief break in the weather arrives, with cooler temperatures.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night",
+      "what": "Another system brings widespread rain, mountain snow, and breezy winds, though weaker than Monday's front.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday and later Saturday",
+      "what": "Two strong systems bring plenty of lowland rain and wind and heavy mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the general timing of these systems, especially the late-week pair, where ensemble forecasts agree closely, but they are less sure how strong Monday night's winds will get in the Strait because models often underestimate wind there, and rainfall totals have trimmed slightly while landslide risk still needs watching.",
+  "hazards": [
+    "Winter Weather Advisory for the Cascades, ending this evening",
+    "Flood Watch from this evening through late Tuesday night for the Olympics, their foothills, the middle Chehalis valley, the Olympia area, southern Hood Canal, and the Willapa Hills",
+    "Gale Watch for the Strait of Juan de Fuca and coastal waters Monday afternoon and evening",
+    "Small Craft Advisory for local and coastal waters, mostly ending early this morning"
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. When it rises, mountain passes get rain instead, and when it drops, snow reaches lower ground."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and enhance rain or showers, often forming over Puget Sound or the Strait area."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of model runs with slightly different starting conditions. When the runs agree closely, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A forecast guidance product that combines several computer models into one blended forecast for the National Weather Service."
+    },
+    {
+      "term": "Shortwave ridge",
+      "definition": "A brief, small area of high pressure high in the atmosphere that causes a short break between weather systems."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Monday night could bring a brief burst of very strong wind through the Strait of Juan de Fuca, possibly stronger than models show.",
+      "about": "Monday evening",
+      "stance": "possible",
+      "quote": "The typically underdone NBM shows a likelihood of winds exceeding 50 mph in the east entrance.",
+      "source": "short_term",
+      "signer": "27"
+    },
+    {
+      "claim": "Two strong storms are expected to hit the region late in the week, bringing heavy mountain snow and lowland wind and rain.",
+      "about": "Friday and again later Saturday",
+      "stance": "expected",
+      "quote": "Ensembles are tightly clustered around the idea of a pair of strong systems impacting the region Friday and again later Saturday.",
+      "source": "long_term",
+      "signer": "27"
+    },
+    {
+      "claim": "Landslide risk is rising because soils are saturated and rainfall could add to the problem.",
+      "about": "Through Tuesday morning",
+      "stance": "possible",
+      "quote": "the landslide indices are nearing or at threshold values for portions of western Washington.",
+      "source": "short_term",
+      "signer": "21"
+    }
+  ]
+}

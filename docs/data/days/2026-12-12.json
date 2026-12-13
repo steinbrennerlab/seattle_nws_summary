@@ -1,12 +1,13 @@
 {
   "date": "2026-12-12",
-  "headline": "Wet, mountain-snowy weekend, a drier Monday, then more rain and wind through late week.",
-  "summary": "A busy Pacific storm track is sending systems toward western Washington one after another. A brief ridge of high pressure holds through today before storms line up behind it. Rain and mountain snow arrive tonight and linger into Sunday, with heavy snow in the Cascades. Monday is a drier break, then rain and breezy winds return Monday night into Tuesday. Tuesday night into Wednesday turns cooler and mostly dry before more systems bring rain and wind late in the week. A possible atmospheric river, a concentrated plume of moisture, could arrive about a week and a half out, but forecasters are less sure of late-week timing. Soils are saturated, so landslides are increasingly likely.",
-  "changes": "The Cascades snow alert was downgraded from a Winter Storm Watch to a Winter Weather Advisory, and Monday now looks drier, with showers mostly over the mountains. The afternoon discussion also notes that a system may split near the coast late in the week.",
-  "signature": "dcd434e594f5a62b",
+  "headline": "Rain and mountain snow return Sunday, with a possible atmospheric river late next week.",
+  "summary": "Storms are lining up off the Pacific and heading for western Washington. A ridge of high pressure aloft brings a brief Monday break before a stronger system arrives Monday night. This is not a lasting change: several more systems arrive through late week, after a mostly dry midweek stretch. Through Sunday, expect rain in the lowlands and snow in the mountains. Breezy winds return Monday night into Tuesday, and high surf builds on the coast late in the week. Flood watches cover Mason County, the Olympics and southern Puget Sound, where rivers could rise and landslides become more likely. Forecasters are most confident about the next system, but the late-week timing and a possible atmospheric river, a long plume of concentrated moisture, remain uncertain.",
+  "changes": "Recent model runs trimmed rain estimates for the Sunday-to-Tuesday system. High surf along the coast late in the week is newly mentioned in this discussion.",
+  "signature": "7bd9b652fd8f96e1",
   "discussions": [
     "AFDSEW_202612120903",
     "AFDSEW_202612121817",
-    "AFDSEW_202612122326"
+    "AFDSEW_202612122326",
+    "AFDSEW_202612130405"
   ]
 }

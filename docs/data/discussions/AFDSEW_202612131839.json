@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612131839",
+  "issued": "2026-12-13T18:39:00+00:00",
+  "headline": "Soggy today, windy and wet Monday night into Tuesday, then more storms through Saturday.",
+  "summary": "A warm front is bringing a soggy day today, with snow levels rising. A brief ridge of high pressure, a short stretch of drier air, passes early Monday. Then a strong cold front arrives Monday night with rain, wind, and falling snow levels. Another short break comes Tuesday night into Wednesday, before a weaker system arrives Wednesday night and two strong systems follow Friday and Saturday.\n\nExpect wet, breezy weather through the week, with heavy mountain snow in the Cascades and Olympics. Snow levels will drop sharply Tuesday, so passes and foothills will see snow. Winds could gust strongly Monday night, especially in the Strait of Juan de Fuca. Soils are already saturated, so flooding and landslide risk are a concern through midweek.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain and mountain snow from a warm front, with snow levels rising above the passes tonight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief lull in the rain, then a strong cold front brings rain and wind Monday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Strong winds are possible through the Strait, with snow levels falling sharply and a convergence zone likely early Tuesday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "A brief drier break with cooler temperatures.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night through Saturday",
+      "what": "Another breezy, wet system Wednesday night, then two strong systems Friday and Saturday with heavy mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the Friday and Saturday systems because model runs cluster closely, but they are less sure how strong Monday night's winds will be, since the usual model blend tends to underestimate gusts in the Strait.",
+  "hazards": [
+    "Winter weather advisory for the Cascades until 10 PM tonight in Snohomish, Whatcom, Skagit, and northern King counties.",
+    "Winter weather advisory for the Cascades until 7 PM tonight in Pierce, Lewis, and southern King counties.",
+    "Flood watch from 10 PM tonight through late Wednesday for the Olympics, their foothills, the Chehalis valley, southern Puget Sound, Hood Canal, and the Willapa and Black Hills.",
+    "Gale watch for the Strait of Juan de Fuca and nearby coastal waters Monday afternoon into Monday night.",
+    "Small craft advisory for coastal waters until 4 AM Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure high in the atmosphere. Ridges usually bring drier, calmer weather when they pass over."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain. It rises during warm spells and drops behind cold fronts."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing a focused area of showers or light rain."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A forecast that combines several computer models into one. Forecasters know it often underestimates wind gusts in some places."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Many runs of a computer model, each started with slightly different conditions. When the runs agree closely, forecasters have more confidence in the result."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Two strong weather systems are expected to hit the region Friday and again Saturday, bringing lowland rain, wind, and heavy mountain snow.",
+      "about": "Friday and later Saturday",
+      "stance": "expected",
+      "quote": "Ensembles are tightly clustered around the idea of a pair of strong systems impacting the region Friday and again later Saturday.",
+      "source": "long_term",
+      "signer": "27"
+    },
+    {
+      "claim": "Monday night's strong post-frontal winds could bring a brief burst of high wind to the eastern Strait and Admiralty Inlet.",
+      "about": "Monday night",
+      "stance": "possible",
+      "quote": "We'll need to monitor this for a possible brief burst of high wind for the east entrance and Admiralty Inlet areas.",
+      "source": "short_term",
+      "signer": "27"
+    },
+    {
+      "claim": "Large waves of 16 to 19 feet could bring high surf potential on the coast, though the forecast is still developing.",
+      "about": "Monday night into Tuesday",
+      "stance": "uncertain",
+      "quote": "This will need to be monitored for high surf potential as the forecast evolves over the next few cycles.",
+      "source": "marine",
+      "signer": "21"
+    }
+  ]
+}

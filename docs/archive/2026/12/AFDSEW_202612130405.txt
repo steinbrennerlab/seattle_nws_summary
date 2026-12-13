@@ -1,0 +1,168 @@
+FXUS66 KSEW 130405
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+805 PM PST Sat Dec 12 2026
+
+.SYNOPSIS...A weather system will move through Saturday night 
+with lowland rain and mountain snow. An upper-ridge will allow 
+for a brief break Monday before another round of rain, mountain 
+snow, and breezy winds Monday night into Tuesday arrives. 
+Tuesday night into Wednesday again will be cooler and mostly dry
+before a series of systems looks to move through the area 
+through the end of the week for additional rain, mountain snow, 
+and breezy winds.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH MONDAY NIGHT/...The current
+forecast remains on track with no planned updates tonight. 33
+
+Previous discussion...An upper-ridge axis will track overhead 
+this evening as active weather resumes. A frontal system will 
+enter western WA spreading lowland rainfall and mountain snow as
+the night progress. Snow levels will start off around 1,500 to 
+2,000 ft before rising above 3,500 to 4,000 ft by Sunday morning
+with the highest levels over the southern Cascades. As a 
+result, a winter weather advisory is in effect across the west 
+slopes of the Cascades starting tonight through Sunday evening 
+with snow amounts set to range between 6 to 12". For the 
+lowlands conditions are favored to be wet as alluded to, with 
+coastal areas set to be the wettest. Puget Sound may get a bit 
+of rain shadow by way of the Olympic Mountains. Overnight lows 
+are forecast to fall to the mid 30s to lower 40s.
+
+Precipitation will linger into Sunday as a convergence zone 
+develops within the post-frontal regime. Snow levels will be 
+well-above pass level by Sunday evening. An upper-ridge axis
+will be just offshore as the axis is modeled to be directly
+overhead by early Monday morning. Conditions will trend
+relatively "drier" on Monday however, showers are to remain but
+mainly over the mountains. Temperatures will rise throughout the
+short-term with highs in the upper 40s to near 50 F on Sunday
+before topping into the lower 50s on Monday. Overnight lows are
+to remain in the 40s.
+
+&&
+
+.LONG TERM /TUESDAY THROUGH SATURDAY/...A cold front is slated 
+to sweep into the Cascades by early Tuesday morning with snow 
+levels falling back below pass levels and another convergence 
+zone aimed at Stevens Pass. Models remain fairly consistent in 
+timing another brief drying trend later Tuesday into early 
+Wednesday. Ensembles are also showing better agreement with the 
+system that follows splitting as it comes onshore Wednesday 
+night into Thursday. But that's not a sign of a long term 
+pattern change as models quickly return to more consolidated 
+flow as a series of rather potent systems reach Western 
+Washington in quick succession thereafter. A potential 
+atmospheric river looms in the day 9 to day 10 timeframe with 
+the Climate Prediction Center highlighting moderate risks of 
+heavy precip. High surf potential also increases late in the 
+week with the GEFS highlighting a 40-60% chance for seas above 
+20 feet.
+
+&&
+
+.AVIATION...Ceilings are expected to deteriorate again after 
+06Z to MVFR as the next weather system begins to push through 
+the area this evening. MVFR ceilings will prevail on Sunday, 
+with a slight chance (30-40%) for terminals in the Kitsap 
+Peninsula and southern interior seeing IFR conditions. Mountains
+and portions of the coast will see IFR/LIFR mix. Rain will 
+continue throughout the day on Sunday, which may bring reduced 
+visibility to 2-4SM in the heavier rain. Ceilings are also 
+expected to deteriorate in the southern terminals, with a 30% 
+chance of IFR after 18Z Sunday afternoon from KPAE southward. 
+Generally light winds this afternoon. Winds will increase 
+tonight, peaking between 08Z-12Z, with gusts 20-30 kt. 
+
+KSEA...Ceilings have deteriorated back down to MVFR. A weather 
+system will push through tonight/Sunday with MVFR prevailing. Latest 
+guidance is hinting at increasing chances (30-40%) for IFR late 
+Sunday morning, especially after 18Z. Light SW winds this afternoon 
+will increase tonight to 10-12 kt with gusts up to 20-25 kt.  Winds 
+will subside late Sunday morning to around 6-8 kt.  
+
+29/HPR
+
+&&
+
+.MARINE...Brief high pressure over the waters today. The 
+weather pattern becomes active starting Sunday and will likely 
+continue into late next week, bringing elevated seas and winds. 
+The next system arrives late tonight into Sunday morning. South 
+to southwesterly winds will increase across the waters this 
+evening into the overnight hours for Small Craft Advisories 
+across the majority of the waters. Winds will shift onshore 
+early Sunday morning, leading to a strong westerly push through 
+the Strait of Juan de Fuca. Additionally seas will build towards
+10 feet by Sunday morning, with 10-12 feet by the afternoon. A 
+stronger system is expected on Monday with the potential for 
+gales across portions of the waters, with a 60-80% chance. Seas 
+will build to 16-18 feet, and the moment seas look to remain 
+just shy of 20 feet. However, the GEFS does indicate a 40-50% 
+for seas exceeding 20 feet. A brief break on Tuesday in between 
+systems. Midweek and onwards, guidance suggests additional gale 
+potential (30-50% chance) as additional systems traverse area 
+waters. 
+
+29
+
+&&
+
+.HYDROLOGY...The next hydrologically impactful system will be 
+the next atmospheric river that moves through from early Sunday 
+through early Tuesday. It looks to have two main rounds of 
+precipitation, one on Sunday and another late Monday, though the
+QPF estimates in these timeframe have come down from previous 
+model runs. Two to three inches are possible in the Olympic 
+basin and Cascades through Tuesday. Snow levels will quickly 
+rise on Sunday up to 5000-5000 ft through Monday before lowering
+to around 3000 ft on Tuesday. Additional rises on area rivers 
+will be possible, additionally, flooding on the Skokomish will 
+be possible during this period. A Flood Watch has been issued 
+for Mason County for this additional precipitation that is 
+expected. Landslides will become increasingly likely as well, 
+with additional rainfall and snowmelt atop saturated soils.
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Weather Advisory until 10 PM PST Sunday for Cascades of 
+     Snohomish and Northern King Counties-Cascades of Whatcom 
+     and Skagit Counties.
+
+     Winter Weather Advisory until 7 PM PST Sunday for Cascades of 
+     Pierce and Lewis Counties-Cascades of Southern King 
+     County.
+
+     Flood Watch from Sunday evening through late Tuesday night for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+PZ...Small Craft Advisory until 7 AM PST Sunday for Admiralty Inlet-
+     Northern Inland Waters Including The San Juan Islands-
+     Puget Sound and Hood Canal-West Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 10 AM PST Sunday for Central U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 4 AM PST Monday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

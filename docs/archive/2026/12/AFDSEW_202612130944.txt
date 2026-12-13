@@ -1,0 +1,165 @@
+FXUS66 KSEW 130944
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+144 AM PST Sun Dec 13 2026
+
+.SYNOPSIS...
+A frontal system will move into the area today with lowland rain
+and mountain snow. A weak upper ridge will produce briefly drier
+conditions early Monday before a vigorous frontal system brings
+rain, mountain snow and windy conditions to Western Washington
+Monday night and early Tuesday. Cooler temperatures and a brief
+drying trend will return Tuesday night into Wednesday before
+active weather resumes for the remainder of the week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH TUESDAY/...
+A warm front brushing Western Washington will lead to a soggy
+day ahead along with moderating temperatures and rising snow
+levels. Winter Weather Advisories remain in effect for the
+Cascades into this evening where up to a foot of new snow is
+expected above 4000 feet. By tonight, snow levels will be above
+the passes as the warm front lifts north of the area. Weak
+shortwave ridging will slide eastward across the area on Monday
+for a brief lull in precipitation. A vigorous cold front will 
+push across the region Monday night with increasing rain, windy 
+conditions, and sharply falling snow levels in its wake. A 
+strong post-frontal westerly push has the potential to create 
+an impactful surge through the Strait of Juan de Fuca late 
+Monday evening. The typically underdone NBM shows a likelihood 
+of winds exceeding 50 mph in the east entrance. We'll need to 
+monitor this for a possible brief burst of high wind for the 
+east entrance and Admiralty Inlet areas. A convergence zone will
+likely form early Tuesday morning.
+
+&&
+
+.LONG TERM /TUESDAY NIGHT THROUGH SATURDAY/...
+Models remain consistent with another shortwave ridge sliding
+eastward across Western Washington Tuesday night into early
+Wednesday for a brief break in the weather. Another system is on
+track to arrive Wednesday night. Though not as strong as the
+previous system, it will produce widespread rain, mountain snow,
+and breezy winds. Our attention then turns toward the end of the
+week. Ensembles are tightly clustered around the idea of a pair
+of strong systems impacting the region Friday and again later 
+Saturday. In addition to plentiful lowland rain and wind,
+mountain snowfall potential looks impressive with these with
+totals being measured in feet at Mt. Baker, Stevens Pass, and
+Paradise/Mt Rainier. Hello winter!
+
+27
+
+&&
+
+.AVIATION...Ceilings are mixed early this morning as rain 
+accompanying the next weather system moves through the area. 
+Locations that usually trend lower such as PWT and PAE are IFR to 
+LIFR, with a mix of VFR and MVFR elsewhere. Surface wind speeds are 
+between 8-12 kts, with gustier conditions from PAE north to BLI. 
+More moderate rainfall is expected to move toward the interior 
+terminals late this morning, generally after 18Z, leading to a more 
+widespread area of IFR cigs lasting into the early afternoon. Visbys 
+may drop to 2-4SM with ceilings below 1000 ft at times for terminals 
+south of PAE for some oscillation between IFR and MVFR cigs at 
+times through the rest of the TAF period. 
+
+KSEA...MVFR cigs with light rain at the terminal early this morning. 
+More rain is moving in from the west, keeping wet and breezy 
+conditions in the forecast throughout the TAF period. As the rain 
+continues to move in, expect periods of reduced visbys between 3 and 
+5 SM, generally after 17Z but lasting well into the evening. Rain 
+will become more scattered and tapered after 04Z. Southerly surface 
+winds will continue throughout the period between 8 and 12 kts.  
+
+&&
+
+.MARINE...
+The active pattern persists today for rain, reduced visibilities and 
+breezy conditions over the area waters through midday. Westerly 
+winds through the Strait of Juan de Fuca will be easing this 
+afternoon. Coastal seas will be between 7-9 feet until this 
+afternoon where they will gradually increase to 10-12 feet this 
+afternoon and evening ahead of the next system arriving on Monday. 
+This system will be stronger, prompting Gale Watches over the coast 
+and through the Strait of Juan de Fuca Monday afternoon and evening. 
+Probabilities for wind gusts greater than 35 kts were between 60-80% 
+over the coastal waters and upward of 90% through the Strait for the 
+Monday afternoon and evening period.
+
+Seas will increase appreciably Monday night into Tuesday, with wave 
+heights of 16 to 19 feet in the forecast. This will need to be 
+monitored for high surf potential as the forecast evolves over the 
+next few cycles.  
+
+21
+
+&& 
+
+.HYDROLOGY...Storm total QPF through Tuesday morning has come down 
+over the last forecast cycle, which has correlated to a forecast 
+hydrograph for the Skokomish river that keeps the river in Action 
+stage through late in the week before potentially rising again. Snow 
+levels stay above 5500 ft through late Monday night before dropping 
+through Tuesday between 2000-3000 ft. Additional QPF across the area 
+will need to be monitored as well, considering that the landslide 
+indices are nearing or at threshold values for portions of western 
+Washington. Soils are at or near saturation.  
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Weather Advisory until 10 PM PST this evening for 
+     Cascades of Snohomish and Northern King Counties-Cascades 
+     of Whatcom and Skagit Counties.
+
+     Winter Weather Advisory until 7 PM PST this evening for 
+     Cascades of Pierce and Lewis Counties-Cascades of 
+     Southern King County.
+
+     Flood Watch from this evening through late Tuesday night for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+PZ...Small Craft Advisory until 7 AM PST this morning for Admiralty 
+     Inlet-Northern Inland Waters Including The San Juan 
+     Islands-Puget Sound and Hood Canal-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Gale Watch from Monday evening through late Monday night for 
+     Central U.S. Waters Strait Of Juan De Fuca-East Entrance 
+     U.S. Waters Strait Of Juan De Fuca-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 10 AM PST this morning for Central 
+     U.S. Waters Strait Of Juan De Fuca-East Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 4 AM PST Monday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+     Gale Watch from Monday afternoon through Monday evening for 
+     Coastal Waters From Cape Flattery To James Island 10 To 
+     60 Nm-Coastal Waters From Cape Flattery To James Island 
+     Out 10 Nm-Coastal Waters From James Island To Point 
+     Grenville 10 To 60 Nm-Coastal Waters From James Island To 
+     Point Grenville Out 10 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater 10 To 60 Nm-Coastal Waters 
+     From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

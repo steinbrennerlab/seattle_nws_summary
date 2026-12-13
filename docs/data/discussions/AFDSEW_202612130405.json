@@ -1,0 +1,76 @@
+{
+  "id": "AFDSEW_202612130405",
+  "issued": "2026-12-13T04:05:00+00:00",
+  "headline": "Rain and mountain snow return Sunday, with a possible atmospheric river late next week.",
+  "summary": "Forecasters are watching an active storm track off the Pacific. A front arrives tonight, a ridge of high pressure aloft briefly pushes in for Monday, and a stronger system follows Monday night. Forecasters say this is not a lasting change to the pattern: after a cooler, mostly dry stretch midweek, a series of systems looks to arrive in quick succession through the end of the week.\n\nFor most of us, that means rain in the lowlands and snow in the mountains through Sunday, with a drier Monday. Breezy winds return Monday night into Tuesday, and high surf builds on the coast late in the week. Flood watches cover the Olympics, southern Puget Sound and Mason County, where rivers could rise and landslides become more likely on saturated soils. Highs run from the upper 40s to the 50s.",
+  "timeline": [
+    {
+      "when": "Tonight through Sunday",
+      "what": "A front brings lowland rain and mountain snow, with rain continuing Sunday and snow levels climbing above the passes by evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A drier break, with showers mostly confined to the mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Rain, mountain snow, and breezy winds return.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "Cooler and mostly dry before the next round of systems.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late next week",
+      "what": "A series of systems brings more rain, mountain snow, and breezy winds, with a possible atmospheric river and high surf.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters have the most confidence in the next system and the brief break after it, while the splitting of the midweek system and the possible late-week atmospheric river remain less certain, and recent model runs have trimmed the rain estimates for the Sunday-to-Tuesday event.",
+  "hazards": [
+    "Winter weather advisory for the Cascades of Snohomish, northern King, Whatcom and Skagit counties until 10 PM Sunday.",
+    "Winter weather advisory for the Cascades of Pierce, Lewis and southern King counties until 7 PM Sunday.",
+    "Flood watch from Sunday evening through late Tuesday for the Olympics, Mason County, the middle Chehalis valley, Olympia and southern Puget Sound, southern Hood Canal, and the Willapa and Black Hills.",
+    "Small craft advisories for Puget Sound, the Strait of Juan de Fuca, and coastal waters through early Monday."
+  ],
+  "glossary": [
+    {
+      "term": "atmospheric river",
+      "definition": "A long, narrow band of moisture moving in from the Pacific that can bring heavy rain and cause flooding when it stalls over the region."
+    },
+    {
+      "term": "upper-level ridge",
+      "definition": "A stretch of high pressure in the upper atmosphere that usually brings drier, calmer weather to the area beneath it."
+    },
+    {
+      "term": "convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing a focused area of extra rain or snow."
+    },
+    {
+      "term": "snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "ensemble forecasts",
+      "definition": "Many model runs with slightly different starting conditions, used to judge how much confidence forecasters should have."
+    },
+    {
+      "term": "gale",
+      "definition": "Sustained wind of roughly 34 to 47 knots, strong enough to make boating dangerous."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Flooding on the Skokomish River is possible during the Sunday-to-Tuesday rain event.",
+      "about": "Sunday through early Tuesday",
+      "stance": "possible",
+      "quote": "flooding on the Skokomish will be possible during this period",
+      "source": "short_term",
+      "signer": "21"
+    }
+  ]
+}
