@@ -1,0 +1,79 @@
+{
+  "id": "AFDSEW_202612120903",
+  "issued": "2026-12-12T09:03:00+00:00",
+  "headline": "Mostly dry today, then a wet, breezy stretch from Sunday through much of next week.",
+  "summary": "A line of Pacific weather systems is moving toward western Washington one after another. Today is a short break as a weak convergence zone fades. A warm front then lifts north Sunday and Monday, and a cold front follows, bringing another round of rain and mountain snow Monday night into Tuesday. Forecasters expect a brief drier spell Tuesday night, then a series of systems through late week, with a possible atmospheric river about nine to ten days out.\n\nFor most people, today will be cloudy and mostly dry, with some morning fog south of Seattle. Rain spreads in Sunday, and snow levels rise above the passes Sunday night. Monday brings a lull for much of the region before rain and breezy winds return. Flooding is possible on the Skokomish River, and landslide risk rises as soils become saturated.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Cool and mostly dry, with morning fog possible in the south Sound and clouds thickening by midday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Rain spreads across the region, with mountain snow and snow levels rising above the passes by night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief lull for most of the region, then rain and locally windy conditions arrive in the evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "A cold front brings rain, mountain snow, and breezy winds, with snow levels falling back below the passes.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Friday",
+      "what": "A series of systems brings more rain, mountain snow, and breezy winds, possibly including an atmospheric river late in the week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about timing through Tuesday, since models agree closely, but they are less certain about the systems later in the week and the possible atmospheric river, which are still several days out and where models have not settled.",
+  "hazards": [
+    "Winter Storm Watch for the north and central Cascades from tonight through Sunday evening",
+    "Flood Watch for Mason County for additional rain and snowmelt",
+    "Small Craft Advisories for coastal waters, the Strait of Juan de Fuca, and northern inland waters including the San Juan Islands"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture flowing from the subtropics toward the coast, which can bring heavy rain and snowmelt."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and produce a focused line of showers, often over Puget Sound or the mountains."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Rain shadow",
+      "definition": "A drier area on the leeward side of mountains or terrain, where the air has lost much of its moisture on the windward side."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of computer model runs with slightly different starting conditions, used to gauge how much forecasts could vary."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A possible atmospheric river could bring heavy precipitation about nine to ten days out.",
+      "about": "day 9 to day 10 timeframe",
+      "stance": "possible",
+      "quote": "A potential atmospheric river looms in the day 9 to day 10 timeframe",
+      "source": "long_term",
+      "signer": "27"
+    },
+    {
+      "claim": "Models agree closely on a brief drier spell from late Tuesday into early Wednesday.",
+      "about": "Tuesday into early Wednesday",
+      "stance": "expected",
+      "quote": "Models remain fairly consistent in timing another brief drying trend later Tuesday into early Wednesday.",
+      "source": "long_term",
+      "signer": "27"
+    }
+  ]
+}

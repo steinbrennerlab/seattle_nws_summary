@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612121817",
+  "issued": "2026-12-12T18:17:00+00:00",
+  "headline": "Wet, snowy weekend system, then more rain and wind through the week",
+  "summary": "A busy Pacific storm track is sending a string of weather systems toward western Washington. Today is a mostly dry, cooler break, but a wet system arrives this weekend and carries an atmospheric river, a long plume of moisture, that brings heavy rain and mountain snow into early Tuesday. Forecasters do not see a lasting change in the pattern. Instead, several strong systems arrive in quick succession through the end of the week.\n\nFor most people, expect rain in the lowlands and snow in the mountains. The snow level, the elevation where snow falls, rises above the passes Sunday night and drops back below them Tuesday. Monday brings a short lull for much of the area before rain and wind return Monday evening. Rising rivers and landslides are possible on soaked ground, especially around the Olympics and southwest Washington.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Fog and freezing fog may form early, then clouds thicken and a cooler, mostly dry day gives way to rain spreading inland tonight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night through Sunday",
+      "what": "Rain and mountain snow arrive, with a soggy Sunday and snow levels climbing above the passes by Sunday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief lull for most of the area, then rain increases and winds pick up Monday evening as a cold front approaches.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "The cold front brings more rain, breezy winds, and snow levels falling back below the passes, with a convergence zone aimed at Stevens Pass.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday night through Friday",
+      "what": "A series of rather potent systems brings more rain, mountain snow, and breezy winds, with a possible atmospheric river later on.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the weekend and Monday system, though rain amounts have come down from earlier model runs, and they are less sure about the later systems and the possible atmospheric river because the models are still shifting.",
+  "hazards": [
+    "Winter Storm Watch for the north and central Cascades from tonight through Sunday evening, for heavy mountain snow.",
+    "Flood Watch from Sunday evening through late Tuesday night for the Olympics, foothills, Olympia and southern Puget Sound, southern Hood Canal, the middle Chehalis River valley, and the Willapa Hills, with Mason County named specifically; rivers could rise, including possible flooding on the Skokomish.",
+    "Small craft advisory for area waters, with strong winds and rough seas tonight through early Sunday.",
+    "Landslides are increasingly likely as rain and snowmelt fall on saturated soils (not a formal watch)."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the sky that often brings heavy rain and snowmelt when it reaches land."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing a focused strip of extra rain or snow, here aimed near Stevens Pass."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The elevation above which precipitation falls as snow rather than rain. When it sits below a mountain pass, the pass gets snow."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of model runs with slightly different starting conditions. When the runs agree, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, which is the model's estimate of how much rain or melted snow will fall."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The string of systems later this week is not a sign of a lasting change in the overall weather pattern.",
+      "about": "Wednesday night into Thursday",
+      "stance": "expected",
+      "quote": "But that's not a sign of a long term pattern change as models quickly return to more consolidated flow",
+      "source": "long_term",
+      "signer": "27"
+    },
+    {
+      "claim": "A strong atmospheric river could bring heavy rain to the region about nine to ten days out.",
+      "about": "day 9 to day 10 timeframe",
+      "stance": "possible",
+      "quote": "A potential atmospheric river looms in the day 9 to day 10 timeframe with the Climate Prediction Center highlighting moderate risks of heavy precip.",
+      "source": "long_term",
+      "signer": "27"
+    }
+  ]
+}

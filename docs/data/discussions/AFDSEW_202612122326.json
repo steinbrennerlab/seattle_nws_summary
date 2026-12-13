@@ -1,0 +1,63 @@
+{
+  "id": "AFDSEW_202612122326",
+  "issued": "2026-12-12T23:26:00+00:00",
+  "headline": "Wet, mountain-snowy weekend system, brief Monday break, then a stormy stretch through late week.",
+  "summary": "A ridge of high pressure aloft is parked over the region for a short break, while Pacific storms line up behind it. The ridge slides offshore by Monday, and a series of systems then looks to keep arriving through late week, possibly including an atmospheric river, a plume of concentrated moisture, around days 9 to 10.\n\nRain and mountain snow arrive tonight and linger into Sunday, with heavy snow in the Cascades and the coast wettest. Monday is a drier break, with showers mostly over the mountains. Another round of rain and breezy winds arrives Monday night into Tuesday, then a cooler, mostly dry stretch Tuesday night into Wednesday before more systems bring rain and wind late in the week.",
+  "timeline": [
+    {
+      "when": "Tonight through Sunday",
+      "what": "Rain spreads into the lowlands, and heavy snow falls on the Cascades' west slopes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A drier break, with showers mostly over the mountains and highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Another round of rain, mountain snow, and breezy winds, with flooding possible in some areas.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "Cooler and mostly dry before the next system arrives.",
+      "source": "long_term"
+    },
+    {
+      "when": "Thursday through Saturday",
+      "what": "A series of systems brings more rain, mountain snow, and breezy winds, with high surf possible late in the week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the weekend and Tuesday drying, but less sure about how the system that splits near the coast late in the week will behave, and they note that the atmospheric river timing is still uncertain.",
+  "hazards": [
+    "Winter Weather Advisory for the Cascades from tonight through Sunday evening, with 6 to 12 inches of snow on the west slopes.",
+    "Flood Watch from Sunday evening through late Tuesday for the Olympic foothills, Middle Chehalis Valley, Olympia and southern Puget Sound, Hood Canal, and other nearby areas, including Mason County.",
+    "Landslides are increasingly likely as rain and snowmelt fall on already saturated soils.",
+    "Small Craft Advisories for local waters through Sunday and into Monday, with possible gales on Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper ridge",
+      "definition": "A rise in the high-altitude air pattern that usually brings drier, calmer weather to the area beneath it."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture moving in from the ocean that can bring heavy, prolonged rain and snow."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing a focused area of showers or snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of many model runs with slightly different starting conditions, used to show how confident forecasters can be."
+    }
+  ],
+  "calls": []
+}

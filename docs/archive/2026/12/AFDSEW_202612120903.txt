@@ -1,0 +1,149 @@
+FXUS66 KSEW 120903
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+103 AM PST Sat Dec 12 2026
+
+.SYNOPSIS...
+Mostly dry and cooler conditions will prevail today. The next 
+weather system will move through Saturday night into Monday, for
+additional mountain snow and lowland rain. A brief break is 
+possible during the day Monday before another round of rain, 
+mountain snow, and breezy winds Monday night into Tuesday. 
+Tuesday night into Wednesday again will be cooler and mostly dry
+before a series of systems looks to move through the area 
+through the end of the week for additional rain, mountain snow, 
+and breezy winds.
+
+&&
+
+.SHORT TERM /TODAY THROUGH MONDAY/...
+The last remnants of the convergence zone are fading away early
+this morning as surface gradients go flat. With this light
+surface flow, we'll see some areas of fog and freezing
+fog this morning especially across the south Sound and Southwest
+Interior. Clouds will begin to thicken up again by midday as a
+warm front approaches the area. Increasing precip will spread
+inland from the coast tonight. Snow levels will begin below pass
+levels and a Winter Storm Watch remains in effect for the north
+and central Cascade zones tonight into Sunday evening. Puget
+Sound will be rain shadowed to some degree on Sunday, but
+otherwise it'll be a soggy day around the region with snow
+levels creeping upward to above pass levels by Sunday night.
+
+A warm front will lift north of the area on Monday placing
+Western Washington in the warm sector and producing a relative
+lull in precip for the southern two thirds of the CWA. An
+incoming cold front will sag southward down the B.C. coast by
+Monday evening with precip increasing and locally windy 
+conditions developing.
+
+&&
+
+.LONG TERM /MONDAY NIGHT THROUGH FRIDAY/...
+The cold front is slated to sweep into the Cascades by early
+Tuesday morning with snow levels falling back below pass levels
+and another convergence zone aimed at Stevens Pass. Models
+remain fairly consistent in timing another brief drying trend
+later Tuesday into early Wednesday. Ensembles are also showing
+better agreement with the system that follows splitting as it
+comes onshore Wednesday night into Thursday. But that's not a
+sign of a long term pattern change as models quickly return to 
+more consolidated flow as a series of rather potent systems 
+reach Western Washington in quick succession thereafter. A 
+potential atmospheric river looms in the day 9 to day 10 
+timeframe with the Climate Prediction Center highlighting 
+moderate risks of heavy precip.
+
+27
+
+&&
+
+.AVIATION...MVFR and VFR cigs for most terminals early this morning, 
+with some fog developing over the Kitsap Peninsula. KPWT is down to 
+LIFR with quarter mile visbys in fog. Cigs less than 2000 ft have 
+around a 30 to 40% chance of occurring in areas from Seattle south 
+through around 18Z. FEW and SCT of less than 1000 feet may touch 
+other Puget Sound terminals in the absence of a lower ceiling 
+through the morning hours. Surface winds are light and southerly 
+across the area. VFR cigs are expected this afternoon under cloudy 
+skies with a return to breezier and rainy conditions overnight into 
+Sunday as the next weather system moves through. 
+
+KSEA...VFR early this morning with some FEW in the observations 
+around 008. A period of MVFR cigs is possible (30-40%) between 12Z 
+and 18Z this morning. Thereafter, expect a return to VFR cigs under 
+cloudy skies throughout the rest of the day with light SSW flow. The 
+next weather system will be arriving late tonight into Sunday, so a 
+reduction back to MVFR cigs with rain is likely after 06Z. 
+
+21
+
+&&
+
+.MARINE...
+A brief break in the weather is expected for the majority of the day 
+today as transient high pressure takes over. Visibilities in 
+portions of Puget Sound near the Kitsap Peninsula may be degraded 
+this morning as areas of fog develop, but should be largely cleared 
+by 18Z. Coastal seas will drop just below 10 feet this afternoon, 
+but it will be short lived as the next system arrives late tonight 
+into Sunday morning. SCA winds will return to the coastal waters as 
+well as northern interior waters where new headlines have been 
+issued. Active weather persists through the first half of the week 
+as additional systems move through the area, bringing up the coastal 
+seas in addition to rain and breezy winds. 
+
+21
+
+&&
+
+.HYDROLOGY...The next hydrologically impactful system will be the 
+next atmospheric river that moves through from early Sunday through 
+early Tuesday. It looks to have two main rounds of precipitation, 
+one on Sunday and another late Monday, though the QPF estimates in 
+these timeframes have come down from previous model runs. Two to 
+three inches are possible in the Olympic basin and Cascades through 
+Tuesday. Snow levels will quickly rise on Sunday up to 5000-5000 ft 
+through Monday before lowering to around 3000 ft on Tuesday. 
+Additional rises on area rivers will be possible, additionally, 
+flooding on the Skokomish will be possible during this period. A 
+Flood Watch has been issued for Mason County for this additional 
+precipitation that is expected. Landslides will become increasingly 
+likely as well, with additional rainfall and snowmelt atop saturated 
+soils.
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Watch from this evening through Sunday evening 
+     for Cascades of Snohomish and Northern King Counties-
+     Cascades of Whatcom and Skagit Counties.
+
+PZ...Small Craft Advisory until 4 AM PST early this morning for 
+     Coastal Waters From Cape Flattery To James Island 10 To 
+     60 Nm-Coastal Waters From Cape Flattery To James Island 
+     Out 10 Nm-Coastal Waters From James Island To Point 
+     Grenville 10 To 60 Nm-Coastal Waters From James Island To 
+     Point Grenville Out 10 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater 10 To 60 Nm-Coastal Waters 
+     From Point Grenville To Cape Shoalwater Out 10 Nm-West 
+     Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 10 PM this evening to 4 AM PST 
+     Sunday for Admiralty Inlet-Coastal Waters From Cape 
+     Flattery To James Island 10 To 60 Nm-Coastal Waters From 
+     Cape Flattery To James Island Out 10 Nm-Coastal Waters 
+     From James Island To Point Grenville 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville Out 10 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-Northern Inland Waters Including The 
+     San Juan Islands.
+
+&&
+
+$$
