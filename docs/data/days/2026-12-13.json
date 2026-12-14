@@ -1,11 +1,13 @@
 {
   "date": "2026-12-13",
-  "headline": "Wet, breezy week ahead: strong storm Monday night, more systems Friday and Saturday.",
-  "summary": "A steady line of Pacific weather systems is crossing western Washington this week, with only brief breaks between them. Today is soggy and mild, with rain in the lowlands and snow in the mountains. A strong cold front arrives Monday night with rain, gusty winds, and a drop in the elevation where snow falls, and the Strait of Juan de Fuca could see the strongest gusts, though forecasters are unsure how strong. Tuesday turns cooler, followed by a short drier spell into Wednesday. Two stronger systems are expected Friday and Saturday, bringing heavy lowland rain, wind, and deep mountain snow. Soils are already saturated, so flooding and landslide risk are a concern through midweek.",
-  "changes": "The flood watch now runs through late Wednesday instead of late Tuesday, and the later systems are now named for Friday and Saturday.",
-  "signature": "2e1316e6c0412a2d",
+  "headline": "Wet, windy, snowy stretch Monday into Tuesday, then more storms late in the week.",
+  "summary": "A brief dry spell comes early Monday as a weak area of high pressure passes over. Then a cold front pushes in a long plume of Pacific moisture, known as an atmospheric river, bringing a wet, windy night into early Tuesday. Lowland rain and gusty wind are the main concerns, and snow falls over the passes as the snow line drops. Tuesday night into Wednesday offers a short break, and a weaker system arrives Wednesday night. Late in the week, a pair of strong storms could bring lowland rain, breezy winds, and mountain snow that could total feet. Soils are already saturated, so flooding and landslides are a concern. Gale warnings cover the Strait and coastal waters Monday, with seas up to 15 to 19 feet.",
+  "changes": "Rain totals were trimmed slightly, and the Strait gale watch became a gale warning for Monday. Wind advisories were added for northern lowlands, and the flood watch was extended through late Wednesday night.",
+  "signature": "6fc2eff7b9485a00",
   "discussions": [
     "AFDSEW_202612130944",
-    "AFDSEW_202612131839"
+    "AFDSEW_202612131839",
+    "AFDSEW_202612140013",
+    "AFDSEW_202612140407"
   ]
 }

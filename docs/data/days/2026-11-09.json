@@ -1,11 +1,10 @@
 {
   "date": "2026-11-09",
-  "headline": "Wet, windy week; the strongest Pacific storms arrive Friday through Sunday.",
-  "summary": "A busy Pacific storm track is lining up one storm after another, all fed by a deep low far out over the northeast Pacific. Each system brings rain and strong south winds. A stronger round arrives Tuesday and Wednesday, with gusts of about 40 to 50 mph on the coast and in the north interior, and wind advisories are in effect for those areas. A trio of stronger storms follows from Friday through Sunday. Heavy rain on the coast and the Olympics could push the Skokomish River toward minor flooding, and large swells may bring seas over 20 feet to the coast Friday. Snow levels stay high in the mountains. Forecasters are fairly confident about this week's wind and rain, but the late-week systems are still being refined.",
-  "changes": "Wind advisories, which earlier discussions called likely or possible, are now in effect for the coast and northern lowlands Tuesday through Wednesday. The Wednesday record-warmth mention from earlier discussions is gone, and the late-week outlook now centers on stronger storms and possible minor flooding on the Skokomish River and at the coast.",
-  "signature": "970c3539ef3f3e56",
+  "headline": "Strong Pacific storms bring gusty winds and rain; the strongest arrive Friday through Sunday.",
+  "summary": "A busy Pacific storm track is sending one system after another toward western Washington, fed by a deep low over the northeast Pacific. Each front brings rain and strong south winds. The stronger system arrives Tuesday and Wednesday, with gusts of roughly 40 to 50 mph on the coast and in the north and wind advisories in effect. From Friday through Sunday, three stronger storms follow. Their heavy rain could push the Skokomish River toward minor flooding, and seas could top 20 feet on the coast. Snow levels stay high. Conditions ease Sunday night into Monday. Forecasters are fairly confident about the next few days, but the later systems are still being refined.",
+  "changes": "The 9 AM discussion highlighted a record-warm Wednesday and a Thursday lull, but later discussions dropped the warmth and focused on wind and a series of storms. Wind advisories moved from possible and not yet issued to in effect.",
+  "signature": "70462dd9d556c27d",
   "discussions": [
-    "AFDSEW_202611091015",
     "AFDSEW_202611091703",
     "AFDSEW_202611092243",
     "AFDSEW_202611100605"

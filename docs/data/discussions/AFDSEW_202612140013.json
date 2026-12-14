@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612140013",
+  "issued": "2026-12-14T00:13:00+00:00",
+  "headline": "A windy, wet system Monday night into Tuesday, then more storms late in the week.",
+  "summary": "A weak upper-level ridge, a ridge of high pressure aloft, brings a brief dry spell early Monday. Then an atmospheric river, a narrow band of moisture pulled from the subtropics, rides in on a strong cold front. A short break follows Tuesday night into Wednesday under another ridge, and then a series of systems keeps the weather active through late in the week.\n\nMonday night into Tuesday brings lowland rain, strong winds, and heavy snow over the passes, with the Olympics and Cascades getting most of the action. Offshore seas could reach 15 to 19 feet Monday afternoon. Later in the week, forecasters expect widespread rain, breezy winds, and two strong systems that could drop mountain snow measured in feet. Soils are already saturated, so flooding and landslide risk need watching.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain tapers off as a ridge builds, lows stay in the 40s, and breezy winds pick up around Puget Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A brief dry spell early gives way to gusty winds and spotty showers, then stronger wind and rain arrive by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "A cold front brings rain to the lowlands and accumulating snow to the passes, with snow levels dropping sharply.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "A brief drying trend and possible valley fog come before another system arrives Wednesday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Thursday night into Saturday",
+      "what": "Two strong systems bring plentiful lowland rain, strong winds, and mountain snow that could total feet.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident a busy late week is coming because model runs agree closely, but the exact rain and snow amounts are less certain, and recent runs have trimmed the rain totals for Monday and Tuesday.",
+  "hazards": [
+    "Winter weather advisories for the Cascades expire tonight.",
+    "Flood watch from tonight through late Wednesday for the Olympic foothills, Chehalis River valley, Olympia area, and parts of the Olympics and Hood Canal.",
+    "Wind advisories Monday for Island, Skagit, Snohomish, Whatcom, and San Juan lowlands, and the Grays Harbor and northern Washington coasts.",
+    "Gale warnings Monday for the Strait of Juan de Fuca, coastal waters, and northern inland waters, with small craft advisories for Puget Sound and Hood Canal."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of higher air pressure high in the atmosphere that tends to bring dry, settled weather at the surface."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow corridor of concentrated moisture moving from the subtropics toward the coast, often producing heavy rain and snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A combined forecast that blends several weather models into a single set of probabilities."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Additional rain could worsen flooding and landslide risk because the ground is already saturated.",
+      "about": "midweek",
+      "stance": "possible",
+      "quote": "Additional QPF across the area will need to be monitored as well",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The Skokomish River may rise again to minor flood levels.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "before potentially rising again to minor flood stage around Thursday",
+      "source": "short_term",
+      "signer": "21"
+    }
+  ]
+}

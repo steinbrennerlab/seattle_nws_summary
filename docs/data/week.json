@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-06",
-  "end": "2026-12-11",
-  "headline": "Forecasters tracked a Pacific storm train all week, with the pattern holding while timing shifted.",
-  "summary": "The week began with a dry high-pressure ridge moving out and a strong jet stream setting up over the Pacific. Forecasters saw it aiming a long plume of moisture, an atmospheric river, at western Washington, and that call never wavered. What changed was the timing. Rain was first expected Monday, then moved to Tuesday. Thursday became the stormiest day, with heavy mountain snow, strong wind, and flooding worries on the Skokomish River. By Wednesday, forecasters expected the worst to come as a short, intense burst Thursday morning, followed by a cooler, showery Friday, rather than rain lasting through Friday.\n\nThe weekend outlook changed more. Early on it looked mostly dry, but by midweek forecasters saw another round of storms coming, first as a hint in model guidance and then as a firmer forecast. By Thursday and Friday, they expected a dry Saturday, then wet, snowy systems from Sunday through Tuesday. The strongest rain and wind are expected Monday night into Tuesday, with flooding and landslide concerns on saturated ground. They are fairly confident through Tuesday but unsure about Wednesday and later, because computer models disagree on whether a strong storm or a weakened one arrives.",
+  "start": "2026-12-08",
+  "end": "2026-12-14",
+  "headline": "A wet Pacific storm train held all week, with timing and strength shifting",
+  "summary": "The week began with an atmospheric river (a long plume of moisture from the Pacific) driving two storms across western Washington. Forecasters expected heavy rain, wind and mountain snow through Thursday, then a drier weekend. That quiet weekend did not last. Forecasters first mentioned storms for Sunday and Monday only as a hint in the computer models, but by Wednesday they expected a Sunday system with rain, wind and mountain snow. By Thursday they were calling for a wetter, windier Sunday-to-Tuesday stretch. Through all of this they stayed fairly confident that Saturday would be dry and cool, and that a stronger storm would arrive Monday night into Tuesday.\n\nThe main uncertainty was what would happen after that. Forecasters repeatedly said Wednesday and later were unclear. The models disagreed about whether a strong storm or a weakened one would arrive, and whether another atmospheric river would follow late in the week. Rain totals for the Monday-Tuesday storm were trimmed slightly over the weekend. Even so, the ground was already saturated, so flood and landslide worries stayed in place, especially near the Skokomish River and on the Olympics. By Monday, a cold front was set to bring a short burst of heavy rain, gusts near 50 mph, and heavy snow in the Cascade passes tonight. Forecasters then expected more rain and mountain snow midweek, and another system Thursday into Friday. A cooler turn by Sunday is possible but less certain.",
   "turning_points": [
     {
-      "date": "Mon Dec 7",
-      "what": "Forecasters settled on two storms, with Thursday and Friday the wettest and windiest. The weekend turned from a possible wet system to mostly dry."
-    },
-    {
       "date": "Wed Dec 9",
-      "what": "The Thursday storm was reshaped into a short, intense burst, with a cooler, showery Friday. The Sunday system firmed up as a real threat."
+      "what": "A quiet weekend gave way to a Sunday storm, and heavy rain through Friday became a short, intense Thursday burst."
     },
     {
       "date": "Thu Dec 10",
-      "what": "The outlook grew wetter, with a stormy Sunday through Tuesday, high snow levels, and rising concern about rivers and landslides."
+      "what": "The outlook turned wetter, with an atmospheric river expected Sunday to Tuesday and new river and landslide concerns."
     },
     {
       "date": "Fri Dec 11",
-      "what": "Forecasters grew confident in the weekend and early-week storms. Doubt grew about Wednesday as models split on storm strength."
+      "what": "The weekend picture sharpened, but models began to disagree on whether a strong storm would reach the area midweek."
+    },
+    {
+      "date": "Sun Dec 13",
+      "what": "Rain totals were trimmed slightly, but wind and gale warnings were added and the flood watch was extended."
     }
   ],
-  "signature": "619cc1a27a71e8b0",
-  "written": "2026-12-12"
+  "signature": "2b0a80c9ca5693c0",
+  "written": "2026-12-14"
 }

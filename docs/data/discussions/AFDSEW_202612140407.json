@@ -1,0 +1,63 @@
+{
+  "id": "AFDSEW_202612140407",
+  "issued": "2026-12-14T04:07:00+00:00",
+  "headline": "Wet, windy, snowy stretch Monday into Tuesday, then more storms late in the week.",
+  "summary": "A weak ridge of high pressure aloft brings a brief dry spell early Monday. Then a cold front drags an atmospheric river, a long plume of Pacific moisture, across the region Monday night into early Tuesday. A short break follows Tuesday night into Wednesday, but the active pattern returns, with one system Wednesday night and a pair of strong storms late in the week.\n\nMonday night and early Tuesday bring the main impacts: lowland rain, gusty wind, and snow over the passes as snow levels drop. Late in the week, lowland rain and wind are likely, with mountain snow that could total feet. Soils are already saturated, so flooding and landslides are a concern.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Snow in the Cascades tapers off, with only about an inch more expected and mild overnight lows.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Breezy conditions build, with spotty showers early and a stronger storm arriving by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Heavy rain and strong winds reach the lowlands, while snow piles up over the passes as snow levels fall.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "A brief drying trend arrives, with cooler temperatures and possible valley fog.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night",
+      "what": "Another system brings widespread rain, mountain snow, and breezy winds, though weaker than the Monday system.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the Monday-to-Tuesday system, though rainfall totals came down slightly and pass snow odds range from even to likely. They are less sure of exact timing and snow amounts for the late-week storms, though model runs agree closely on a pair of strong systems.",
+  "hazards": [
+    "Winter Weather Advisory for Cascades snow until 10 PM tonight.",
+    "Wind Advisory Monday afternoon and evening for northern Puget Sound lowlands, the San Juan Islands, and the northern Washington coast.",
+    "Flood Watch through late Wednesday night for the Olympics, the Chehalis River valley, southern Puget Sound, Hood Canal, and nearby foothills.",
+    "Gale Warnings for coastal waters and the Strait of Juan de Fuca Monday, with seas building to 15 to 19 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the Pacific toward land, often bringing heavy rain and snow."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of higher-than-normal air pressure high in the atmosphere, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of many model runs with slightly different starting conditions, used to gauge how likely a forecast outcome is."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A combined forecast that blends several computer models into one set of probabilities for weather such as snowfall."
+    }
+  ],
+  "calls": []
+}
