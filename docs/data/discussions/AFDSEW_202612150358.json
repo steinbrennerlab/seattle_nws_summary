@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202612150358",
+  "issued": "2026-12-15T03:58:00+00:00",
+  "headline": "Strong cold front brings gusty winds and rain tonight; more active, snowy weather late week.",
+  "summary": "A cold front carrying a plume of Pacific moisture, known as an atmospheric river, is sweeping across western Washington tonight as the high-pressure ridge that had been overhead shifts east of the Cascades. A drier, cooler break arrives Tuesday night. Forecasters then expect a busy stretch of storms from late Thursday through the weekend, with a cooler trend possibly developing Sunday and Monday.\n\nTonight brings rain spreading across the lowlands, gusty winds, and snow in the Cascades. Gusts near 50 mph are possible on the coast and in Island County. Mason County has a flood watch because the Skokomish River may rise close to flood stage, and soils are already saturated. The bigger story is late in the week, when two strong systems could bring lowland rain, wind, and feet of mountain snow, with the greatest flooding threat Friday night into Saturday.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A cold front brings rain, mountain snow, and wind gusts that ease after midnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Lingering mountain snow in the morning gives way to a drier, cooler afternoon with possible fog in the South Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A weaker front brings a quick round of lowland rain, breezy winds, and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "A brief break Thursday morning gives way to a strong system bringing rain, wind, and heavy mountain snow.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday night into Saturday",
+      "what": "A second strong system brings more lowland rain, wind, and heavy mountain snow, with the best flooding chance.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about tonight's front and the Tuesday drying, while the models agree closely on two strong late-week systems. The Sunday into Monday cooler trend is much less certain, and it is not yet clear whether snow will reach the lowlands.",
+  "hazards": [
+    "Wind advisories tonight for Island County, the northern Puget Sound lowlands, San Juan County, and the Grays Harbor and north coast, ending late tonight or Tuesday morning",
+    "Winter weather advisory for the Cascades through Tuesday morning, with heavy snow at the passes",
+    "Flood watch for Mason County (Skokomish River) and several other western and southern Washington areas, through late Wednesday night",
+    "Gale warnings and small craft advisories on the coastal waters and Strait of Juan de Fuca through Tuesday, with seas up to 17 to 20 feet tonight on the coast",
+    "Landslide risk is nearing threshold levels in parts of western Washington"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture in the sky, often flowing from the subtropical Pacific, that can produce heavy rain and snow when it reaches land."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing a localized area of extra rain or snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which snow is falling. Below it, precipitation falls as rain."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of tiny water droplets that stay liquid below freezing, then freeze on contact with cold surfaces, creating ice on roads and plants."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Many forecast model runs with slightly different starting conditions. When they agree closely, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "Fraser outflow",
+      "definition": "Cold, dry air that drains out of British Columbia's Fraser River valley and can push chilly air into western Washington."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Two strong systems are expected to hit the region late in the week, with heavy mountain snow.",
+      "about": "Thursday into Friday and Friday night into Saturday",
+      "stance": "expected",
+      "quote": "Ensembles are tightly clustered around the idea of a pair of strong systems impacting the region late Thursday night and again later Friday night into Saturday.",
+      "source": "long_term",
+      "signer": "41"
+    },
+    {
+      "claim": "A cooler trend may bring a few snowflakes to the foothills, but this is highly uncertain.",
+      "about": "Sunday into Monday",
+      "stance": "uncertain",
+      "quote": "Much uncertainty exists but a few snow flakes could make their way down to the foothills,",
+      "source": "long_term",
+      "signer": "41"
+    },
+    {
+      "claim": "Widespread heavy snow is not expected in the lowlands at this time.",
+      "about": "Sunday into Monday",
+      "stance": "doubtful",
+      "quote": "Must express, significant widespread snowfall does NOT appear favorable at this time.",
+      "source": "long_term",
+      "signer": "41"
+    }
+  ]
+}

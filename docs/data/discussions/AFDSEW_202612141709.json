@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612141709",
+  "issued": "2026-12-14T17:09:00+00:00",
+  "headline": "Windy, rainy cold front tonight, heavy mountain snow; wet, active week ahead.",
+  "summary": "A weak ridge of high pressure aloft is giving western Washington a brief break today. A stronger cold front from the Pacific arrives tonight, followed by a drier spell Tuesday night. After that, a series of weaker systems keeps the pattern active through the end of the week, with strong westerly winds aloft that favor more mountain snow.\n\nThe front brings a period of heavier rain, gusty south winds, and snow levels dropping sharply, to near 2,500 feet by Tuesday morning. Wind advisories cover the coast and northern Puget Sound, and a winter weather advisory covers the Cascades. Soils are already saturated, so more rain could push some rivers up. Lowland rain returns Wednesday night and again Thursday into Friday, with possible heavy mountain snow. A cooler stretch may follow on Sunday.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Mostly dry, with light rain or drizzle at times as a warm front moves north.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "A cold front brings a brief burst of heavy rain, strong winds, and snow in the mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Rain and mountain snow taper off by midday, with cooler air and a drying trend to follow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night",
+      "what": "A weaker system brings another round of lowland rain and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "Another front brings more lowland rain and mountain snow, with activity easing briefly in between.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about tonight's front and its wind and snow, but less sure about the later part of the week, where the cooler Sunday trend is only suggested by ensemble model runs and how much rain falls will determine flood and landslide risk.",
+  "hazards": [
+    "Wind advisories for the Washington coast, and for northern Puget Sound and the northern San Juan and Whatcom areas, this afternoon and tonight",
+    "Winter weather advisory for the Cascades from Pierce and Lewis counties north to Whatcom and Skagit, with 5 to 10 inches of snow expected",
+    "Flood watch through late Wednesday night for Mason County, the Olympic Peninsula foothills, Olympia and southern Puget Sound, Hood Canal, and parts of southwest Washington",
+    "Gale warnings and small craft advisories on the coastal and inland waters tonight and Tuesday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high pressure in the atmosphere high above the surface, usually bringing drier and calmer weather."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a cooler air mass pushing into warmer air, often bringing a quick burst of rain and gusty winds."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions collide, often producing heavier rain or snow in a limited area."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "QPF (quantitative precipitation forecast)",
+      "definition": "A forecast of how much liquid precipitation, usually rain melted from snow, will fall over an area."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Groups of forecast model runs with slightly different starting conditions, used to gauge how confident forecasters can be in a pattern."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A cooler trend is suggested for Sunday into early next week.",
+      "about": "Sunday into early next week",
+      "stance": "possible",
+      "quote": "ensembles do suggest a cooler trend develops Sunday into early next week.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "The strong westerly flow aloft may bring heavier mountain snow again, especially in the Cascades, into the weekend.",
+      "about": "next weekend",
+      "stance": "possible",
+      "quote": "which may result in heavier snowfall again for the mountains, especially the Cascades.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Localized heavier snow amounts are expected near Stevens Pass.",
+      "about": "tonight into early Tuesday",
+      "stance": "expected",
+      "quote": "localized higher amounts in the vicinity of Stevens Pass",
+      "source": "short_term",
+      "signer": "JD"
+    }
+  ]
+}

@@ -1,10 +1,13 @@
 {
   "date": "2026-12-14",
-  "headline": "Strong cold front brings rain, gusty winds, and mountain snow tonight; wet week ahead.",
-  "summary": "A weak area of high pressure is keeping Monday mostly dry, but a stronger cold front from the Pacific arrives tonight. Once it passes, the air turns cooler and briefly drier. Strong winds high in the atmosphere are steering a series of Pacific systems through the week. Tonight brings a short burst of heavy rain and strong south winds, with gusts near 50 mph along the coast and northern Puget Sound. Snow levels drop sharply, bringing heavy snow to the Cascade passes. Rivers may rise on the heavy rain, and flood watches are posted for parts of western Washington. Drying arrives Tuesday night, then more rain and mountain snow midweek. Another system is likely Thursday into Friday. A cooler trend may follow by Sunday, though it is less certain.",
-  "changes": "",
-  "signature": "fa0ef371f5679024",
+  "headline": "Strong cold front brings wind and rain tonight; big storms late week.",
+  "summary": "A cold front carrying an atmospheric river, a long plume of Pacific moisture, crosses western Washington tonight as a high-pressure ridge shifts east of the Cascades. Expect rain across the lowlands, gusty winds, and snow in the mountains. Soils are already saturated, so a flood watch covers Mason County through late Wednesday. Tuesday turns drier and cooler. The bigger story comes late in the week, when two strong systems could bring lowland rain, wind, and heavy mountain snow, with the greatest flooding threat Friday night into Saturday. A cooler trend may follow Sunday, but that part is much less certain.",
+  "changes": "Compared with the afternoon, the evening discussion puts the greatest flooding threat clearly on Friday night into Saturday and makes the Sunday cooldown less certain, including whether snow reaches the lowlands. Wind and snow advisory timing was also narrowed to end Tuesday morning.",
+  "signature": "a7b75905e1b0d2f4",
   "discussions": [
-    "AFDSEW_202612140957"
+    "AFDSEW_202612140957",
+    "AFDSEW_202612141709",
+    "AFDSEW_202612142311",
+    "AFDSEW_202612150358"
   ]
 }

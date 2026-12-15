@@ -1,0 +1,226 @@
+FXUS66 KSEW 142311
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+311 PM PST Mon Dec 14 2026
+
+.SYNOPSIS...
+A vigorous frontal system will bring rain, mountain snow and 
+windy conditions to Western Washington tonight and early 
+Tuesday. Cooler temperatures and a brief drying trend will 
+return Tuesday night before active weather resumes for the 
+remainder of the week with periods of lowland rain, high surface 
+and possible heavy mountain snow.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH WEDNESDAY NIGHT/...
+The upper-level ridge axis is now well east of the Cascades as
+the pattern progresses. Recent satellite imagery shows a large 
+swath of moisture expanding across the NE PAC as it pushes into
+Vancouver Island and remaining British Columbia. This cold front
+and associated atmospheric river remains on track to progress 
+across W WA later tonight with widespread rainfall, breezy winds
+and mountain snow. As a result, a winter weather advisory will 
+go into effect across the Cascades where 5-10" of snow is in the
+forecast through Tuesday morning. Also, wind advisories are 
+posted for areas along the coast and Admiralty Inlet northwards.
+Gusts upwards of 45 to 50 mph are expected this evening. 
+Overnight lows are slated to fall into the upper 30s to lower 
+40s.
+
+On Tuesday, a convergence zone is favored to develop in the 
+wake of the aforementioned cold front. This feature will likely 
+bring additional mountain snowfall throughout the morning hours 
+as hi-res model guidance has it meandering in the vicinity of 
+both Stevens and Snoqualmie Pass. It'll gradually diminish into 
+the afternoon as 850/925 westerly winds diffuse along with 
+increasing large-scale subsidence provided by a building upper- 
+level ridge. Here, the weather will trend more benign as 
+conditions dry out. High temperatures won't stray too far from 
+average with values upper 40s and lows in the lower to mid 30s. 
+With surface high pressure and weak flow, can't rule out areas 
+of fog developing, especially across South Sound. Freezing temps
+in this area may result in freezing fog.  
+
+Pattern progression on Wednesday as the upper-level ridge axis 
+will be well west of the area - over the Intermountain West. 
+The next frontal boundary will loom offshore before arriving at 
+the coast around midday then spreading inland throughout the 
+afternoon. Not as vigorous as its predecessor but it'll bring an
+additional shot of lowland rain, breezy winds, and mountain 
+snow. Disruptions nor impacts are expected with this system. 
+It'll be a quick hitter as the front will be off and away 
+towards the night hours. Highs will top out in the mid 40s with 
+overnight lows in the upper 30s to lower 40s.
+ 
+
+&&
+
+.LONG TERM /THURSDAY THROUGH MONDAY/...
+Transient ridging on Thursday morning. Then our attention turns
+toward the end of the week. Ensembles are tightly clustered 
+around the idea of a pair of strong systems impacting the region
+late Thursday night and again later Friday night into Saturday.
+In addition to plentiful lowland rain and wind, mountain 
+snowfall potential looks impressive with these with totals being
+measured in feet. The NBM is showing strong probabilities for 
+snowfall exceeding 1 to 2 feet during a 48 hour period ending 
+Saturday afternoon. In addition, ensembles do suggest a cooler 
+trend develops Sunday into Monday as models hint at the
+development of weak Fraser Outflow. Much uncertainty exists but
+a few snow flakes could make their way down to the foothills,
+possibly lowland locations if PoPs align. Must express,
+significant widespread snowfall does NOT appear favorable at
+this time. 
+
+41
+
+&&
+
+.AVIATION...
+Ceilings have mostly improved to MVFR or low-end VFR across the 
+region this afternoon. Some light showers/drizzle remains, most 
+notably along the Olympic Peninsula, and this will continue at times 
+through the evening. Ceilings will continue to remain low this 
+evening and overnight as a cold front moves through the area, also 
+bringing with it a round of steadier rain. Following the frontal 
+passage, after around 09-12Z, ceilings improve to VFR area-wide. The 
+only exception would be the development of a convergence zone, which 
+may keep some precipitation and lower ceilings in the forecast 
+through late Tuesday morning for locations such as PAE and 
+potentially BFI/SEA if it sinks far south enough. A few showers 
+persist elsewhere into Tuesday morning, with mostly dry and VFR 
+conditions Tuesday afternoon and onward. 
+
+Winds will continue to slowly increase this evening, peaking late 
+this evening with the frontal passage. Winds 15-25 kt with gusts to 
+25-35 kt, up to 40 kt at BLI/HQM by 09Z Tue. Winds will continue to 
+be gusty into Tuesday morning but will ease later in the day.
+
+KSEA...MVFR to VFR cigs this afternoon with light showers/drizzle in 
+the vicinity through this evening. A round of steadier rain will 
+bring MVFR cigs through around 09-10Z this evening as a cold front 
+moves through. VFR cigs are expected to prevail through most of the 
+rest of the TAF period. A convergence zone will develop well north 
+and east of the terminal but could bring some scattered lower 
+ceilings at times through late Tuesday morning. South winds 10-15 kt 
+will increase to around 15-20 kt, with gusts up to 25-30 kt through 
+09Z ahead of the frontal passage. Winds switch to SW/W behind the 
+front, with gusts up to 18-20kt through around 16Z, after which 
+winds continue to ease.
+
+62
+
+&&
+
+.MARINE...
+A cold front currently offshore will move across the coastal waters 
+overnight tonight. Winds will continue to increase across the area 
+this afternoon, peaking late this evening and overnight as the front 
+moves through. Gale warnings remain in effect for all the area 
+waters through early Tuesday morning. Behind the front, strong 
+onshore flow will ensue, with enhancement through the Strait of Juan 
+de Fuca, therefore the gale warning for the central and eastern 
+Strait will remain in effect through late Tuesday morning. Seas will 
+also continue their upward trend today, peaking at around 17-20 ft 
+overnight with the strongest winds. Seas will slowly ease on Tuesday 
+and may briefly dip below 10 ft for the inner coastal waters Tuesday 
+night and early Wednesday before another cold front moves through 
+the area on Wednesday. The threat for Wednesday will be primarily 
+for the coastal waters and the eastern Strait as south/southeasterly 
+winds increase with the frontal passage, but gales are unlikely with 
+this system (10-35% chc). Seas will also briefly rise to around 12-
+15 ft on Wednesday, but will ease again Wednesday night.
+
+More impactful weather is expected Thursday into early Friday with 
+another round of gales as a system moves through, and seas look to 
+build as high as 20-25 ft by Friday. Winds will be slow to ease and 
+likely remain elevated through the weekend as additional weather 
+systems move through the area.
+
+62
+
+&&
+
+.HYDROLOGY...
+A Flood Watch remains in effect for Mason County
+due to a rise on the Skokomish River expected tonight into
+Tuesday with the next round of QPF. At this time, the Skokomish
+River is expected to remain below minor flood stage. However 
+additional rainfall amounts between 1.00-1.50" tonight, along
+with snow levels around 5500 feet, may push the Skokomish River
+near flood stage. A better chance for flooding appears to be
+Friday night - Saturday morning. Additional QPF across the area
+will need to be monitored as well, considering that the 
+landslide indices are nearing or at threshold values for 
+portions of western Washington. Soils are at or near saturation.
+
+JD
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 11 PM PST this evening for Island County-
+     Lowlands of Western Skagit and Northwestern Snohomish 
+     Counties-Lowlands of Western Whatcom County-San Juan 
+     County.
+
+     Winter Weather Advisory from 10 PM this evening to 1 PM PST 
+     Tuesday for Cascades of Pierce and Lewis Counties-
+     Cascades of Snohomish and Northern King Counties-Cascades 
+     of Southern King County-Cascades of Whatcom and Skagit 
+     Counties.
+
+     Flood Watch through late Wednesday night for Foothills of the 
+     Western and Southern Olympic Peninsula-Middle Chehalis 
+     River Valley-Olympia and Southern Puget Sound-Olympics-
+     Southern Hood Canal-Willapa and Black Hills.
+
+     Wind Advisory until 10 PM PST this evening for Grays Harbor 
+     County Coast-Northern Washington Coast.
+
+PZ...Small Craft Advisory until 10 PM PST Tuesday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 4 PM PST this afternoon for 
+     Admiralty Inlet-Northern Inland Waters Including The San 
+     Juan Islands-Puget Sound and Hood Canal-West Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 4 AM to 10 PM PST Tuesday for West 
+     Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 4 AM PST Tuesday for West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 10 AM PST Tuesday for Central U.S. Waters 
+     Strait Of Juan De Fuca-East Entrance U.S. Waters Strait 
+     Of Juan De Fuca.
+
+     Gale Warning until 1 AM PST Tuesday for Admiralty Inlet-
+     Northern Inland Waters Including The San Juan Islands-
+     Puget Sound and Hood Canal.
+
+     Gale Warning until 10 PM PST this evening for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+     Small Craft Advisory from 10 PM this evening to 10 PM PST 
+     Tuesday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From Cape Flattery To 
+     James Island Out 10 Nm-Coastal Waters From James Island 
+     To Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

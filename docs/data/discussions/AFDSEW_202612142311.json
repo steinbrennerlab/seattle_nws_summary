@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202612142311",
+  "issued": "2026-12-14T23:11:00+00:00",
+  "headline": "A strong storm brings rain, wind, and mountain snow tonight, then a stormier end to the week.",
+  "summary": "A large Pacific storm system is approaching western Washington as the upper-level ridge that had been over the area shifts east of the Cascades. A cold front carrying an atmospheric river, a long band of moisture from the Pacific, arrives tonight, followed by a brief drier spell Tuesday night. Forecasters expect a series of systems through the rest of the week, with two strong ones late Thursday and again Friday into Saturday.\n\nTonight means widespread rain, gusty winds, and snow in the Cascade passes, with the strongest gusts along the coast and northern Puget Sound. Tuesday starts with snow over the passes and drying out by afternoon, and fog is possible in the South Sound. Wednesday brings a weaker front with more lowland rain. The end of the week looks wet and windy at lower elevations and could bring very heavy mountain snow. Sunday and Monday turn cooler, but little widespread snow is expected.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A cold front brings widespread rain, breezy to windy conditions, and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Snow lingers over the passes in the morning, then conditions dry out, with fog possible in the South Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A weaker front brings a quick round of lowland rain, breezy winds, and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Thursday night and Friday night into Saturday",
+      "what": "Two strong systems bring plentiful lowland rain and wind, and mountain snow that could reach feet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A cooler trend develops, with only a few snow flakes possible in the foothills.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about tonight's front and the wind and snow it brings, but the two strong systems late this week are only loosely pinned down, and the cooldown Sunday into Monday is very uncertain.",
+  "hazards": [
+    "Wind advisory tonight for the Island County, Skagit and Snohomish lowlands, Whatcom lowlands, and San Juan County, and for the Grays Harbor and northern coast",
+    "Winter weather advisory for the Cascades from tonight until early Tuesday afternoon, with 5 to 10 inches of snow forecast",
+    "Flood watch for Mason County because the Skokomish River may rise near flood stage tonight into Tuesday",
+    "Flood watch through late Wednesday night for several areas, including the Olympics, the Chehalis valley, southern Puget Sound, and Hood Canal",
+    "Gale warnings and small craft advisories for area waters through Tuesday"
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the tropics or subtropics toward the coast, often producing heavy rain and snow."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "An elongated area of high pressure high in the atmosphere, usually bringing drier and calmer weather when it passes overhead."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often causing a focused area of showers or snow, sometimes over the passes."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which snow falls. When the snow level is high, mountain passes get snow while lowlands get rain."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of droplets that turn to ice when they touch cold surfaces, which can coat roads and objects with a thin layer of ice."
+    },
+    {
+      "term": "Fraser outflow",
+      "definition": "Cold, dry air that flows out of British Columbia through the Fraser River valley and can bring cold air into western Washington."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Two strong systems are expected to arrive late Thursday night and again Friday night into Saturday, bringing heavy mountain snow.",
+      "about": "Late Thursday night and Friday night into Saturday",
+      "stance": "expected",
+      "quote": "Ensembles are tightly clustered around the idea of a pair of strong systems impacting the region",
+      "source": "long_term",
+      "signer": "41"
+    },
+    {
+      "claim": "Flooding is more likely Friday night into Saturday morning than earlier this week.",
+      "about": "Friday night - Saturday morning",
+      "stance": "possible",
+      "quote": "A better chance for flooding appears to be Friday night - Saturday morning.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Widespread heavy snow looks unlikely for the Sunday and Monday cooldown, though a few flakes may reach the foothills.",
+      "about": "Sunday into Monday",
+      "stance": "doubtful",
+      "quote": "significant widespread snowfall does NOT appear favorable at this time.",
+      "source": "long_term",
+      "signer": "41"
+    }
+  ]
+}
