@@ -1,0 +1,182 @@
+FXUS66 KSEW 152322
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+322 PM PST Tue Dec 15 2026
+
+.SYNOPSIS...
+Mostly dry conditions tonight. A cold front will move across 
+the area tomorrow for a brief spell of rain and light high-elevation
+snow. Another system Thursday brings lowland rain and mountain 
+snowfall through the latter half of the day. Active pattern 
+continues through the weekend with increasing zonal flow aloft
+bringing continuous systems through the area and troughing 
+developing early next week for cooler conditions.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH THURSDAY NIGHT/...
+Mostly dry conditions this afternoon with clouds continuing
+mainly over the Cascades, with mostly sunny skies through this
+evening. Areas of fog will be possible in places, most likely
+through the South Sound where winds will be lightest. Low
+temperatures cooler tonight, in the low to mid 30s.
+
+A relatively weaker cold front will approach western Washington
+tomorrow morning and move across the area through the latter
+half of the day. It will be a fast mover--in eastern Washington
+by Wednesday evening--so precipitation amounts will be
+relatively light and not pose any significant hydrologic
+impacts. Snow amounts through the passes will be on the order
+1-3" with snow levels above 1500-2000 ft. High temperatures in
+the mid to upper 40s.
+
+Scattered showers will continue behind the frontal passage
+Wednesday night into early Thursday for some additional light
+mountain snowfall. Wednesday night lows a bit warmer with more
+cloud cover, in the upper 30s to low 40s.
+
+More significant rain fall will begin to arrive during the
+latter half of the day on Thursday as a warm front moves through
+the area. Snow levels will rise briefly to around 4000-5000 ft
+by Thursday night when the bulk of the heaviest precipitation
+moves across the area. Highs will warm back up to the upper 40s
+to near 50, with lows in the low to mid 40s.
+
+&&
+
+.LONG TERM /FRIDAY THROUGH TUESDAY/...
+Snow levels will lower back below pass level by Friday morning,
+beginning an extended period with several rounds of
+precipitation Friday through this weekend as zonal flow aloft
+directs several systems towards the region. Probabilities remain
+very high for greater than 1' through all Cascade Passes, and
+for greater than 2' for passes above 4000', including Stevens
+and White Passes. This period will also bring continued lowland rainfall
+at times into the weekend, resulting in a slowly increasing
+landslide threat due to saturated soils. A high surf threat also
+exists Friday into Saturday as longer period wave groups arrive
+to the coastal waters with wave heights building above 20 feet.
+Additional wave systems will keep seas elevated through much of
+Saturday, with higher confidence in waves subsiding into 
+Sunday.
+
+Troughing deepens across BC on Sunday before a deeper trough
+progresses over the Pacific Northwest early next week. A cooler
+trend is the result Sunday into Monday. This pattern may create
+weak Fraser River outflow with high pressure over central
+British Columbia, in addition to troughing overhead suggesting 
+cooler temperatures. Ensembles are more confident in the 
+temperature forecast than the precipitation forecast as a low 
+pressure system moving by to the south may bring some moisture
+to the area Sunday night into Monday. Probabilities for 
+measurable (0.1") snow are low but non-zero across much of the 
+lowlands (25-50%) from Sunday night into Monday morning, but 
+probabilities for greater than one inch of accumulation is very 
+low (less than 10%) for locations below 500 ft. Confidence 
+increases for cooler temperatures into the middle of the week 
+with highs in the mid 30s to near 40 and lows in the mid 20s to 
+low 30s, also confidence for drier conditions in the lowlands as
+well.
+
+62
+
+&&
+
+.AVIATION...
+Skies will continue to remain VFR through the afternoon and evening 
+with brief high pressure over the terminals. The next occluded front 
+will move through during the day Wednesday. Mid level cloud coverage 
+will move in ahead of the front overnight. The depth of coverage of 
+the ceilings will limit the potential for fog and/or mist to 
+primarily the south interior, where winds will decrease to 5 kt or 
+less overnight (remaining areas see winds 5-10 kt). Winds will shift 
+to the southwest in the afternoon, and become gusty along the 
+pacific coast and interior for a few hours (highest gusts over 30 kt 
+will be in the north interior). MVFR becomes likely region-wide 
+after 18Z as the line of rain moves through. Heavier rain bands may 
+result in brief IFR visibilities.
+
+KSEA...VFR through late Wednesday morning, with rain arriving 18-
+21Z, and ceilings lowering to MVFR afterwards. Heavier rain bands 
+may drop visibilities briefly down to IFR. Southeast winds 
+decreasing to 5 kt tonight, switching to the southwest Wednesday and 
+becoming gusty afternoon (max gusts around 20-25 kt).
+
+HPR
+
+&&
+
+.MARINE...
+Winds have eased across the area waters this afternoon, with
+seas over the coastal waters around 12-14 ft also slowly easing
+tonight. A cold front will move through the waters on Wednesday
+for the next round of hazardous weather. Seas will increase back
+to around 12-15 ft by Wednesday afternoon. Winds will increase
+overnight tonight, peaking as the front passes through in the
+afternoon. Gale force gusts will be most likely in the outer
+coastal waters and the East Entrance to the Strait of Juan de
+Fuca with the southeasterly winds, with Small Craft Advisories
+in the adjacent zones. Winds and seas will briefly ease 
+Wednesday night into early Thursday before a series of stronger 
+systems move through the coastal waters Thursday through the 
+weekend. Winds will begin to increase early Thursday, peaking 
+Thursday evening into early Friday for another round of 
+potential gale force southeasterly winds across most of the 
+coastal waters. Seas will also build above 15-17 feet on 
+Thursday, with seas peaking late Friday at 19-22 feet. Winds and
+seas will remain elevated through the weekend as additional 
+systems move through the area.
+
+62
+
+&&
+
+.HYDROLOGY...
+The Skokomish River continues to fall with dry conditions
+through early Wednesday. Additional rises are forecast, most
+notably with the heavier precipitation and higher snow levels 
+Thursday night into Friday, through additional low-elevation 
+rainfall through the weekend will keep the risk for flooding 
+continuing through then. Snow levels lower below 2000 ft 
+Saturday into Sunday, which will lower the risk for flooding 
+going into next week with cooler and drier conditions.
+
+62
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...None.
+PZ...Small Craft Advisory until 1 AM PST Wednesday for Grays Harbor 
+     Bar-West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 8 AM to 6 PM PST Wednesday for East Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 8 AM to 6 PM PST Wednesday for 
+     Admiralty Inlet-Northern Inland Waters Including The San 
+     Juan Islands.
+
+     Small Craft Advisory until 1 PM PST Wednesday for Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville Out 
+     10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm.
+
+     Small Craft Advisory until 4 AM PST Wednesday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm.
+
+     Gale Warning from 4 AM to 1 PM PST Wednesday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm.
+
+&&
+
+$$

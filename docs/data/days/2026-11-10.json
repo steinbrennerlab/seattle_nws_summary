@@ -1,13 +1,10 @@
 {
   "date": "2026-11-10",
-  "headline": "Mild, wet, windy weather through the weekend; brief Monday break, front Tuesday.",
-  "summary": "A warm front is lifting north into British Columbia tonight, pulling in strong, moist southwest winds and rain. A cold front stalls offshore and weakens through Thursday, and a series of Pacific storm systems follows, with one arriving Thursday night and another around Sunday. A brief Monday lull is only likely, before another front arrives Tuesday. For most people this means mild, mostly wet weather, with the heaviest rain on the coast and Olympics and snow in the high mountains. Gusty south winds, with gusts near 50 mph, hit the coast and north interior tonight and ease Wednesday afternoon. Wednesday is mild, in the 60s. The Friday storm brings strong coastal winds and more lowland rain, and the Skokomish River, already running high, could flood.",
-  "changes": "Compared with the afternoon discussion, the storm timing has been refined: one system now arrives Thursday night, another comes around Sunday, and a Tuesday front follows a likely Monday lull. The flood watch for the Skokomish River has been upgraded to a river flood warning because the river is rising after heavy rain.",
-  "signature": "abe7565e98e995b3",
+  "headline": "Wet, windy stretch through the weekend, brief Monday break, another front Tuesday.",
+  "summary": "A warm front lifts north tonight, bringing moist southwest winds and rain. A cold front then stalls offshore and weakens by Thursday, and a string of Pacific storms takes over, one arriving Thursday night and another Sunday. A brief lull is likely Monday, then a new front Tuesday. Mild, mostly wet weather, with the heaviest rain along the coast and Olympics and snow in the high mountains. Gusty south winds hit the coast and north interior tonight and ease Wednesday afternoon, with Wednesday in the 60s. A Friday storm could bring strong coastal winds and more lowland rain, and the high Skokomish River could flood. Forecasters are fairly confident in the overall pattern, but the Friday storm's track is uncertain.",
+  "changes": "",
+  "signature": "1efb4a25fa9d67d0",
   "discussions": [
-    "AFDSEW_202611101121",
-    "AFDSEW_202611101736",
-    "AFDSEW_202611102247",
     "AFDSEW_202611110550"
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612152322",
+  "issued": "2026-12-15T23:22:00+00:00",
+  "headline": "Brief showers Wednesday, then wet, mountain-snowy weekend; cooler early next week.",
+  "summary": "Western Washington is under an active, west-to-east flow high in the atmosphere, which steers a string of Pacific weather systems onto the region. A short break comes tonight, then a weak cold front Wednesday and a warmer, wetter system Thursday. Forecasters expect the pattern to stay busy through the weekend. Then a deeper cold dip in the upper atmosphere, called a trough, moves in early next week and brings cooler air.\n\nFor most people, that means mostly dry skies tonight, light rain and snow in the passes Wednesday, and steadier rain and mountain snow Thursday. The weekend looks wet, with heavy snow in the mountain passes, lowland rain that slowly soaks the ground and raises landslide risk, and large surf on the coast. Early next week should be cooler, with drier weather in the lowlands.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly dry, with fog possible in places, especially the South Sound, and chilly lows.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A fast cold front brings brief, light rain and some snow over the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A warm front brings steadier rain later in the day, with snow levels rising briefly.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through this weekend",
+      "what": "Several rounds of rain and heavy pass snow, with rising landslide risk and high surf on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Early next week",
+      "what": "A deeper trough brings cooler temperatures, with lowland precipitation unlikely but not impossible.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about a wet weekend, heavy snow in the passes, and cooler temperatures early next week, but less sure how much precipitation reaches the lowlands then, because ensemble forecasts (groups of model runs) are less certain about rain and snow than about temperature.",
+  "hazards": [
+    "Gale warnings for the eastern Strait of Juan de Fuca and outer coastal waters Wednesday, with small craft advisories on many nearby waters.",
+    "Landslide threat that will slowly grow through the weekend as lowland rain saturates soils.",
+    "Flood risk on the Skokomish River, which is forecast to rise Thursday night into Friday and stay elevated through the weekend.",
+    "High surf on the coast Friday into Saturday, with waves building above 20 feet."
+  ],
+  "glossary": [
+    {
+      "term": "Zonal flow aloft",
+      "definition": "Winds high in the atmosphere blowing mostly west to east, which steer weather systems in a steady line from the Pacific across the Northwest."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere, usually bringing cooler and unsettled weather below it."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a cooler air mass pushing into warmer air, often bringing a short burst of rain or showers."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass sliding over cooler air, usually bringing longer, steadier rain."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of computer forecast runs with slightly different starting conditions, used to show how confident forecasters can be about a prediction."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A deeper trough will move over the Pacific Northwest early next week, bringing cooler temperatures.",
+      "about": "early next week",
+      "stance": "expected",
+      "quote": "a deeper trough progresses over the Pacific Northwest early next week",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Forecasters are less sure about precipitation than temperature early next week.",
+      "about": "early next week",
+      "stance": "uncertain",
+      "quote": "Ensembles are more confident in the temperature forecast than the precipitation forecast",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Landslide risk will slowly build in the lowlands as rain soaks the ground through the weekend.",
+      "about": "Friday through this weekend",
+      "stance": "expected",
+      "quote": "resulting in a slowly increasing landslide threat due to saturated soils",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612151016",
+  "issued": "2026-12-15T10:16:00+00:00",
+  "headline": "A wet, breezy stretch through the weekend, with a cooler turn early next week.",
+  "summary": "Forecasters are tracking a steady stream of weather systems arriving from the Pacific. Showers from a cold front are tapering off today, and a weaker front reaches western Washington Wednesday. After that, the steady westerly flow high in the atmosphere keeps storms coming one after another through the weekend. Early next week, a deeper dip in the upper atmosphere is expected to bring cooler air, though the details are still uncertain.\n\nFor most of the region, that means repeated rounds of lowland rain and heavy snow in the Cascades, especially near the passes. Soils are becoming saturated, so landslide risk is growing, and flood watches are in effect for parts of the southwest. Next week turns colder, and snow levels could fall low enough to raise the question of a rain-snow mix in the lowlands.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Morning showers and mountain snow ease, then a drier afternoon with some sunshine and highs in the 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Patchy fog and possible freezing fog in southern Puget Sound, then a weaker front brings rain inland and light snow in the mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A brief dry spell for Puget Sound, then a stronger front brings rain and mountain snow by evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday night through Sunday",
+      "what": "Repeated rounds of lowland rain and heavy Cascade snow, with a growing landslide threat and high surf late Friday into Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A deeper trough brings a cooler pattern, with snow levels dropping and a possible rain-snow mix to watch.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the pattern turns wet through the weekend and cooler early next week, since the model ensembles agree on the broad picture, but they are uncertain about the exact details, especially whether a front or boundary brings a rain-snow mix to the lowlands.",
+  "hazards": [
+    "Winter Weather Advisory for the Cascades until 1 PM today",
+    "Flood Watch through late Wednesday night for the Olympics, foothills, Chehalis Valley, southern Puget Sound, Hood Canal, and the southwest coast; the Skokomish River may crest near flood stage",
+    "Gale Warning for the Strait of Juan de Fuca this morning, with a Small Craft Advisory for Admiralty Inlet",
+    "Gale Watch for coastal waters Wednesday morning",
+    "Landslide threat increasing through the weekend from saturated soils",
+    "High surf late Friday into early Saturday, with seas above 20 feet on the coast"
+  ],
+  "glossary": [
+    {
+      "term": "post-frontal",
+      "definition": "The period just after a cold front has passed, usually with showers and cooler, unstable air."
+    },
+    {
+      "term": "convergence zone",
+      "definition": "A narrow band where winds from different directions meet and lift air, often producing heavy showers or snow in a small area."
+    },
+    {
+      "term": "zonal flow",
+      "definition": "Upper-level winds blowing mostly west to east, which steers storms in a steady sequence across the region."
+    },
+    {
+      "term": "trough",
+      "definition": "A dip in the upper-level atmosphere that usually brings cooler, unsettled weather to the surface below."
+    },
+    {
+      "term": "snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "ensembles",
+      "definition": "Groups of computer model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The pattern turns cooler on Sunday into Monday as a deeper trough moves in.",
+      "about": "Sunday into Monday",
+      "stance": "expected",
+      "quote": "A cooler trend is the result Sunday into Monday.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "A rain-snow mix in the lowlands is possible early next week but needs close watching.",
+      "about": "Sunday into Monday",
+      "stance": "possible",
+      "quote": "Any precipitation transition towards more of a rain/snow mix will need to be monitored, particularly Sunday into Monday.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Lowland snow looks unlikely for Puget Sound, though the pattern still needs monitoring.",
+      "about": "early next week",
+      "stance": "doubtful",
+      "quote": "NBM probabilities for 1\" of snow for Puget Sound remain quite low (5-15%)",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}

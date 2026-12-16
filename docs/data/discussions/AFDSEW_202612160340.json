@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612160340",
+  "issued": "2026-12-16T03:40:00+00:00",
+  "headline": "Brief Wednesday rain, then a wet, stormy stretch through the weekend.",
+  "summary": "A fast west-to-east flow high in the atmosphere is steering a series of weather systems off the Pacific toward western Washington. Forecasters describe the pattern as active: a cold front crosses Wednesday, a warm front follows Thursday, and more systems arrive through the weekend. Early next week, a trough, a dip in the upper atmosphere, is expected to bring cooler air.\n\nFor most people, that means a brief, light round of lowland rain Wednesday, then a wetter stretch from Thursday onward. Rain returns to the lowlands repeatedly, heavy snow falls in the passes, and the soggy ground raises a slowly growing landslide risk. Coastal waves may top 20 feet Friday into Saturday. Temperatures cool early next week, with a small chance of light lowland snow.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly dry and chilly, with lows in the low to mid 30s and some fog possible in the South Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A cold front brings light lowland rain and 1 to 3 inches of snow through the passes, with gale warnings for the Strait and outer coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A warm front brings heavier rain, and snow levels rise to around 4,000 to 5,000 feet Thursday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday through the weekend",
+      "what": "Repeated systems bring lowland rain and heavy pass snow, with high surf Friday into Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "Troughing brings cooler air, with a small chance of light snow in the lowlands.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the wet, active pattern through the weekend and in cooler temperatures early next week, but less sure about how much precipitation falls Sunday night into Monday, since the models disagree on whether a system to the south brings moisture.",
+  "hazards": [
+    "Small craft advisories and gale warnings for the Strait of Juan de Fuca and coastal waters Wednesday",
+    "Gale-force winds possible on coastal waters Thursday evening into Friday",
+    "High surf Friday into Saturday, with waves building above 20 feet on the coast",
+    "Slowly increasing landslide risk from saturated soils through the weekend",
+    "Continued flood risk on rivers such as the Skokomish from repeated rain",
+    "No land watches, warnings, or advisories are in effect"
+  ],
+  "glossary": [
+    {
+      "term": "Zonal flow aloft",
+      "definition": "Winds high in the atmosphere blowing mostly west to east, which steer weather systems in a steady line toward the region."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of relatively low pressure and cooler air in the upper atmosphere, often bringing unsettled weather."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which snow falls, which rises and falls with the temperature of the air."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "A set of forecast model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    },
+    {
+      "term": "Fraser River outflow",
+      "definition": "Cold, dry air that flows out of British Columbia through the Fraser River valley toward the Strait of Georgia and the Puget Sound lowlands."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A cooler trend is expected early next week as a deeper trough moves over the Pacific Northwest.",
+      "about": "Sunday into Monday",
+      "stance": "expected",
+      "quote": "A cooler trend is the result Sunday into Monday.",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "A small chance of light snow exists in the lowlands early Monday, but accumulation is unlikely.",
+      "about": "Sunday night into Monday",
+      "stance": "possible",
+      "quote": "Probabilities for measurable (0.1\") snow are low but non-zero across much of the lowlands",
+      "source": "long_term",
+      "signer": "62"
+    },
+    {
+      "claim": "Forecasters trust the temperature outlook more than the precipitation outlook for early next week.",
+      "about": "Sunday night into Monday",
+      "stance": "uncertain",
+      "quote": "Ensembles are more confident in the temperature forecast than the precipitation forecast",
+      "source": "long_term",
+      "signer": "62"
+    }
+  ]
+}

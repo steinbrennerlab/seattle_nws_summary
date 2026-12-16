@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612151654",
+  "issued": "2026-12-15T16:54:00+00:00",
+  "headline": "Showers ease today, then a wet, snowy pattern from Thursday into the weekend.",
+  "summary": "A busy storm track over the Pacific is driving the pattern. Weather systems are moving west to east high in the atmosphere, which keeps a steady stream of fronts coming ashore through the weekend. Early next week, a deeper trough, a dip in the upper-level winds that pulls in colder air, is expected to move over the Northwest, so forecasters expect a cooler trend.\n\nShowers taper off today, followed by a drier stretch before a weak front brings light mountain snow Wednesday night. From Thursday through the weekend, repeated rounds of lowland rain and heavy snow in the Cascades are likely, and soils will become saturated, raising the risk of landslides. By Monday, colder air could push snow levels down and bring below-freezing temperatures, though whether lowland precipitation turns to a rain and snow mix is still uncertain.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers ease this morning, with mostly dry, partly sunny weather by afternoon and highs in the mid to upper 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Patchy freezing fog is possible in southern Puget Sound, then clouds and rain move in by afternoon with light mountain snow overnight.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Puget Sound gets a brief dry spell early, then a new front from British Columbia brings rain and mountain snow late in the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday night through Sunday",
+      "what": "Steadier, repeated rounds of lowland rain and heavy Cascade snow, with a growing landslide risk and high surf late Friday into Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A cooler trend sets in, snow levels drop, and Monday morning temperatures are likely below freezing away from the water.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in an active, wet pattern from Thursday through the weekend and in cooler temperatures early next week, since model guidance agrees on those broad features. They are less sure about the exact details, especially whether a front draped over Washington brings rain or snow to the lowlands Sunday into Monday, and the chance of measurable snow in Puget Sound is low.",
+  "hazards": [
+    "Winter Weather Advisory until 1 PM today for the Cascades from Whatcom to Pierce County, for snow in the mountain passes.",
+    "Gale and small craft advisories and warnings for the Strait of Juan de Fuca, Admiralty Inlet, and coastal waters, mostly through Wednesday, with strong winds and high seas.",
+    "Gales and small craft winds are likely on the coastal and Strait waters Thursday afternoon into Friday, with seas peaking near 19 to 22 feet Friday.",
+    "Increasing landslide risk from saturated soils as lowland rain continues through the weekend.",
+    "High surf threat late Friday into early Saturday along the coast.",
+    "Possible flooding on the Skokomish River in Mason County as heavier rain returns Thursday into the weekend."
+  ],
+  "glossary": [
+    {
+      "term": "Zonal flow aloft",
+      "definition": "A steady west-to-east flow of air high in the atmosphere that carries weather systems in one after another from the Pacific."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of lower pressure and cooler air high in the atmosphere, which tends to bring unsettled weather and colder temperatures."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which carry moist marine air and weather systems inland."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled water droplets that freeze on contact with cold surfaces, creating a slick, icy coating."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters expect a cooler trend from Sunday into Monday as a deeper trough moves over the Northwest.",
+      "about": "Sunday into Monday",
+      "stance": "expected",
+      "quote": "A cooler trend is the result Sunday into Monday.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Lowland precipitation could shift to a rain and snow mix as snow levels fall, and forecasters will be watching for it.",
+      "about": "Sunday into Monday",
+      "stance": "possible",
+      "quote": "Any precipitation transition towards more of a rain/snow mix will need to be monitored, particularly Sunday into Monday.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Forecasters are unsure about the exact details of a front or boundary over Washington during this period.",
+      "about": "Sunday into Monday",
+      "stance": "uncertain",
+      "quote": "there remains uncertainty regarding the exact details - particularly in regards to any frontal system or boundary draped across WA or northern OR during this period.",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}
