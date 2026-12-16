@@ -1,5 +1,5 @@
 {
-  "judged_through": "2026-12-06",
+  "judged_through": "2026-12-13",
   "credits": [
     {
       "category": "early",
@@ -232,6 +232,64 @@
       "id": "clear:AFDSEW_202612062206:be73ce37",
       "week": "2026-11-30",
       "awarded": "2026-12-09"
+    },
+    {
+      "category": "early",
+      "signer": "HPR",
+      "discussion": "AFDSEW_202612072229",
+      "issued": "2026-12-07T22:29:00+00:00",
+      "quote": "The ensembles are also showing a return to wet conditions on Monday with some potential that another moist conveyor belt transports some moisture back",
+      "claim": "Wet weather may return on Monday as another moisture surge reaches western Washington.",
+      "why": "Seven days ahead, the ensembles flagged a return to wet weather on Monday (Dec 14), and the later Dec 13 and 14 discussions confirm a cold front with an atmospheric river arriving that night.",
+      "id": "early:AFDSEW_202612072229:b8797bb1",
+      "week": "2026-12-07",
+      "awarded": "2026-12-16"
+    },
+    {
+      "category": "early",
+      "signer": "62",
+      "discussion": "AFDSEW_202612100335",
+      "issued": "2026-12-10T03:35:00+00:00",
+      "quote": "highlighting the end of next week through December 21 as a period with a Moderate (40-60%) risk",
+      "claim": "A stormy stretch late next week may bring more heavy rain, snow, and wind, though this is far from certain.",
+      "why": "On Dec 9 forecasters flagged the end of next week as a possible stormy period, and the Dec 13 discussion says ensembles were tightly clustered on a pair of strong storms bringing heavy rain, wind, and mountain snow Friday and Saturday.",
+      "id": "early:AFDSEW_202612100335:871dba37",
+      "week": "2026-12-07",
+      "awarded": "2026-12-16"
+    },
+    {
+      "category": "uncertainty",
+      "signer": "18",
+      "discussion": "AFDSEW_202612101050",
+      "issued": "2026-12-10T10:50:00+00:00",
+      "quote": "Wednesday looks interesting as deterministic models diverge radically in their solutions.",
+      "claim": "Wednesday's weather is highly uncertain, since the models disagree on whether another front arrives or the area stays dry.",
+      "why": "Forecasters doubted what Wednesday would bring because the models diverged radically, and later discussions showed the strong-system scenario did not happen, with only light rain from a cold front on Wednesday and a weaker system that night.",
+      "id": "uncertainty:AFDSEW_202612101050:0484b945",
+      "week": "2026-12-07",
+      "awarded": "2026-12-16"
+    },
+    {
+      "category": "clear",
+      "signer": "18",
+      "discussion": "AFDSEW_202612101705",
+      "issued": "2026-12-10T17:05:00+00:00",
+      "quote": "GFS projects the pattern to continue with yet another frontal system crashing into the area while the ECMWF actually introduces split flow, pushing systems to the north and south",
+      "why": "It names the two models and the specific difference between them (storms keep coming versus storms split around the region), which shows why the Wednesday forecast is uncertain.",
+      "id": "clear:AFDSEW_202612101705:190187fe",
+      "week": "2026-12-07",
+      "awarded": "2026-12-16"
+    },
+    {
+      "category": "clear",
+      "signer": "18",
+      "discussion": "AFDSEW_202612081107",
+      "issued": "2026-12-08T11:07:00+00:00",
+      "quote": "not entirely sure how hard to bite on this newest solution as it is significantly slower than prior runs. At this time, will opt to stick with original timing",
+      "why": "It explains why the forecasters distrust a new, slower model run, what they chose to do about it, and that the forecast would change if the new run keeps showing up.",
+      "id": "clear:AFDSEW_202612081107:2e1a3b72",
+      "week": "2026-12-07",
+      "awarded": "2026-12-16"
     }
   ]
 }

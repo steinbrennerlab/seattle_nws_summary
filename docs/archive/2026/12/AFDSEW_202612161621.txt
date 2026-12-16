@@ -1,0 +1,196 @@
+FXUS66 KSEW 161621
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+821 AM PST Wed Dec 16 2026
+
+.SYNOPSIS...
+A cold front will result in a brief period of lowland rain and 
+light high-elevation snow later today. Another system Thursday 
+brings lowland rain and mountain snowfall. This active pattern 
+continues through the weekend with increasing zonal flow aloft, 
+bringing continuous systems through the area. Troughing developing
+early next week will result in cooler conditions.
+
+&&
+
+.SHORT TERM /TODAY THROUGH FRIDAY/...
+Rain has started to move inland along the Olympic Peninsula 
+this morning, and will continue to spread inland into Puget 
+Sound by midday as a weakening cold front moves across the 
+region. Lowland rain and higher elevation mountain snowfall 
+will continue through this afternoon, with precipitation
+transitioning to scattered showers later this afternoon and
+tonight. Southerly and easterly winds have also started to 
+increase ahead of the front this morning, with conditions 
+becoming breezy area-wide, especially along the Cascade gaps. 
+The strongest winds will be along the Coast, Whidbey Island, and
+the Port Townsend area where gusts between 40 to 50 MPH may 
+occur. For this reason, a Wind Advisory remains in effect for 
+these areas. Winds will also be breezy with gusts of 35 to 45 
+MPH in the vicinity of Bellingham and San Juan Islands as the
+system approaches. Winds will then ease by this evening.
+
+The next frontal system then slowly drifts southwards across
+Western Washington Thursday afternoon into Friday, ushering in a
+more active pattern into the weekend. Southerly winds increase
+once again, particularly north of Everett and along the
+immediate coast, where REFS probabilities for gusts > 45 MPH
+exceed 75% for these areas. Winds generally peak late Thursday
+afternoon through Thursday night. Snow levels with this front
+through Friday AM range 3500 to 4500 feet, resulting in higher
+elevation mountain snowfall. Another frontal system then late
+Friday into the weekend brings more significant mountain
+snowfall, including to the Cascade Passes, as well as periods of
+steadier lowland rain at times. Highs through Friday peaking in
+the mid to upper 40s. 
+
+JD/14
+
+&&
+
+.LONG TERM /FRIDAY NIGHT THROUGH TUESDAY/...
+As noted above, a longer duration period of heavy mountain 
+snowfall is expected, including for the Cascade Passes, late 
+Friday through the weekend. Snowfall rates peak Friday night 
+into Saturday. Total snowfall amounts on the NBM range 18 to 30 
+inches over a 72 hour period through Sunday for the Cascade 
+Passes, heaviest amounts above 4000 feet. If you're traveling 
+over the mountains during this period, continue to monitor the 
+forecast, and be prepared for winter driving conditions. 
+
+Additional hazards include a high surf threat Friday night as
+wave heights build above 20 feet for the Coastal Waters. 
+Additional wave systems will keep seas elevated through much of 
+Saturday, with higher confidence in waves subsiding into Sunday.
+In addition, increasing precipitation will result in a rise in 
+area rivers, with flooding possible on the Skokomish River in 
+Mason County. Refer to the hydrology discussion below for more 
+information.
+
+Troughing deepens across British Columbia Sunday, with deep
+troughing present over the Pacific Northwest early next week.
+Ensembles are consistent in another frontal system tracking into
+Oregon Sunday, although uncertainty exists into the exact track
+and northern extent of precipitation shield into Western 
+Washington. Sunday will need to be monitored in regards to the 
+anafront potential as temperatures slowly cool. Currently, the 
+majority of guidance has the heaviest precipitation focused 
+south of the lowlands of Lewis County. With that said, the 
+cooling trend continues into Monday, and with lingering 
+convective showers in spots, will need to monitor a rain/snow 
+mix for the lowlands. NBM probabilities remain very low for 1" 
+(or more) of snowfall for any of the lowlands Sunday-Monday, 
+mainly less than 15%, with higher probabilities focused in the 
+Cascade Valleys and Foothills (ranging between 30 to 60%). 
+Confidence continues to increase in cooler temperatures next 
+week, with overnight low temperatures dropping into the mid 20s 
+to low 30s for the majority of locations. JD
+
+&&
+
+.AVIATION...
+VFR conditions across the area this morning. A cold front located 
+just offshore will make its way across the area today.
+The main band of rain has moved in along the coast already this 
+morning, expected to move through the interior by around 18-20Z this 
+afternoon. Visibility will be likely lowered with the heaviest rain, 
+with MVFR cigs moving in with or just after the rain begins. Rain 
+will taper off to showers this evening, ending late with mostly dry 
+conditions expected overnight. The lingering moisture will help keep 
+ceilings high-end MVFR to low end VFR in the interior (35-55% chc of 
+MVFR or lower cigs after 02Z Thur), with a higher likelihood of VFR 
+conditions on the coast.
+
+E/SE winds around 5-10 kt will become more S and increase to around 
+10-15 kt, with locally higher speeds and gusts up to 25-30 kt 
+possible Admiralty Inlet and northward (including BLI).
+Winds will ease this evening to around 4-8 kt and remain like so 
+overnight.
+
+KSEA...VFR through late Wednesday morning, with rain arriving 19-
+20Z, and ceilings lowering to MVFR afterwards. Heavier rain may 
+limit visibility at times. Showers will taper off this evening, but 
+ceilings will hover around 3000 ft overnight. Generally southerly 
+winds will continue, increasing from around 5 kt this morning to 
+around 8-12 kt this afternoon. Winds will ease slightly this evening 
+but remain around 4-8 kt overnight.
+
+62
+
+&&
+
+.MARINE...
+Surface high pressure now well inland as the next frontal system 
+arrives. It's currently over the coastal waters and will progress 
+inland as the day continues. Gale warnings are in effect for 
+Admiralty Inlet, East Strait, and Northern Inland waters as well as 
+the outer coastal waters through the evening. Steady rain with this 
+front may also bring down visibilities. Another front will pass 
+through Thursday with similar wind impacts (though with increased 
+likelihood of gales for the inner Coastal Waters, and perhaps more 
+of the interior waters). The pattern will remain unsettled going 
+into the weekend through Saturday, with a brief break Sunday through 
+Tuesday before active returns next week Wednesday.
+
+Seas will likely remain above 10 ft through at least midweek next 
+week. The highest seas will be Friday and Saturday, with seas 
+approaching 18 to 20 ft. Seas will build before the end of the week 
+peak, and decrease the remainder of the weekend into next week. 
+
+HPR/41
+
+&&
+
+.HYDROLOGY...
+A weakening weather system late today brings lighter QPF amounts.
+A more active pattern returns late Thursday into the weekend. 
+Snow levels between 3500 to 5000 feet Thursday into Friday will 
+fall to 1000 feet by late Sunday, and remain low into next week.
+The main river of concern during this time is the Skokomish 
+River in Mason County which may rise above flood stage Friday 
+into the weekend. Although rivers will rise elsewhere, no 
+additional river flooding is expected. The river flooding risk 
+will be lower early next week due to low snow levels and a 
+return to slightly drier conditions. 
+
+Periods of lowland rainfall into the weekend will also result 
+in a slowly increasing landslide threat due to saturated soils.
+
+JD
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 4 PM PST this afternoon for Island County-
+     Lowlands of Western Skagit and Northwestern Snohomish 
+     Counties-Lowlands of Western Whatcom County-Port Townsend 
+     Area-San Juan County.
+
+PZ...Small Craft Advisory until 4 AM PST Thursday for Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville Out 
+     10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-Grays Harbor Bar-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 6 PM PST this evening for Admiralty Inlet-
+     East Entrance U.S. Waters Strait Of Juan De Fuca-Northern 
+     Inland Waters Including The San Juan Islands.
+
+     Gale Warning until 4 PM PST this afternoon for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville 10 To 60 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm.
+
+     Small Craft Advisory from 4 PM this afternoon to 4 AM PST 
+     Thursday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater 10 To 60 Nm.
+
+&&
+
+$$

@@ -1,0 +1,84 @@
+{
+  "id": "AFDSEW_202612161013",
+  "issued": "2026-12-16T10:13:00+00:00",
+  "headline": "Wet, breezy stretch from Wednesday; heavy Cascade snow and colder weather next week.",
+  "summary": "Forecasters are watching a steady, west-to-east flow high in the atmosphere, often called zonal flow, which keeps sending Pacific weather systems onshore one after another. Today's cold front is weakening, and a more active pattern takes over Thursday and continues through the weekend as more fronts arrive. Early next week, a trough, a dip in the upper-level winds, is expected to deepen over the Northwest and pull in cooler air.\n\nFor most people, that means a wet, breezy few days. Expect rain in the lowlands and gusty south winds today and Thursday, with snow in the mountains. The biggest concern is heavy snow over the Cascade passes from late Friday through the weekend, along with high surf on the coast and a rising flood risk on the Skokomish River. Next week turns noticeably colder, with a chance of a rain-snow mix in the lowlands.",
+  "timeline": [
+    {
+      "when": "Wednesday",
+      "what": "A weakening cold front brings lowland rain, gusty south winds, and a Wind Advisory for the Whidbey Island and Port Townsend area.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "A second front drifts south, bringing windy conditions, lowland rain, and mountain snow, with the strongest winds north of Everett and along the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday night through the weekend",
+      "what": "Heavier, steadier systems bring significant snow to the Cascade passes, periods of lowland rain, and high surf on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday through Monday",
+      "what": "A front tracks toward Oregon, and cooler air arrives with possible rain-snow mixes in the lowlands.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the wet, windy weather through Thursday and in the colder air next week, but they are unsure of the exact track of Sunday's front and how far north its rain and snow will reach.",
+  "hazards": [
+    "Wind Advisory for the Whidbey Island and Port Townsend area this afternoon, with gusts of 40 to 50 mph.",
+    "Gale and small craft advisories on coastal and inland waters through Thursday.",
+    "Heavy snow over the Cascade passes from late Friday through the weekend, with winter driving conditions likely.",
+    "High surf on the coast Friday night, with waves building above 20 feet offshore.",
+    "Possible flooding on the Skokomish River in Mason County, plus a growing landslide risk as soils saturate."
+  ],
+  "glossary": [
+    {
+      "term": "snow level",
+      "definition": "The elevation above which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "zonal flow",
+      "definition": "Upper-level winds blowing mostly straight from west to east, which steer weather systems in a row across the region."
+    },
+    {
+      "term": "trough",
+      "definition": "A dip in the high-altitude wind pattern that usually brings cooler, unsettled weather to the area beneath it."
+    },
+    {
+      "term": "anafront",
+      "definition": "A cold front in which cold air slides in underneath warmer air, often producing a mix of rain and snow."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A combined forecast built by merging several computer weather models into one set of numbers."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters have growing confidence that next week will be notably cooler.",
+      "about": "next week",
+      "stance": "expected",
+      "quote": "Confidence continues to increase in cooler temperatures next week",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "The exact track of Sunday's front, and how far north its rain reaches, is still unclear.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "uncertainty exists into the exact track and northern extent of precipitation shield into Western Washington",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "The Skokomish River could flood as heavy rain arrives.",
+      "about": "Friday into the weekend",
+      "stance": "possible",
+      "quote": "flooding possible on the Skokomish River in Mason County",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}

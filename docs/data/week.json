@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-08",
-  "end": "2026-12-14",
-  "headline": "A wet Pacific storm train held all week, with timing and strength shifting",
-  "summary": "The week began with an atmospheric river (a long plume of moisture from the Pacific) driving two storms across western Washington. Forecasters expected heavy rain, wind and mountain snow through Thursday, then a drier weekend. That quiet weekend did not last. Forecasters first mentioned storms for Sunday and Monday only as a hint in the computer models, but by Wednesday they expected a Sunday system with rain, wind and mountain snow. By Thursday they were calling for a wetter, windier Sunday-to-Tuesday stretch. Through all of this they stayed fairly confident that Saturday would be dry and cool, and that a stronger storm would arrive Monday night into Tuesday.\n\nThe main uncertainty was what would happen after that. Forecasters repeatedly said Wednesday and later were unclear. The models disagreed about whether a strong storm or a weakened one would arrive, and whether another atmospheric river would follow late in the week. Rain totals for the Monday-Tuesday storm were trimmed slightly over the weekend. Even so, the ground was already saturated, so flood and landslide worries stayed in place, especially near the Skokomish River and on the Olympics. By Monday, a cold front was set to bring a short burst of heavy rain, gusts near 50 mph, and heavy snow in the Cascade passes tonight. Forecasters then expected more rain and mountain snow midweek, and another system Thursday into Friday. A cooler turn by Sunday is possible but less certain.",
+  "start": "2026-12-10",
+  "end": "2026-12-16",
+  "headline": "A stormy Pacific pattern set in, with colder air now expected early next week.",
+  "summary": "At the start of the week, forecasters saw a cold, showery break followed by a moisture plume from the Pacific, an atmospheric river, arriving Sunday through Tuesday. That basic call held all week. A brief ridge of high pressure gave a short dry spell Monday, then a strong cold front brought a wet, windy night into Tuesday, with rain in the lowlands and snow in the mountains. Soaked ground kept flooding and landslide concerns alive, especially on the Skokomish River. Forecasters kept trimming rain totals a little, and the Wednesday outlook flipped between a strong storm and a weak one before settling on a weak, brief system.\n\nBy midweek the focus moved to a steady west-to-east jet stream, the fast river of wind high in the atmosphere, sending storms in one after another. Forecasters now expect rain and gusty wind Wednesday and Thursday, then heavy Cascade pass snow and steadier lowland rain from Friday through the weekend, with high surf on the coast. The weekend flood watches faded from the forecast as the nearest storms looked weaker. Flood risk on rivers like the Skokomish remains, though. Early next week, a deep dip in the upper-level winds is expected to bring much colder air, with a chance of rain mixing with snow in the lowlands. Forecasters are fairly confident in the wet pattern and the cooldown, but unsure how far north Sunday's system reaches and how much rain it brings.",
   "turning_points": [
     {
-      "date": "Wed Dec 9",
-      "what": "A quiet weekend gave way to a Sunday storm, and heavy rain through Friday became a short, intense Thursday burst."
-    },
-    {
       "date": "Thu Dec 10",
-      "what": "The outlook turned wetter, with an atmospheric river expected Sunday to Tuesday and new river and landslide concerns."
-    },
-    {
-      "date": "Fri Dec 11",
-      "what": "The weekend picture sharpened, but models began to disagree on whether a strong storm would reach the area midweek."
+      "what": "The outlook grew wetter: an atmospheric river was added for Sunday through Tuesday, with rising snow levels and flood and landslide warnings."
     },
     {
       "date": "Sun Dec 13",
-      "what": "Rain totals were trimmed slightly, but wind and gale warnings were added and the flood watch was extended."
+      "what": "Attention turned to two strong storms late in the week. Rain totals were trimmed, but wind advisories and a longer flood watch were added."
+    },
+    {
+      "date": "Mon Dec 14",
+      "what": "The greatest flood threat was placed on Friday night into Saturday, and the cooldown after that became less certain."
+    },
+    {
+      "date": "Tue Dec 15",
+      "what": "Flood watches and the winter weather advisory dropped out, and the lowland snow chance softened to a small chance of light snow early next week."
     }
   ],
-  "signature": "2b0a80c9ca5693c0",
-  "written": "2026-12-14"
+  "signature": "bd9e9699308087df",
+  "written": "2026-12-16"
 }
