@@ -1,10 +1,11 @@
 {
   "date": "2026-12-17",
-  "headline": "Wet, windy today; heavy mountain snow and a cold snap arrive next week.",
-  "summary": "A cold front is moving south across western Washington today, bringing rain to the lowlands, snow to the high mountains, and gusty winds. The wet, unsettled pattern continues from Friday into Saturday, with heavy snow expected in the mountain passes. A low-pressure system heading toward Oregon on Sunday adds uncertainty, since forecasters are unsure how much rain and snow will reach us. Early next week, a dip in the high-altitude winds brings the season's coldest air and freezing overnight lows. Today's strongest winds could cause tree damage and power outages on the northern coast and north of Whidbey Island. Saturated soils raise landslide risk, and Olympic rivers could reach flood stage this weekend.",
-  "changes": "",
-  "signature": "17d3d049e97338d0",
+  "headline": "Wet, windy today; heavy Cascade snow Friday and Saturday; much colder next week.",
+  "summary": "A cold front is moving south across western Washington today, bringing rain to the lowlands, snow to the high mountains, and strong south winds. Pacific weather systems keep it wet and unsettled through Saturday, with heavy snow in the Cascade passes. A low heading toward Oregon on Sunday is uncertain: forecasters aren't sure how strongly it will develop, which affects where the heaviest rain falls and whether some areas see snow. Early next week, a trough (a dip in the upper-level winds) brings the coldest air of the season, with lows near or below freezing. Rain is saturating soils, raising landslide and flood concerns, especially in the Olympics and southern Puget Sound. The most immediate worry is wind on the north coast and north of Whidbey Island.",
+  "changes": "The 10:50 AM update upgraded the Cascade pass watch to a warning and added a gale watch for the eastern Strait of Juan de Fuca, while forecasters became somewhat less confident in the cooling trend early next week. The flood watch area was also adjusted to focus on the Olympics, southwest Washington, and southern Puget Sound.",
+  "signature": "156f930773fe80ca",
   "discussions": [
-    "AFDSEW_202612171057"
+    "AFDSEW_202612171057",
+    "AFDSEW_202612171850"
   ]
 }

@@ -1,0 +1,259 @@
+FXUS66 KSEW 171850
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+1050 AM PST Thu Dec 17 2026
+
+.UPDATE...
+The Winter Storm Watch in the Cascades has been replaced by a
+Winter Storm Warning, valid from this afternoon through Sunday
+afternoon. The heaviest snow is expected to fall on Friday night
+into Saturday. Otherwise, no other major forecast changes have
+been made this morning. 
+
+&&
+
+.SYNOPSIS...
+A frontal system will moves southwards across the
+region today with increasing lowland rain, high elevation
+mountain snow, and breezy winds. Zonal flow Friday into Saturday
+with continued unsettled weather and heavy mountain snowfall. A
+frontal system moves into Oregon on Sunday with the potential
+for additional precipitation. Cooler trend in temperatures next
+week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH SATURDAY/...
+Precipitation increases late this morning into the afternoon as
+the next frontal system shifts southwards. Steadiest rainfall 
+arrives for the majority of the region this evening through 
+tonight. South winds also increase this morning, peaking this 
+afternoon and evening with the frontal system. Wind gusts are 
+expected to be strongest along the northern coast, and from 
+Whidbey Island northwards, where gusts of 40 to 50 MPH are 
+expected. Elsewhere, breezy south winds are forecast, with gusts
+peaking 25 to 40 MPH. Localized tree damage and power outages 
+are possible. Snow levels around 3500 feet today rise to 5000 
+feet tonight as the bulk of the precipitation moves through, 
+resulting in high elevation mountain snowfall.
+
+Increasing zonal flow aloft Friday into Saturday night results
+in continued unsettled conditions and periodic lowland rain. The
+main hazards Friday into the weekend is heavy mountain snowfall.
+Snow levels fall to 3000 feet on Friday, and remain below pass
+level into the weekend with strong westerly flow. Total
+snowfall amounts for the Cascade Passes Friday through Saturday
+night range 18 to 30 inches, with the heaviest snowfall rates
+Friday night into Saturday. A Winter Storm Watch remains in
+effect for the Cascades, with a Winter Weather Advisory in
+effect for the Olympics. If you're traveling during this period,
+be prepared for winter driving conditions over the Cascade
+Passes and monitor WSDOT for road information. 
+
+Another hazard late Friday into Saturday is high surf conditions
+along with coast, as wave heights build above 20 feet. A High
+Surf Advisory has been issued for this period. In addition,
+increasing rainfall amounts will increase the landslide threat 
+going into the weekend as soils continue to saturate.
+
+&&
+
+.LONG TERM /SATURDAY NIGHT THROUGH WEDNESDAY/...
+Unsettled
+conditions continue Saturday night with additional mountain
+snowfall at times. Uncertainty increases in ensembles Saturday
+night through Sunday in regards to the upper level pattern and
+positioning of a frontal system draped over WA/OR border,
+resulting in the exact location of heaviest precipitation during
+the overnight hours. Complicating the forecast further is the
+existence of a developing surface low offshore that tracks into
+Oregon on Sunday. Differences exist in the ensembles as to the
+extent this system undergoes cyclogenesis as it approaches the
+Oregon coast. These subtle variations are shown well on Clusters
+Analysis, with GEFS showing a weaker development of the system,
+and thus a more progressive pattern (confining precip mainly
+south of the CWA), and EPS a bit stronger in the individual 
+members. The main impact from this is the concern for rain to 
+transition to snow for a localized region due to heavier 
+precip rates and a period of diabatic cooling (although sfc
+temps are marginal). Unsurprisingly, the ECMWF EFI SOT (Shift 
+of Tails) include values greater than 1, which indicates a 
+small subset of ensemble members fall outside of climo - 
+although there remains high uncertainty. However, the more 
+progressive GEFS pattern would keep the majority of 
+precipitation south of the CWA (with continued snow for the 
+south Cascades). Given the large spread in ensembles, and 
+extremely marginal setup and surface temperatures, it will be 
+important to continue to monitor this period. 
+
+Subtle surface lows under the persistent troughing also may 
+also lead to additional chances for localized rain/snow showers
+early next week (particularly in any convergence zone or 
+upslope flow along the northern Olympics). NBM probabilities for
+over 1" of snow (during 48 hour period through 0400 Tuesday) 
+have slightly risen to 10 to 25% for the majority of locations 
+around Puget Sound, and higher probabilities in the Cascade 
+Valleys and Foothills. 
+
+All in all, there is relatively high confidence in a cooling 
+trend early next week as troughing digs across the Pacific 
+Northwest. Overnight lows are expected to drop at or below
+freezing for most locations at least both Tuesday and Wednesday
+morning - the coldest temperatures so far this season. JD
+
+&&
+
+.AVIATION...
+Zonal flow aloft across western Washington early this
+morning along with a mixed bag of ceilings over most terminals 
+due to scattered shower activity. Mostly a mix of MVFR/IFR, with
+locations on the coast seeing VFR. An system will approach the
+area later this morning bringing widespread rain and breezy 
+southerly winds, which will keep conditions deteriorated at 
+most terminals across the area (MVFR/IFR). Additionally, rain 
+could be heavy at times, especially throughout the afternoon, 
+which could lead to reductions to vsbys, generally around 3 to 6
+SM. Could see even lower vsbys at OLM and areas along the 
+coast. Expect these conditions to continue into the early 
+evening hours. Southerly winds this morning 5 to 10 knots,
+increasing after 20z-22z with sustained 10 to 15 knots and gusts
+up to 25 to 30 kts for most of the area. 
+
+KSEA...MVFR conditions early this morning in scattered rain
+showers. Latest guidance suggests MVFR conditions will continue
+throughout majority of the TAF period as an incoming system
+entering early this afternoon will keep conditions low with
+additional rain at the terminal (20-25% chance of IFR). 
+Reductions in vsbys very possible in heavier showers this 
+afternoon to 4 to 6 SM at times. Southerly winds 8 to 12 knots
+this morning, increasing to sustained 13 to 16 knots, with gusts
+up to 25 kts after 21z-23z. Winds will remain elevated
+throughout the evening. 
+
+Mazurkiewicz
+
+&&
+
+.MARINE...
+A frontal system will pass through the area waters this
+afternoon into the evening. Southerly winds will increase 
+rapidly over the coastal waters this afternoon, with Gale 
+Warnings posted for all coastal water zones until this evening. 
+Additionally, southerly winds will also increase over interior 
+water zones, leading to a Gale Warning for the Eastern Entrance 
+of the Strait, the Northern Inland Waters, Admiralty Inlet, and
+the Puget Sound and Hood Canal Zone. Winds will ease late this 
+evening, as a post-frontal westerly push down the Strait of Juan
+De Fuca will transpire. At this time, latest guidance suggests 
+a 40% chance of gale force gusts during the post- frontal push, 
+so have issued a Gale Watch for the Central and East Entrance of
+the Strait of Juan De Fuca. Winds will ease by Friday, where a 
+Small Craft Advisory will follow for all coastal water zones, 
+mainly due to elevated seas. 
+
+Coastal seas generally 10 to 12 feet this morning, and will
+build later this afternoon to 12 to 15 feet. By this evening,
+seas will be generally around 15 to 18 feet, remaining
+throughout Friday. Seas will then approach 18 to 21 feet by
+early Saturday (the highest seas will be located in the very
+outer coastal water zone). Seas will start to decrease on
+Sunday but will remain above 10-12 feet. 
+
+Mazurkiewicz
+
+&&
+
+.HYDROLOGY...
+A series of weather systems beginning tonight will
+bring periods of moderate to heavy precipitation across the 
+Olympics including the Skokomish River basin. Snow levels will 
+start off around 5,000 to 6,000 feet before falling to 2,500 
+feet by Saturday morning. Total rainfall amounts are expected to
+range between 2 to 4 inches throughout the duration of this 
+event. As a result, the Skokomish River will begin to rise on 
+Friday with potential to reach flood stage this weekend. A flood
+watch is in effect late Thursday night through Sunday 
+afternoon. Conditions will trend drier and much, much cooler 
+into early next week. Snow levels are slated to fall well below 
+1,000 ft Sunday night through Wednesday morning. 
+
+Periods of lowland rainfall into the weekend will also result in a 
+slowly increasing landslide threat due to saturated soils.
+
+JD/41
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning from 4 PM this afternoon to 4 PM PST 
+     Sunday for Cascades of Pierce and Lewis Counties-Cascades 
+     of Snohomish and Northern King Counties-Cascades of 
+     Southern King County-Cascades of Whatcom and Skagit 
+     Counties.
+
+     Wind Advisory until 10 PM PST this evening for Island County-
+     Lowlands of Western Skagit and Northwestern Snohomish 
+     Counties-Lowlands of Western Whatcom County.
+
+     Flood Watch from 7 PM PST this evening through Sunday 
+     afternoon for Foothills of the Western and Southern 
+     Olympic Peninsula-Middle Chehalis River Valley-Olympia 
+     and Southern Puget Sound-Olympics-Southern Hood Canal-
+     Willapa and Black Hills.
+
+     Winter Weather Advisory from 10 AM Friday to 10 AM PST Sunday 
+     for Olympics.
+
+     Wind Advisory until 7 PM PST this evening for Northern 
+     Washington Coast.
+
+     High Surf Advisory from 1 PM Friday to 10 AM PST Saturday for 
+     Grays Harbor County Coast-Northern Washington Coast.
+
+PZ...Small Craft Advisory until 4 AM PST Friday for Grays Harbor 
+     Bar.
+
+     Gale Warning until 9 PM PST this evening for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Gale Watch from this evening through Friday morning for 
+     Central U.S. Waters Strait Of Juan De Fuca-East Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until 10 PM PST this evening for East Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning until midnight PST tonight for Admiralty Inlet-
+     Northern Inland Waters Including The San Juan Islands-
+     Puget Sound and Hood Canal.
+
+     Small Craft Advisory until 10 AM PST this morning for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+     Small Craft Advisory from 9 PM this evening to 4 AM PST Friday 
+     for Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From Cape Flattery To James 
+     Island Out 10 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612171850",
+  "issued": "2026-12-17T18:50:00+00:00",
+  "headline": "Wet, windy today; heavy Cascade snow Friday into Saturday; colder next week.",
+  "summary": "Western Washington is under a steady stream of Pacific weather systems. A front moving south today brings rain and strong southerly winds, then westerly winds keep systems arriving Friday and Saturday. Another front reaches Oregon Sunday, and by early next week a trough (a dip in the upper-level winds) pushes in a much colder pattern.\n\nToday's wind is the first concern, with gusts of 40 to 50 mph along the north coast and north of Whidbey Island, so tree damage and power outages are possible. The bigger story is the mountains: heavy snow at the Cascade passes Friday into Saturday, and a flood watch in the Olympics as rain piles up and soils saturate. Coastal waves could top 20 feet Friday night. Next week brings lows near or below freezing.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain and strong south winds arrive, with gusts of 40 to 50 mph in the far north.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "The steadiest rain falls, and winds ease later as a westerly push comes down the Strait of Juan de Fuca.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Lowland rain comes and goes, snow levels drop, and heavy snow builds in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A front reaches Oregon, with a chance of rain turning to snow in a localized area.",
+      "source": "long_term"
+    },
+    {
+      "when": "Early next week",
+      "what": "A much colder pattern arrives, with lows at or below freezing, the coldest of the season so far.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about a cooling trend early next week, but the Sunday system is uncertain: models disagree on how strongly it develops, which decides where the heaviest rain falls and whether some areas see snow.",
+  "hazards": [
+    "Winter Storm Warning for the Cascades from this afternoon through Sunday afternoon",
+    "Winter Weather Advisory for the Olympics, Friday morning through Sunday morning",
+    "Flood Watch for the Olympics, southwest Washington, and southern Puget Sound, late tonight through Sunday afternoon",
+    "Wind Advisory for the northern coast and parts of the northern lowlands until tonight",
+    "High Surf Advisory for the northern coast, Friday afternoon through Saturday morning",
+    "Gale Warnings on coastal and some inland waters, and a Gale Watch for the central and eastern Strait of Juan de Fuca"
+  ],
+  "glossary": [
+    {
+      "term": "Zonal flow",
+      "definition": "Upper-level winds blowing steadily from west to east, which steers weather systems across the region in a fairly straight line."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere, often bringing cooler, unsettled weather when it moves overhead."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Many model runs using slightly different starting conditions, whose spread shows how confident forecasters can be."
+    },
+    {
+      "term": "Cyclogenesis",
+      "definition": "The strengthening or formation of a low-pressure system, which can make a storm stronger than expected."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters have relatively high confidence that temperatures will cool early next week as a trough settles over the Pacific Northwest.",
+      "about": "early next week",
+      "stance": "expected",
+      "possible": null,
+      "quote": "There is relatively high confidence in a cooling trend early next week as troughing digs across the Pacific Northwest.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "The Sunday system could bring rain changing to snow in a localized area, though this depends on how strong it becomes.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "The main impact from this is the concern for rain to transition to snow for a localized region",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Models disagree on how strong the Sunday system will be, so the forecast for that period could still change.",
+      "about": "Saturday night through Sunday",
+      "stance": "uncertain",
+      "quote": "Given the large spread in ensembles, and extremely marginal setup and surface temperatures, it will be important to continue to monitor this period.",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}
