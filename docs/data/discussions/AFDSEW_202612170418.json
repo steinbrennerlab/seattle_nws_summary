@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612170418",
+  "issued": "2026-12-17T04:18:00+00:00",
+  "headline": "Wet, breezy stretch Thursday through Saturday, heavy mountain snow, then much colder early next week.",
+  "summary": "A series of Pacific storm systems is moving through western Washington. A front is crossing now, another arrives Thursday and drifts south into Friday, and a third follows late Friday into Saturday. After that, the flow high above us becomes steadier and runs more straight from west to east, so storms keep arriving through the weekend. Early next week, a deeper dip in the upper-level flow brings a clear shift to much colder air.\n\nFor most people, that means rain in the lowlands and gusty south winds Thursday, strongest near the north coast and north of Everett. Heavy snow is likely in the Cascade passes over the weekend, and the Skokomish River may flood. Rain on already wet ground also raises the risk of landslides. Early next week, morning lows fall into the 20s and low 30s, and lowland snow is possible but uncertain.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers taper off as the front moves east, and winds ease.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday into Friday",
+      "what": "The next front brings gusty south winds, rain, and snow building in the North Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Friday into Saturday",
+      "what": "A third system brings steadier lowland rain and heavy snow to the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Snow levels keep dropping, and the heaviest moisture shifts south.",
+      "source": "long_term"
+    },
+    {
+      "when": "Early next week",
+      "what": "A cooler trend sets in, with possible but uncertain lowland rain-snow mixes.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in a wet, active pattern with heavy mountain snow this weekend, but they say there is significant uncertainty about any lowland snow early next week, which depends on how much moisture arrives and how showery the air is.",
+  "hazards": [
+    "Winter Storm Watch for the Cascades from Thursday afternoon through Sunday afternoon",
+    "Winter Storm Watch for the Olympics from Thursday morning through Sunday afternoon",
+    "Flood Watch from late Thursday night through Sunday afternoon for the Olympics, foothills, Hood Canal, Southern Puget Sound, and nearby areas",
+    "Gale Warning for coastal waters Thursday morning into the evening",
+    "High surf expected on the Pacific Coast Friday, with waves up to 20 to 22 feet and beach erosion",
+    "Landslide risk slowly increasing as soils saturate"
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. When it drops, snow reaches lower ground."
+    },
+    {
+      "term": "Zonal flow",
+      "definition": "Upper-level winds that blow mostly straight from west to east. This tends to send a steady series of weather systems across the region."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of lower pressure high in the atmosphere, often bringing unsettled and cooler weather when it passes or deepens over a region."
+    },
+    {
+      "term": "NBM",
+      "definition": "The National Blend of Models, a combined forecast that averages several computer models to give a best estimate with probabilities."
+    },
+    {
+      "term": "REFS",
+      "definition": "A set of computer model runs, or ensemble, used to estimate how likely strong winds are. It gives a percent chance rather than a single answer."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Cascade passes are expected to get heavy snow this weekend as snow levels fall.",
+      "about": "Late Friday into Saturday",
+      "stance": "expected",
+      "quote": "expect periods of heavy snow for the Cascade passes",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Forecasters are unsure whether lowlands will get any snow early next week, since it depends on moisture and showers.",
+      "about": "Early next week",
+      "stance": "uncertain",
+      "quote": "significant uncertainty remains in regards to any lowland accumulations early next week",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Flooding on the Skokomish River in Mason County is possible this weekend.",
+      "about": "This weekend",
+      "stance": "possible",
+      "quote": "with flooding possible on the Skokomish River in Mason County",
+      "source": "short_term",
+      "signer": "14"
+    }
+  ]
+}

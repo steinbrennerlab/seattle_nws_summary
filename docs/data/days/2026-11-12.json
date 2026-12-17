@@ -1,11 +1,10 @@
 {
   "date": "2026-11-12",
-  "headline": "Wet, windy stretch Friday into early next week; drier weather later in the week.",
-  "summary": "A cold front parked offshore is finally moving inland, the first of a series of Pacific storms that will bring rain and wind through early next week. Tonight stays mild and mostly dry, with gusty east winds in the Cascade gaps and foothills. Friday's rain spreads inland during the day, and high tides could cause coastal flooding Friday morning. The bigger storm arrives Saturday into Sunday, expected to be the windier of the two, with heavy rain on the coast and in the Olympics, strong gusts, and possible flooding on the Skokomish River. Snow levels drop to around 4,000 feet by Monday, with light snow in the mountains. Later in the week, a blocking high-pressure pattern called a Rex Block should bring drier weather to western Washington. Forecasters are confident about Friday but less certain about the weekend storm.",
-  "changes": "The storm's timing moved from Saturday night in the early discussions to Saturday into Sunday by morning. The afternoon update added the late-week drying trend and the snow-level drop, and the evening discussion called the weekend storm less certain than earlier.",
-  "signature": "bfc769505c450c42",
+  "headline": "Wet, windy stretch from Friday into early next week; coastal flooding possible Friday.",
+  "summary": "A cold front stalled offshore is starting to move in, the first of several Pacific storm systems bringing rain and wind through early next week. Tonight stays mild and mostly dry, with gusty east winds in the foothills. Friday's rain spreads inland, with coastal flooding possible around the morning high tide. The strongest system arrives Saturday and Sunday, bringing heavy coastal rain, strong gusts, and possible flooding on the Skokomish River, though its winds are less certain. Later in the week, a blocking high-pressure pattern over the West should bring drier weather. Snow levels fall to around 4,000 feet by Monday.",
+  "changes": "The morning discussion flagged model disagreement about a mid-week storm that might cut off and head south. By the afternoon, forecasters were pointing to drier weather late next week, and the evening update added gusty east winds tonight and a note that the weekend winds are less certain.",
+  "signature": "5f616bb03f1c435a",
   "discussions": [
-    "AFDSEW_202611121033",
     "AFDSEW_202611121702",
     "AFDSEW_202611122243",
     "AFDSEW_202611130502"

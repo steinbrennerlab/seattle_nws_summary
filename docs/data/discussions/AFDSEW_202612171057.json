@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612171057",
+  "issued": "2026-12-17T10:57:00+00:00",
+  "headline": "Wet, windy day today, then heavy mountain snow and a cold snap next week.",
+  "summary": "A cold front is moving south across western Washington today, bringing rain to the lowlands, snow to the high mountains, and gusty south winds. Behind it, a steady west-to-east flow aloft keeps the weather wet and unsettled from Friday into Saturday. A low-pressure system heading toward Oregon on Sunday adds uncertainty about how much rain and snow reach our area. Early next week, a trough (a dip in the upper-level flow) digs over the Pacific Northwest and brings the coldest air of the season.\n\nThe biggest immediate concern is wind today, with gusts of 40 to 50 mph on the northern coast and north of Whidbey Island, which could bring tree damage and power outages. Mountain passes face heavy snow Friday through Saturday. Rain is also saturating soils, which raises the landslide risk, and rivers in the Olympics could reach flood stage this weekend. Next week will be much colder, with freezing overnight lows in most places.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "A front brings steadier rain, strong south winds, and snow to the high mountains.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "The heaviest rain arrives across most of the region, with mountain snow rising as snow levels climb.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Unsettled weather continues with periodic lowland rain and heavy snow in the mountain passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A system heads toward Oregon and could bring rain or some snow to parts of our area, though its track is uncertain.",
+      "source": "long_term"
+    },
+    {
+      "when": "Early next week",
+      "what": "A trough settles over the region, bringing a clear cooling trend and freezing lows, with a few showers possible.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are highly confident in the cooling trend early next week, but unsure about the Sunday system because ensemble model members disagree on how strongly it will develop and whether surface temperatures will be cold enough for snow.",
+  "hazards": [
+    "Winter Storm Watch for Cascade passes, through Sunday afternoon, with 18 to 30 inches of snow possible in the passes Friday through Saturday night",
+    "Winter Weather Advisory for the Olympics, Friday morning through Sunday morning",
+    "Wind Advisory for the northern coast and parts of the northern lowlands and islands, through this evening",
+    "High Surf Advisory for the northern coast and Grays Harbor coast, Friday afternoon through Saturday morning, with waves above 20 feet possible",
+    "Flood Watch for parts of the Olympics, Chehalis Valley, southern Puget Sound, and Hood Canal, through Sunday afternoon",
+    "Rising landslide threat as soils saturate through the weekend",
+    "Gale warnings and watches for coastal and inland waters, mainly for strong winds today and tonight"
+  ],
+  "glossary": [
+    {
+      "term": "Zonal flow",
+      "definition": "Upper-level winds that blow mostly from west to east, steering weather systems across the region in a fairly straight line."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of lower pressure in the upper atmosphere, often bringing cooler air and unsettled weather."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of model runs with slightly different starting conditions, used to gauge how confident forecasters can be about a future outcome."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet, often producing localized showers or snow."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters are unsure whether the Sunday system will strengthen and bring snow to some lowland areas.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "Given the large spread in ensembles, and extremely marginal setup and surface temperatures, it will be important to continue to monitor this period.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Overnight temperatures are expected to drop to freezing or below in most places on Tuesday and Wednesday mornings.",
+      "about": "Tuesday and Wednesday",
+      "stance": "expected",
+      "quote": "Overnight lows are expected to drop at or below freezing for most locations at least both Tuesday and Wednesday morning",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Scattered rain or snow showers are possible early next week, especially near convergence zones or the northern Olympics.",
+      "about": "early next week",
+      "stance": "possible",
+      "quote": "Subtle surface lows under the persistent troughing also may also lead to additional chances for localized rain/snow showers early next week",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}

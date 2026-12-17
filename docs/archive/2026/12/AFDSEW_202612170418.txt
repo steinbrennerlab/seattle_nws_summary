@@ -1,0 +1,222 @@
+FXUS66 KSEW 170418
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+818 PM PST Wed Dec 16 2026
+
+.SYNOPSIS...
+A system moving across western Washington this afternoon will 
+continue to bring lowland rain and mountain snow to the area 
+tonight. Another system will arrive on Thursday, bringing the 
+next round of precipitation to the region. Zonal flow developing
+aloft on Friday will allow for additional systems to move 
+across the area this weekend, with significant snow expected 
+for the mountains. The next trough develops early next week,
+bringing notably cooler conditions to the region.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH FRIDAY NIGHT/...
+A frontal system moving across western Washington is bringing 
+lowland rain and high elevation mountain snow to the region this 
+afternoon. Winds have also been gusty as this system moves through, 
+with gusts between 40-50 mph being reported across portions of 
+Whidbey Island. Winds will gradually ease this evening as this 
+system pushes off to the east and precipitation will taper to 
+scattered showers. Showers will then persist tonight and continue 
+into Thursday. 
+
+The next frontal system will then slowly drift southward across 
+western Washington Thursday afternoon into Friday and will usher in 
+a more active pattern heading into the weekend. Southerly winds
+will increase again, with the strongest winds expected along 
+the coast and for areas north of Everett. REFS probabilities 
+show a 70-80% chance of wind gusts exceeding 45 mph along the 
+North Coast and for spots from Everett northward Thursday 
+afternoon and evening, before easing late Thursday into Friday. 
+Snow levels will primarily range between 3500 to 5000 ft for 
+higher elevation snowfall. Snow will pick up across the North 
+Cascades starting on Thursday night and gradually shift 
+southward across the central Cascades overnight into Friday 
+morning, with Stevens Pass likely seeing a few inches of snow. 
+
+A third frontal system is on track to move through the area late 
+Friday into Saturday and will mark the start of an active weather 
+pattern for the weekend. This system will bring periods of steadier 
+lowland rain and periods of significant snowfall to the mountains. 
+With snow levels falling below 3000 ft late Friday into Saturday, 
+expect periods of heavy snow for the Cascade passes. Those traveling 
+over the mountains this weekend will need to continue to monitor the 
+forecast, latest conditions, and be prepared for winter driving 
+conditions. In addition to lowland rain and mountain snow, high surf 
+is expected for areas along the Pacific Coast on Friday as large 
+waves build to 20-22 ft. Large waves may unexpectedly run up up 
+significant distances on area beaches and localized beach erosion is 
+expected. Lastly,  multiple rounds of rain for the lowlands will 
+drive some rises to area rivers, with flooding possible on the 
+Skokomish River in Mason County. For additional information, see the 
+hydrology section below.
+
+&&
+
+.LONG TERM /SATURDAY THROUGH WEDNESDAY/...
+The weather over the weekend will remain active as flow aloft 
+becomes more zonal and additional disturbances move across western 
+Washington. These systems will bring multiple rounds of rain to the 
+lowlands and a long duration of snow to the mountains.
+Snow levels will continue to lower throughout the weekend, and will 
+fall between 1000-2000 ft on Sunday, with a few spots even falling 
+below 1000 ft. By Sunday, 1 to 2 feet of snow will be possible for 
+the Olympics, with 1 to 3 feet of snow possible for the Cascades 
+from the weekend's systems. The bulk of the moisture then looks to 
+shift southward on Sunday as a trough deepens across the Pacific 
+Northwest. 
+
+A cooling trend is then expected to commence early next week. Snow 
+levels will fall between 500 to 1000 ft by early Monday, so any 
+lingering convective shower activity will need to be monitored for a 
+rain/snow mix for the lowlands. Latest NBM probabilities remain very 
+low for 1 inch of snowfall for any of the lowlands Sunday night into 
+Monday morning, topping out at mainly 5-10%. Higher probabilities 
+remain focused in the Cascade valleys and foothills, where the NBM 
+continues to highlight roughly a 30-60% chance of snow. Another 
+round of rain/snow mix, or very light snow accumulations, will be 
+possible again Tuesday night into Wednesday morning. Though it's 
+important to note that significant uncertainty remains in regards to 
+any lowland accumulations early next week and will largely depend on 
+available moisture overlapping with the cooler temperatures and the 
+convective nature of any shower activity. Morning lows will drop 
+into the mid 20s to low 30s for the majority of locations through 
+the first half of the week.
+
+14
+
+&&
+
+.AVIATION...
+Northwesterly flow aloft tonight as a weak upper level ridge quickly 
+moves through the area. Flow aloft becomes more zonal by mid-morning 
+Thursday and will remain that way into Friday. Surface winds this 
+evening remaining southerly as speeds diminish from earlier 
+afternoon gusts with speeds mainly ranging 5-10 kts. Only PWT proves 
+to be an outlier with gusts still hanging on there and sustained 
+winds ranging 10-15 kts. This site is expected to see speeds ease 
+and join the remaining terminals, but not until after 06Z tonight. 
+Southerly winds remain in place for the entire TAF period, however 
+speeds will increase with some gusts to 25 kts possible by 20-22Z 
+Thursday afternoon and remain that way for the rest of the TAF 
+period.
+
+Cigs are mixed this evening thanks to continued scattered shower 
+activity over W WA. Locations not experiencing precip have seen cigs 
+recover back into VFR conditions, albeit low-end, while precip 
+continues to drag down some terminals into MVFR to IFR conditions. 
+Although showers are expected to taper off overnight, enough 
+lingering low-level moisture will cause widespread MVFR to IFR 
+conditions to set up and linger into Thursday morning. Although some 
+terminals could see breaks at times allowing cigs to lift to low-end 
+VFR, that may be a touch optimistic. Will revisit these prospects 
+for the 06Z issuance. Cigs lower again late in the TAF period in 
+advance of the next system moving west to east Thursday.
+
+KSEA...MVFR conditions at the time of writing and largely present 
+throughout the TAF period. Models continue to hint at some recovery 
+to low-end VFR, but solutions vary with regards to when...some 
+opting for overnight, others favoring Thursday. Either way, could be 
+a touch on the optimistic side given the low-level moisture in play. 
+Will likely opt for consistent MVFR conditions throughout the TAF 
+period for 06Z issuance unless there is something in the data, 
+either models or obs, that suggests a transition to VFR could be 
+convincingly possible. Above wind discussion applies.
+
+18
+
+&&
+
+.MARINE...
+Winds have eased this evening to the point where Gales over interior 
+waters have been allowed to expire. Remaining headlines pertaining 
+to coastal waters and coastal adjacent /West Strait, Grays Harbor/ 
+look good and will remain in place. We'll be in between systems as 
+the next disturbance won't arrive until Thursday morning. So seas 
+will be the only concern tonight over the coastal waters where a SCA 
+remains. As the next aforementioned front arrives, similar wind 
+impacts are expected with a higher potential for gales over the 
+coastal waters and parts of the inland waters on Thursday. The 
+pattern will remain unsettled going into the weekend through 
+Saturday, with a brief break Sunday through Tuesday before active 
+returns next week Wednesday.
+
+Seas will likely remain above 10 ft through at least midweek next 
+week. The highest seas will be Friday and Saturday, with seas 
+approaching 18 to 20 ft. Seas will build before the end of the week 
+peak, and decrease the remainder of the weekend into next week. 
+
+41/18
+
+&&
+
+.HYDROLOGY...
+A series of weather systems beginning Thursday night will bring 
+periods of moderate to heavy precipitation across the Olympics 
+including the Skokomish River basin. Snow levels will start off 
+around 5,000 to 6,000 feet before falling to 2,500 feet by Saturday 
+morning. Total rainfall amounts are expected to range between 2 to 4 
+inches throughout the duration of this event. As a result, the 
+Skokomish River will begin to rise on Friday with potential to reach 
+flood stage this weekend. A flood watch is in effect late Thursday 
+night through Sunday afternoon. Conditions will trend drier and 
+much, much cooler into early next week. Snow levels are slated to 
+fall well below 1,000 ft Sunday night through Wednesday morning. 
+
+Periods of lowland rainfall into the weekend will also result in a 
+slowly increasing landslide threat due to saturated soils.
+
+41
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Watch from Thursday afternoon through Sunday 
+     afternoon for Cascades of Pierce and Lewis Counties-
+     Cascades of Snohomish and Northern King Counties-Cascades 
+     of Southern King County-Cascades of Whatcom and Skagit 
+     Counties.
+
+     Flood Watch from late Thursday night through Sunday afternoon 
+     for Foothills of the Western and Southern Olympic 
+     Peninsula-Middle Chehalis River Valley-Olympia and 
+     Southern Puget Sound-Olympics-Southern Hood Canal-Willapa 
+     and Black Hills.
+
+     Winter Storm Watch from Thursday morning through Sunday 
+     afternoon for Olympics.
+
+PZ...Small Craft Advisory until 11 AM PST Thursday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 4 AM PST Thursday for West Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 10 AM PST Thursday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+     Gale Warning from 10 AM to 9 PM PST Thursday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

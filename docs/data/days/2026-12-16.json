@@ -1,12 +1,13 @@
 {
   "date": "2026-12-16",
-  "headline": "Wet, breezy days ahead; heavy mountain snow this weekend, then much colder next week.",
-  "summary": "Steady west-to-east flow high in the atmosphere is lining up Pacific storms one after another over western Washington. A cold front has moved east today, and the next systems arrive Thursday and again Friday into Saturday. Thursday brings showers and gusty south winds, strongest on the coast and north of Everett. Heavy snow is expected in the mountain passes over the weekend, and flooding is a concern in parts of the Olympics, southern Puget Sound, and Hood Canal areas. Big surf is likely on the coast Friday. Early next week, a dip in the upper-level winds brings much colder air, with morning lows in the mid-20s to low 30s. Lowland snow is possible but not expected, and forecasters are unsure.",
-  "changes": "The latest discussion added Winter Storm Watches for the Cascades and Olympics and a Flood Watch covering a wider area, including Olympia and the Chehalis valley. It also described lowland snow as possible but not expected, with more uncertainty than the earlier discussions.",
-  "signature": "f3a222aa65cb4181",
+  "headline": "Wet, breezy Thursday through Saturday with heavy mountain snow; much colder early next week.",
+  "summary": "Pacific storms are lined up one behind another over western Washington, because the high-altitude winds keep flowing almost straight from west to east. A front is crossing now, another arrives Thursday, and a stronger system follows late Friday into Saturday, with more weather through Sunday. For most people, that means rain in the lowlands and gusty south winds Thursday, strongest near the north coast and north of Everett. Heavy snow is likely in the Cascade passes over the weekend, the Skokomish River may flood, and rain on wet ground raises landslide risk. Early next week, a deep dip in the upper-level winds brings much colder air, with morning lows in the 20s and low 30s. Lowland snow is possible, but forecasters are uncertain about it.",
+  "changes": "Winter Storm Watches for the Cascades and Olympics and a Flood Watch covering the Olympics, Hood Canal, and southern Puget Sound were added during the afternoon. Lowland snow went from \"possible but not expected\" to \"possible but uncertain\" by evening.",
+  "signature": "f71524f640de999f",
   "discussions": [
     "AFDSEW_202612161013",
     "AFDSEW_202612161621",
-    "AFDSEW_202612162333"
+    "AFDSEW_202612162333",
+    "AFDSEW_202612170418"
   ]
 }
