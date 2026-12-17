@@ -1,11 +1,10 @@
 {
   "date": "2026-11-11",
   "headline": "Mild, dry Thursday, then a wet, windy stretch from Friday into early next week.",
-  "summary": "A very mild air mass has settled over western Washington, with a cold front stalled offshore. A train of Pacific storms is lining up behind it. A deep low arrives Friday and a second strong front Saturday, while an upper-level trough keeps things unsettled through Sunday, with showers into Monday. Thursday is pleasant, with highs in the lower 60s. Friday brings widespread rain and gusty winds, strongest on the coast and in mountain gaps, plus possible minor coastal flooding at high tide. Saturday is wetter and windier, and heavy Olympics rain may keep the Skokomish River high. Forecasters are fairly sure of a wet, windy stretch, but shifts in storm tracks would change where the strongest winds and rain land.",
-  "changes": "The earlier discussion expected mainly coastal rain Friday and placed the wettest, windiest weather on Saturday and Sunday. The later one describes Friday's rain as widespread and says Skokomish River flooding is more likely later Friday into the weekend.",
-  "signature": "898409819866523f",
+  "summary": "A mild air mass covers western Washington, with a cold front stalled offshore that barely moves Thursday, so the region stays mostly dry, with highs in the 60s. Starting Friday, a deep low-pressure system heads toward Washington, followed by another strong Pacific storm Saturday. A dip in the upper atmosphere keeps things wet through Sunday, with showers into Monday. Friday brings widespread rain and gusty winds, strongest on the coast and in mountain gaps, and Saturday is wetter and windier still. Forecasters are fairly confident in this stretch, though small shifts in the storm tracks could change where the strongest winds land and how much rain falls in the Olympics. Minor coastal flooding is possible Friday morning at high tide.",
+  "changes": "",
+  "signature": "4a9e13b713ae7f30",
   "discussions": [
-    "AFDSEW_202611112245",
     "AFDSEW_202611120502"
   ]
 }

@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202612162333",
+  "issued": "2026-12-16T23:33:00+00:00",
+  "headline": "Wet, breezy days ahead with heavy mountain snow over the weekend, then a colder turn next week.",
+  "summary": "A cold front is moving east of the region this afternoon. A series of Pacific storm systems follows. The first arrives Thursday and a stronger one Friday into Saturday. Flow aloft becomes more west-to-east by Friday, so systems keep crossing western Washington through the weekend. Early next week, a trough, a dip in the upper atmosphere, deepens over the Northwest and ushers in cooler weather.\n\nFor most people, the next few days are wet and breezy. Showers continue tonight. Thursday brings gusty south winds, strongest on the coast and north of Everett. Lowland rain keeps falling, and the passes see heavy snow over the weekend. The Olympics face a flooding risk on the Skokomish River, and big surf is expected on the coast Friday. Early next week turns much colder, with morning lows in the mid-20s to low 30s. Lowland snow is possible but not expected.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Winds ease and rain tapers to scattered showers, with showers continuing into Thursday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The next front brings gusty south winds, strongest on the coast and north of Everett, and snow builds in the North Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "The front drifts south, big waves hit the Pacific coast, and the Skokomish River begins to rise.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Sunday",
+      "what": "Repeated rounds of lowland rain and heavy mountain snow arrive, and snow levels keep falling.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday through Wednesday",
+      "what": "Much colder weather arrives with morning lows in the mid-20s to low 30s, and a rain or snow mix is possible in the lowlands.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the wet, windy weekend and the cold snap, but significant uncertainty remains about lowland snow early next week because it depends on how much moisture is available and how the showers develop.",
+  "hazards": [
+    "Wind Advisory until 4 PM today for Island County, lowlands of Skagit, Snohomish, and Whatcom Counties, Port Townsend, and San Juan County.",
+    "Winter Storm Watch from Thursday through Sunday afternoon for the Cascades from Pierce County north to Whatcom County.",
+    "Winter Storm Watch from Thursday morning through Sunday afternoon for the Olympics.",
+    "Flood Watch from late Thursday night through Sunday afternoon for the Olympics, foothills, Olympia and southern Puget Sound, Chehalis River valley, and Hood Canal areas.",
+    "Small craft advisories and gale warnings on local and coastal waters, mostly through Thursday."
+  ],
+  "glossary": [
+    {
+      "term": "Front (frontal system)",
+      "definition": "The boundary where a mass of cold air meets warmer air, usually bringing a band of rain and a shift in wind as it passes."
+    },
+    {
+      "term": "Zonal flow",
+      "definition": "Upper-level winds blowing mostly from west to east, which tends to steer weather systems in a steady line across the region."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere, which usually brings cooler and unsettled weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Convective showers",
+      "definition": "Showers that form from rising pockets of air, often brief and hard to predict in exact location."
+    },
+    {
+      "term": "Ensemble guidance (REFS, NBM)",
+      "definition": "Forecast tools that run many model versions and report the chance of an outcome, such as strong gusts or an inch of snow."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The strongest winds will be along the coast and north of Everett on Thursday.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "the strongest winds expected along the coast and for areas north of Everett",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Cooler weather will begin early next week, with snow levels dropping sharply.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "A cooling trend is then expected to commence early next week.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "It is unclear whether the lowlands will see any snow accumulation early next week.",
+      "about": "early next week",
+      "stance": "uncertain",
+      "quote": "significant uncertainty remains in regards to any lowland accumulations early next week",
+      "source": "long_term",
+      "signer": "14"
+    }
+  ]
+}
