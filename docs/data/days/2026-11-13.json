@@ -1,11 +1,10 @@
 {
   "date": "2026-11-13",
-  "headline": "Wet, windy weekend with flood and wind alerts; drier, near-normal weather midweek.",
-  "summary": "A series of Pacific storm systems keeps western Washington wet and breezy, with a strong front arriving this weekend. Next week, the storm track, the path storms usually follow, is expected to shift south of the region. Toward the end of the week, a blocking pattern, a stalled area of high pressure over the West, should keep the area mostly dry. The weekend is the main concern. Saturday night into early Sunday brings the strongest winds, with wind advisories for parts of the coast and the San Juans. Most rain falls Saturday night, and the Skokomish River, in the southern Hood Canal area, is at risk of flooding. Big surf is expected on the coast. Sunday and Monday turn showery, with temperatures near normal. Forecasters are confident about the weekend storm, and the drier midweek trend is expected, though with less detail.",
-  "changes": "Compared with the early morning discussion, the possible storm-force winds on the outer coast have been replaced by wind advisories for the coast and San Juans, and the Skokomish flood risk now gets more attention. The midweek dry-out has been described more firmly as a blocking pattern, though with less specific detail.",
-  "signature": "22ac0d621064adb3",
+  "headline": "Wet, windy weekend with flood and wind alerts; drier weather returns midweek.",
+  "summary": "A series of Pacific storms keeps western Washington wet and breezy, with a strong front arriving this weekend. The strongest winds come Saturday night into early Sunday, with wind advisories for parts of the coast and San Juan County. Most rain falls Saturday night: a few inches are possible on the coast and an inch or less inland. The Skokomish River could flood, and big waves will hit the coast. Next week the storm track shifts south of the region, and a blocking pattern, a stalled high-pressure ridge over the West, should keep things dry toward the end of the week. Sunday and Monday turn showery with near-normal temperatures. Forecasters are fairly confident in the weekend storm but less specific about the drier stretch.",
+  "changes": "Since the afternoon, the weekend forecast has held steady, with no changes this evening. The evening discussion no longer mentions the cooler Monday from the morning outlook, describing Sunday and Monday as showery with near-normal temperatures instead.",
+  "signature": "4919d10870e91a87",
   "discussions": [
-    "AFDSEW_202611131017",
     "AFDSEW_202611131706",
     "AFDSEW_202611132351",
     "AFDSEW_202611140432"

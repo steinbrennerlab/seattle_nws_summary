@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-10",
-  "end": "2026-12-16",
-  "headline": "A stormy Pacific pattern set in, with colder air now expected early next week.",
-  "summary": "At the start of the week, forecasters saw a cold, showery break followed by a moisture plume from the Pacific, an atmospheric river, arriving Sunday through Tuesday. That basic call held all week. A brief ridge of high pressure gave a short dry spell Monday, then a strong cold front brought a wet, windy night into Tuesday, with rain in the lowlands and snow in the mountains. Soaked ground kept flooding and landslide concerns alive, especially on the Skokomish River. Forecasters kept trimming rain totals a little, and the Wednesday outlook flipped between a strong storm and a weak one before settling on a weak, brief system.\n\nBy midweek the focus moved to a steady west-to-east jet stream, the fast river of wind high in the atmosphere, sending storms in one after another. Forecasters now expect rain and gusty wind Wednesday and Thursday, then heavy Cascade pass snow and steadier lowland rain from Friday through the weekend, with high surf on the coast. The weekend flood watches faded from the forecast as the nearest storms looked weaker. Flood risk on rivers like the Skokomish remains, though. Early next week, a deep dip in the upper-level winds is expected to bring much colder air, with a chance of rain mixing with snow in the lowlands. Forecasters are fairly confident in the wet pattern and the cooldown, but unsure how far north Sunday's system reaches and how much rain it brings.",
+  "start": "2026-12-12",
+  "end": "2026-12-17",
+  "headline": "Forecasters held to a stormy pattern all week, then grew unsure about lowland snow.",
+  "summary": "From the start, forecasters saw a steady line of Pacific storms heading for western Washington, with only brief breaks. That held all week. The first big test was an atmospheric river (a long plume of Pacific moisture) arriving Monday night with wind, lowland rain and mountain snow. After that came a pair of stronger storms late in the week. By Tuesday they described fast west-to-east winds high in the atmosphere feeding one system after another. Flood worries shifted around: they were strong early, eased Tuesday, returned Wednesday, then narrowed to the Skokomish River area by Thursday. The soaked ground kept landslide risk in the picture throughout.\n\nThe forecast now calls for rain, gusty winds on the north coast, and heavy mountain snow, possibly feet in the Cascades, through the weekend. Colder air should follow early next week as the high-altitude winds dip south. The cold itself looked likely all week, but forecasters have grown less sure whether the lowlands will see snow or just cold rain. They put it at a possibility, not a likelihood.",
   "turning_points": [
     {
-      "date": "Thu Dec 10",
-      "what": "The outlook grew wetter: an atmospheric river was added for Sunday through Tuesday, with rising snow levels and flood and landslide warnings."
-    },
-    {
-      "date": "Sun Dec 13",
-      "what": "Attention turned to two strong storms late in the week. Rain totals were trimmed, but wind advisories and a longer flood watch were added."
-    },
-    {
       "date": "Mon Dec 14",
-      "what": "The greatest flood threat was placed on Friday night into Saturday, and the cooldown after that became less certain."
+      "what": "Forecasters pinned the worst flooding risk to Friday night into Saturday and called the Sunday cooldown, and any lowland snow, much less certain."
     },
     {
       "date": "Tue Dec 15",
-      "what": "Flood watches and the winter weather advisory dropped out, and the lowland snow chance softened to a small chance of light snow early next week."
+      "what": "Flood watches and the winter weather advisory lapsed as the wet pattern settled into a steady stream of storms. The chance of lowland snow shrank to a small chance of light snow."
+    },
+    {
+      "date": "Wed Dec 16",
+      "what": "Winter storm and flood watches were added for the mountains and the Olympics, Hood Canal and southern Puget Sound. Early next week was described as much colder, with lowland snow possible."
+    },
+    {
+      "date": "Thu Dec 17",
+      "what": "The Cascade watch became a warning and the flood concern narrowed to Mason County. Forecasters grew less sure about lowland snow after earlier calling the cooling highly confident."
     }
   ],
-  "signature": "bd9e9699308087df",
-  "written": "2026-12-16"
+  "signature": "0eef821982877e0b",
+  "written": "2026-12-18"
 }

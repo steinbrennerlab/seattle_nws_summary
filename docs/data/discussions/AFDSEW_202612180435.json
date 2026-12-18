@@ -1,0 +1,86 @@
+{
+  "id": "AFDSEW_202612180435",
+  "issued": "2026-12-18T04:35:00+00:00",
+  "headline": "Rain today, heavy mountain snow Friday into Saturday, colder and possibly snowy lowlands next week.",
+  "summary": "A series of Pacific weather systems is moving through western Washington. Widespread rain has arrived in the lowlands, and a cold front is pushing onshore tonight, while the mountains are starting a snowier stretch. A second frontal system will slide south into Oregon on Sunday and shift the heaviest rain away from the Puget Sound area. It will also bring colder air behind it, which changes the picture for early next week.\n\nFor most people, the main story is wind and rain tonight, then heavy snow in the mountains Friday into Saturday, with the Cascades possibly getting 1 to 3 feet over three days. Gusts up to 50 mph are possible on the north coast and in the north interior tonight. Soils are already saturated, so landslide risk grows through the weekend, and the Skokomish River may come close to minor flooding. Early next week, lows in the upper 20s to 30s and highs struggling to reach 40 are expected, with a chance of rain mixing with or turning to snow in the lowlands.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain spreads across western Washington, with gusty winds on the north coast and in the north interior.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Snow builds in the Cascades and Olympics as snow levels drop, and coastal surf grows to around 20 feet.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A front passes to the south and colder air arrives, bringing a chance of rain and snow mixing in the lowlands.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "Conditions turn drier and colder, with lows in the upper 20s to 30s around Puget Sound.",
+      "source": "long_term"
+    },
+    {
+      "when": "The 24th and 25th",
+      "what": "More weather systems are likely, though the details are still evolving.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are more confident in the weekend rain and mountain snow, but they say there is considerable uncertainty about whether the lowlands will see snow early next week and about the details for the 24th and 25th.",
+  "hazards": [
+    "Winter Storm Warning for Cascade areas until 4 PM Sunday",
+    "Winter Weather Advisory for the Olympics from Friday morning to Sunday morning",
+    "Flood Watch for Mason County and other areas, through Sunday afternoon",
+    "Wind Advisory for parts of Island, Skagit, Snohomish, and Whatcom counties until 10 PM tonight",
+    "High Surf Advisory for the Grays Harbor and northern coast from Friday afternoon to Saturday morning",
+    "Gale and small craft advisories for coastal and inland waters"
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling. Above it, precipitation falls as rain, and below it, as snow."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a cold air mass pushing into warmer air, often bringing a line of rain and a wind shift."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation, usually as rain-equivalent."
+    },
+    {
+      "term": "Flood watch",
+      "definition": "A statement that flooding is possible in the named area, but not yet certain or imminent."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "How much snow the lowlands get early next week is highly uncertain.",
+      "about": "Sunday through Monday afternoon",
+      "stance": "uncertain",
+      "quote": "There is still considerable uncertainty in the forecast regarding snow potential in the lowlands",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The Skokomish River may rise close to minor flooding, but it might stay just below that level.",
+      "about": "the weekend",
+      "stance": "possible",
+      "quote": "but it's peak may fall just shy of minor flood.",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "More weather systems are likely to arrive around the 24th and 25th, though their details are not yet settled.",
+      "about": "the 24th and 25th",
+      "stance": "expected",
+      "quote": "Additional weather systems are likely over the 24th and 25th, though details are still evolving at this lead time.",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}
