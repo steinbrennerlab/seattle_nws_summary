@@ -1,11 +1,10 @@
 {
   "date": "2026-11-12",
-  "headline": "Wet, windy stretch Friday into early next week; coastal flooding possible Friday.",
-  "summary": "A cold front stalled offshore keeps western Washington mostly dry and mild for now. Starting Friday, a series of Pacific storm systems arrives, with the strongest on Saturday into Sunday. Friday's rain spreads inland, and high tides could bring coastal flooding Friday morning. The weekend storm could bring heavy coastal rain, strong gusts, and possible flooding on the Skokomish River. Mountains see snow, with snow levels dropping to around 4,000 feet by Monday. A trough, a dip in the upper-level winds, keeps showers around early next week. Later in the week, a blocking high-pressure pattern should push drier weather into the region. Forecasters are confident about Friday's system but less certain about the weekend storm's strength.",
-  "changes": "The later discussion sounded less sure about the weekend storm, which the earlier one had described with strong confidence. The Friday system remained on track in both.",
-  "signature": "8c0fd80fa0771eaf",
+  "headline": "Wet, windy stretch Friday into early next week, with coastal flooding possible Friday.",
+  "summary": "A cold front that has been stalled offshore starts moving inland Friday, the first of a series of Pacific storm systems bringing rain and wind through early next week. The strongest arrives Saturday and Sunday, with heavy rain possible on the coast, strong gusts, and flood concerns on the Skokomish River. Friday brings rain spreading inland and coastal flooding around the morning high tide, with very large waves on the coast. Snow levels fall to around 4,000 feet by Monday, with light snow in the mountains. Forecasters are more confident about Friday than about the weekend storm, whose strength is less certain. Later in the week, a Rex Block, a blocking pattern over the West, should bring drier weather to western Washington.",
+  "changes": "",
+  "signature": "e491d5560eaa8342",
   "discussions": [
-    "AFDSEW_202611122243",
     "AFDSEW_202611130502"
   ]
 }

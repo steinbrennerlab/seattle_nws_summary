@@ -1,11 +1,12 @@
 {
   "date": "2026-12-17",
-  "headline": "Wet, windy today; heavy Cascade snow Friday and Saturday; much colder next week.",
-  "summary": "A cold front is moving south across western Washington today, bringing rain to the lowlands, snow to the high mountains, and strong south winds. Pacific weather systems keep it wet and unsettled through Saturday, with heavy snow in the Cascade passes. A low heading toward Oregon on Sunday is uncertain: forecasters aren't sure how strongly it will develop, which affects where the heaviest rain falls and whether some areas see snow. Early next week, a trough (a dip in the upper-level winds) brings the coldest air of the season, with lows near or below freezing. Rain is saturating soils, raising landslide and flood concerns, especially in the Olympics and southern Puget Sound. The most immediate worry is wind on the north coast and north of Whidbey Island.",
-  "changes": "The 10:50 AM update upgraded the Cascade pass watch to a warning and added a gale watch for the eastern Strait of Juan de Fuca, while forecasters became somewhat less confident in the cooling trend early next week. The flood watch area was also adjusted to focus on the Olympics, southwest Washington, and southern Puget Sound.",
-  "signature": "156f930773fe80ca",
+  "headline": "Wet, windy weekend: heavy mountain snow, colder air, and possible lowland snow next week.",
+  "summary": "A wet Pacific weather pattern is settling over western Washington. Today a front brings rain and strong winds, with gusts that could bring tree damage on the north coast and north Sound. Snow piles up in the mountains from Friday into Saturday, with a foot or more possible in the passes by Sunday. Rain on already saturated soils raises landslide risk, and flood watches cover parts of the Olympics and southern Puget Sound. A second system reaches Oregon Sunday and Monday, pushing the main rain south as colder air arrives. Lows fall into the upper 20s to 30s early next week, with highs struggling to hit 40. Lowland snow is possible, but forecasters are unsure.",
+  "changes": "The Cascade passes moved from a winter storm watch to a warning, and the mountain snow outlook now calls for one to three feet by Sunday. Forecasters now say the second front will push the main rain south into Oregon, and they explicitly mention possible lowland snow next week.",
+  "signature": "19762573c345a6c1",
   "discussions": [
     "AFDSEW_202612171057",
-    "AFDSEW_202612171850"
+    "AFDSEW_202612171850",
+    "AFDSEW_202612172227"
   ]
 }

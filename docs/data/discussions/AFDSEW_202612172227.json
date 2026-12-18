@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202612172227",
+  "issued": "2026-12-17T22:27:00+00:00",
+  "headline": "Rain in lowlands, heavy mountain snow this weekend, colder with possible lowland snow next week.",
+  "summary": "A Pacific weather system is bringing widespread rain to the lowlands while the mountains turn snowy. The heaviest mountain snow arrives Friday into Saturday. A second front moves south into Oregon on Sunday and Monday, pushing the main rain farther south, and colder air moves in behind it.\n\nFor the Seattle area, that means a wet, breezy few days with soils already saturated and a growing landslide risk. Mountain passes could see one to three feet of new snow by Sunday. Early next week, lows drop into the upper 20s to 30s and highs struggle to reach 40, and a mix of rain and snow is possible in the lowlands and foothills.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain spreads across western Washington, with strong gusts in the north and along the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "Heavy snow builds in the Cascades and Olympics, while high surf and rain raise landslide concerns.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A front moves south, colder air arrives, and a rain and snow mix is possible in the lowlands.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "Conditions turn drier and cold, with lows in the upper 20s to 30s and highs near 40.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the mountain snow and rain through the weekend, but they say there is considerable uncertainty about lowland snow early next week, and details for the 24th and 25th are still evolving.",
+  "hazards": [
+    "Winter Storm Warning for Cascade areas from Pierce, Lewis, Snohomish, King, Whatcom, and Skagit counties until 4 PM Sunday.",
+    "Winter Weather Advisory for the Olympics from Friday morning until Sunday morning.",
+    "Flood Watch for parts of western Washington through Sunday afternoon, with Mason County continuing because the Skokomish River may come close to minor flooding.",
+    "Wind Advisories tonight for parts of the north Sound, Island County, and the northern coast.",
+    "High Surf Advisory for the Grays Harbor and northern coast from Friday afternoon into Saturday morning.",
+    "Gale and small craft warnings and advisories on coastal and inland waters, mainly tonight through Friday."
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow. When it is higher than a mountain pass, that pass gets rain instead of snow."
+    },
+    {
+      "term": "Frontal system",
+      "definition": "A boundary between warm and cold air masses, along with the clouds and precipitation that come with it. Fronts often bring rain and wind as they pass."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the predicted amount of liquid precipitation, usually rain melted from snow, over a set period."
+    },
+    {
+      "term": "Flood Watch",
+      "definition": "A notice that flooding is possible in the area, though not yet certain or imminent. It is a warning to prepare and stay alert."
+    },
+    {
+      "term": "Gale Warning",
+      "definition": "A marine alert for sustained winds of about 34 to 47 knots, which are dangerous for boats and ships."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Colder air will move in with the Sunday front, raising the chance of a rain and snow mix in the lowlands.",
+      "about": "Sunday through Monday",
+      "stance": "possible",
+      "quote": "Along with that system, colder air filters in.",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Forecasters are unsure how much snow the lowlands will get early next week.",
+      "about": "Sunday through Monday",
+      "stance": "uncertain",
+      "quote": "There is still considerable uncertainty in the forecast regarding snow potential in the lowlands",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The landslide threat will grow as more rain falls on already saturated soils.",
+      "about": "over the weekend",
+      "stance": "expected",
+      "quote": "Increasing rainfall amounts will continue to increase the threat of landslides over the weekend",
+      "source": "short_term",
+      "signer": "21"
+    }
+  ]
+}
