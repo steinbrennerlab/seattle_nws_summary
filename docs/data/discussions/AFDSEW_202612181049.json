@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612181049",
+  "issued": "2026-12-18T10:49:00+00:00",
+  "headline": "Wet weather through Sunday, a brief cold snap early next week, rain again late week.",
+  "summary": "A moist southwesterly flow off the Pacific is bringing rain to the lowlands and heavy snow to the mountains through Sunday. Cooler air moves in early next week. A cool upper-level low passes overhead Monday, then winds shift to come from the east, bringing the coldest, driest stretch Tuesday. Late in the week, a warm front and then a cold front bring more rain and mountain snow.\n\nFor most people, that means a wet, breezy weekend, with heavy snow in the mountains and a rain-snow mix in the higher hills, while lowland snow stays light. Monday brings a brief wintry mix to the lowlands. Tuesday is cold and dry, with lows near or below freezing. Rain returns to the lowlands Wednesday and Thursday. High tides along the coast and already-soaked soils add flood and landslide concerns.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain and mountain snow continue, with snow levels dropping to around 3,500 feet and snow at the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Snow levels fall to 1,500 to 2,000 feet as snow piles up in the mountains, and the heaviest rain shifts south toward Oregon Saturday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Rain shifts back north, with lowland highs in the low 40s and a rain-snow mix possible in the higher hills, but little lowland snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cool upper-level low brings a rain-snow mix to the lowlands, with little accumulation expected.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Thursday",
+      "what": "A warm front brings a brief wintry mix Wednesday morning, then rain; a cold front brings more rain and mountain snow Thursday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the heavy mountain snow and the cold, dry Tuesday, but they note that moisture is limited for Monday's lowland snow and that the Wednesday changeover timing is still uncertain, with only a small chance of an inch or more of snow in slow-to-warm spots like Hood Canal and the Cascade foothills.",
+  "hazards": [
+    "Winter Storm Warning for the Cascades until 4 PM Sunday.",
+    "Flood Watch through Sunday afternoon for many western Washington areas, including the Olympics, the Chehalis Valley, southern Puget Sound, and Hood Canal.",
+    "Winter Weather Advisory for the Olympics until 10 AM Sunday.",
+    "High Surf Advisory for the Grays Harbor and northern coasts until 10 AM Saturday.",
+    "Skokomish River at minor flood stage this morning, staying above action stage through the weekend.",
+    "Increasing landslide risk as lowland soils become saturated.",
+    "Gale and small craft advisories over the Strait of Juan de Fuca and coastal waters."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level low",
+      "definition": "A cold, low-pressure system high in the atmosphere that can bring cool, showery weather as it passes overhead."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Onshore and offshore flow",
+      "definition": "Onshore flow blows from the ocean toward land, bringing moist, milder air. Offshore flow blows from land toward the ocean, typically bringing drier, colder air."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The predictable rise and fall of the sea caused by the moon and sun, which can be unusually high at certain times of the month."
+    },
+    {
+      "term": "Action Stage",
+      "definition": "A river level just below flood stage, where officials begin watching the river closely."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A cool upper-level low will bring a brief rain-snow mix to the lowlands on Monday, but little snow will stick.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "will track overhead on Monday, knocking snow levels down to a",
+      "source": "long_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Limited moisture means most lowland areas should see little to no snow accumulation, even with the cold air.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "the total amount of moisture is limited with",
+      "source": "long_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Unusually high tides next week could cause coastal flooding, and wind and low pressure could make it worse.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "flooding due to high astronomical tides. Other factors may",
+      "source": "long_term",
+      "signer": "33"
+    }
+  ]
+}
