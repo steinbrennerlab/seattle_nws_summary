@@ -1,10 +1,11 @@
 {
   "date": "2026-12-18",
-  "headline": "Wet weekend, brief wintry mix Monday, cold dry Tuesday, rain returns Wednesday and Thursday.",
-  "summary": "Moist air off the Pacific is bringing rain to the lowlands and heavy mountain snow through Sunday, making for a wet, breezy weekend. Early next week, a cool storm system passes over Monday, bringing a brief wintry mix to the lowlands. Winds then shift from the east, making Tuesday the coldest, driest day, with lows near or below freezing. Rain returns to the lowlands Wednesday and Thursday with a warm front and then a cold front. High tides along the coast and already-soaked soil raise flood and landslide concerns. Forecasters are fairly confident about the mountain snow and the cold, dry Tuesday, but less sure about Monday's snow and the timing of Wednesday's switch from snow to rain.",
-  "changes": "",
-  "signature": "250da1d5b20c2c6d",
+  "headline": "Wet weekend with heavy mountain snow; lowland snow unlikely early next week.",
+  "summary": "Moist westerly winds off the Pacific keep sending weather systems into western Washington. Through the weekend, each brings rain to the lowlands and heavy snow to the Cascades, with saturated soils raising landslide risk. Early next week, a cold upper-level low passes overhead Monday, bringing a rain and snow mix to the lowlands with little accumulation, though the Cascade foothills have the best chance of snow. Winds then turn to blow from land toward the sea, bringing a cold, dry Tuesday with highs in the 30s. Rain and mountain snow return Wednesday and Thursday. Forecasters are fairly confident about the mountain snow and dry Tuesday, but less sure about lowland snow and the timing of Wednesday's change. Coastal flooding from high tides is also a concern.",
+  "changes": "The later discussion called lowland snow on Monday mostly unlikely, with little accumulation, and it no longer lists the flood watch or Skokomish River flooding among its hazards.",
+  "signature": "268ac8b7542da465",
   "discussions": [
-    "AFDSEW_202612181049"
+    "AFDSEW_202612181049",
+    "AFDSEW_202612181822"
   ]
 }

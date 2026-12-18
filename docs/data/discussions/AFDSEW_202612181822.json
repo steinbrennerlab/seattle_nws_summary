@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612181822",
+  "issued": "2026-12-18T18:22:00+00:00",
+  "headline": "Wet weekend with heavy mountain snow; lowland snow mostly unlikely early next week.",
+  "summary": "A steady stream of moist, strong westerly and southwesterly winds off the Pacific is pushing a series of weather systems into western Washington. Each one brings rain to the lowlands and heavy snow to the Cascades through the weekend. Early next week, a cold, low-altitude system called an upper low passes overhead, and then the winds turn offshore, blowing from land toward the sea, which brings cold, dry air. Another warm front and cold front follow later in the week.\n\nFor most people, that means a wet weekend, with snow piling up in the mountains and passes and little significant snow in the lowlands. Monday brings a rain and snow mix to the lowlands with little accumulation, and the Cascade foothills have the best chance of snow. Tuesday turns cold and dry, with highs in the 30s. Wednesday and Thursday bring more lowland rain and mountain snow. Coastal flooding from high tides is a concern next week, and saturated soils raise the risk of landslides.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain and mountain snow continue, with snow levels near 3,500 feet and highs around 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mountain snow intensifies as snow levels drop to around 1,500 to 2,000 feet, with lowland highs in the lower 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "The heaviest precipitation shifts back north, with a rain and snow mix possible in the hills and foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cool upper low brings a rain and snow mix to the lowlands, with little accumulation and the best snow chances in the Cascade foothills.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "Tuesday is cold and dry, Wednesday brings a warm front with a brief chance of lowland snow turning to rain, and Thursday brings a cold front with lowland rain and mountain snow at all passes.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about heavy mountain snow and cold, dry weather on Tuesday, but they are uncertain about lowland snow because total moisture is limited and the timing of Wednesday's warm front could change what falls.",
+  "hazards": [
+    "Winter storm warning for the Cascades from Pierce, Lewis, Snohomish, King, Whatcom, and Skagit counties through Sunday afternoon.",
+    "Winter weather advisory for the Olympics through Sunday morning.",
+    "High surf advisory for the Grays Harbor and northern Washington coasts from Friday afternoon through Saturday morning.",
+    "Small craft advisories for coastal and Strait of Juan de Fuca waters through Saturday."
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls instead of rain. When snow levels drop, snow reaches lower hills and valleys."
+    },
+    {
+      "term": "Upper low",
+      "definition": "A cold low-pressure system high in the atmosphere. It often brings cool air and showers as it moves over a region."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land. It usually brings moist, mild, cloudy weather to the coast and the Cascades."
+    },
+    {
+      "term": "Offshore flow",
+      "definition": "Winds blowing from land toward the ocean. In winter, it often brings cold, dry, clear weather to western Washington."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass moving in, which usually brings steady rain or snow followed by milder temperatures."
+    },
+    {
+      "term": "National Blend of Models (NBM)",
+      "definition": "A forecast tool that combines several computer weather models into one blended prediction."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Lowland snow amounts are expected to stay small on Monday because there is not much moisture.",
+      "about": "Monday",
+      "stance": "expected",
+      "quote": "However, the total amount of moisture is limited with most lowland areas seeing little to no snowfall accumulation.",
+      "source": "long_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Lowland snow may briefly fall or mix with rain Wednesday morning before changing to rain as the warm front arrives.",
+      "about": "Wednesday morning",
+      "stance": "possible",
+      "quote": "However, we may see a period Wednesday morning with lowland snow (or a rain/snow mix) turning to rain as the front moves in.",
+      "source": "long_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Coastal flooding from high tides is a potential concern next week, possibly made worse by storms, wind, and waves.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "next week's focus will be on potential coastal flooding due to high astronomical tides",
+      "source": "long_term",
+      "signer": "33"
+    }
+  ]
+}
