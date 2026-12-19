@@ -1,11 +1,10 @@
 {
   "date": "2026-11-14",
-  "headline": "Gusty, wet front tonight into Sunday, unsettled Monday, then a drier spell mid-week.",
-  "summary": "A Pacific storm front is crossing western Washington tonight and Sunday, bringing steady rain and gusty south winds. The strongest gusts, roughly 40 to 55 mph, hit the coast and San Juan Islands. Behind the front, a trough, a dip in the high-altitude winds, keeps Monday unsettled with light, scattered showers, mainly in the Olympics and Cascades, and temperatures cool into the low 50s. A deep low-pressure system is expected to approach the coast Wednesday, but forecasters expect most of its rain to stay south of the region. Drier weather follows Thursday. Confidence is lower for the midweek system and beyond, and next weekend could turn more active again. A flood watch covers the Skokomish River, and high surf is expected on the Grays Harbor and northern coasts.",
-  "changes": "The morning discussion said the midweek storm track was still coming into focus among computer models. By the evening discussion, forecasters expected the low to keep most of its rain south of western Washington, though some doubt remains about how close it gets.",
-  "signature": "fa913e25265599f7",
+  "headline": "Wet, windy front through Sunday, unsettled Monday, then a drier spell midweek.",
+  "summary": "A Pacific storm is pushing a cold front across western Washington tonight into Sunday, bringing steady rain and gusty south winds, strongest on the coast and San Juan Islands. Behind it, a dip in the upper-level flow, called a trough, keeps showers around Monday, with temperatures cooling into the low 50s. Midweek, a deep low pressure system tracks toward Northern California, and forecasters expect most of its rain to stay south of us. A drier spell follows Thursday. Confidence is lower beyond that, with the pattern possibly turning more active next weekend. Wind advisories cover the coast, San Juan Islands and Whidbey Island, and a flood watch is in effect for the Skokomish River and southern Puget Sound through Sunday morning.",
+  "changes": "The later update pinned the midweek low to Wednesday and described Monday's showers as light and scattered, mainly on the Olympics and in the Cascades. It also made the pattern after Thursday less certain, with a possibly wetter next weekend.",
+  "signature": "46fd59e57d71156d",
   "discussions": [
-    "AFDSEW_202611141727",
     "AFDSEW_202611142113",
     "AFDSEW_202611150311"
   ]

@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202612191658",
+  "issued": "2026-12-19T16:58:00+00:00",
+  "headline": "Wet weekend in the mountains, cold dry Tuesday, then a milder, wetter system midweek.",
+  "summary": "A long plume of Pacific moisture, an atmospheric river, is aimed at southwest Washington and northwest Oregon. It sags south today, then gets pinched off and pushed back north on Sunday as a weak trough offshore pushes it back north. Cooler air follows it. A weak, cool low brings a rain-snow mix Monday, then dry, cold northwest flow settles in Monday night through Tuesday.\n\nThe mountains get the most snow this weekend, with heavy snow from Stevens Pass southward Sunday. Lowland snow is doubtful, since the cold air is not yet deep enough to bring it down. Foothills in Lewis and Pierce counties could see a little snow Sunday night. Tuesday is the coldest morning, with lows in the 20s. A much warmer, wetter system arrives late Wednesday and Thursday, bringing wind and more mountain snow, and it could push the Skokomish River back above flood stage. Soils are saturated, so landslides remain a concern. A weaker system brings rain on Christmas Day.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Light rain continues, with the moisture band sagging south and rain chances dropping in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "The rain band lifts back north over the southern part of western Washington, the air cools, and heavy mountain snow falls.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A weak, cool low brings showers, with a rain-snow mix possible and highs in the 30s inland.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night through Tuesday",
+      "what": "Dry northwest flow settles in, with the coldest morning of the period, lows in the 20s, and highs only in the 30s.",
+      "source": "long_term"
+    },
+    {
+      "when": "Thursday through Christmas Day",
+      "what": "A front brings windy conditions and more mountain snow Thursday, then a weaker system brings rain on Christmas Day.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure about the dry, cold Tuesday and the warmer, wetter system midweek. They are less sure how far north Sunday's precipitation reaches, because the cold air needs a stronger push to reach the surface, and they are considering dropping the North Cascades from the winter storm warning.",
+  "hazards": [
+    "Winter storm warning for the Cascades until 4 PM Sunday.",
+    "Winter weather advisory for the Olympics until 10 AM Sunday.",
+    "High surf advisory for the Grays Harbor and northern Washington coasts until 10 AM today.",
+    "Small craft advisories for Pacific coastal waters and the west entrance to the Strait of Juan de Fuca through Sunday."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving in from the Pacific, which can produce heavy rain and snow when it reaches land."
+    },
+    {
+      "term": "Rain shadow",
+      "definition": "A drier area on the leeward side of hills or mountains, where air has already dropped much of its moisture on the windward side."
+    },
+    {
+      "term": "Orographics",
+      "definition": "Extra rain or snow that falls when moist air is forced upward over mountains, also called orographic lift."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which usually bring moist, cooler air inland."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters doubt that the cold air will reach the surface Sunday, so lowland snow is unlikely.",
+      "about": "Sunday",
+      "stance": "doubtful",
+      "quote": "Will need some mechanism to get the colder air aloft down to the surface like heavier precipitation rates and at this point that is not there.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "The North Cascades may be removed from the winter storm warning Sunday if the pattern holds.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "If the pattern holds its possible the North Cascades will be dropped out of the warning with most of the moisture remaining from Stevens Pass southward.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "A front Thursday will bring another round of mountain snow.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "Front moving through Thursday with another good shot of snow for the mountains.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

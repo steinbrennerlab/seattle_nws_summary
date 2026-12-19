@@ -1,10 +1,11 @@
 {
   "date": "2026-12-19",
-  "headline": "Mountain snow and rain Sunday, then cold dry Tuesday before a wetter, milder midweek.",
-  "summary": "A moist Pacific plume, an atmospheric river, is aimed at southwest Washington and northwest Oregon. A weak low offshore pinches it off Sunday, pushing rain back north over southern western Washington as cooler air follows. A weak disturbance passes Monday, then Tuesday turns cold and dry, with lows in the 20s. The main story for Seattle is the mountains, where heavy snow is likely Sunday in the Cascades south of Stevens Pass. Central Puget Sound sits in a rain shadow and stays drier than the south. Lowland rain may turn to a wet mix Sunday evening, with light snow possible in the foothills, though forecasters are unsure cold air will reach the lowlands. A stronger front brings milder, wetter weather midweek; saturated soils keep landslide risk up.",
-  "changes": "",
-  "signature": "778093d411a7ee62",
+  "headline": "Mountain snow and rain through Sunday, cold dry Tuesday, then a wetter, milder system midweek.",
+  "summary": "A long plume of Pacific moisture, an atmospheric river, is aimed mainly at southwest Washington and northwest Oregon, with the Seattle area feeling its edges. A weak low offshore pushes some of that rain back north Sunday, and cooler air follows behind it. The main story near Seattle is the mountains, where heavy snow is likely in the Cascades through Sunday. Lowland snow is doubtful because the cold air is not yet deep enough, though the foothills could see a little snow Sunday night. Monday brings a light rain-snow mix, then dry, cold weather settles in for Tuesday, the coldest morning, with lows in the 20s. A much warmer, wetter system arrives late Wednesday and Thursday with wind and more mountain snow. Soils are saturated, so landslide risk remains a concern.",
+  "changes": "The 8:58 AM update added a Monday rain-snow mix and a weak system bringing rain on Christmas Day, and forecasters are now considering dropping the North Cascades from the winter storm warning. It also flagged that the midweek system could push the Skokomish River back above flood stage.",
+  "signature": "67dc22c81265e3b7",
   "discussions": [
-    "AFDSEW_202612191208"
+    "AFDSEW_202612191208",
+    "AFDSEW_202612191658"
   ]
 }
