@@ -1,12 +1,13 @@
 {
   "date": "2026-12-18",
-  "headline": "Heavy mountain snow through Sunday, a possible lowland snow band Sunday night, then more rain.",
-  "summary": "A busy stream of Pacific storms keeps western Washington wet through the weekend. A low shifting slightly north brings colder air, so more precipitation falls as snow. The Cascades could get upward of 3 feet through Sunday, so check pass conditions. Lowland highs stay in the 40s, so slush may refreeze. A narrow snow band may drop 1 to 3 inches on some lowlands Sunday night, most likely south of Interstate 90. Tuesday is briefly drier. Then a broad low over the northeast Pacific steers more systems in Wednesday through Friday, with winds picking up on the coast and Puget Sound. Coastal flooding from high tides is possible next week, and saturated soils keep landslide risk high.",
-  "changes": "The 10:22 AM discussion played down lowland snow, but this afternoon's version adds a possible Sunday-night snow band as the storm track shifts north. Forecasters are still unsure exactly where that band will set up.",
-  "signature": "803697cc5be8c240",
+  "headline": "Heavy mountain snow through Sunday, with a possible lowland snow surprise Sunday night.",
+  "summary": "Forecasters see an active, wet pattern. A string of storms from the Pacific is moving into Washington on steady winds from the west, high in the atmosphere. The next system tracks a bit farther north and brings colder air, so mountain precipitation falls mostly as snow while lowland highs stay near 40 or below. The bigger question is Sunday night into Monday, when a convergence zone, a narrow band where air flows together and squeezes out snow, could drop a few inches on some lowland spots, most likely south of I-90. Forecasters are unsure where it sets up and how much falls. Tuesday turns drier, then more systems arrive late in the week, with stronger winds and high tides raising coastal flooding concerns next week.",
+  "changes": "Earlier discussions called lowland snow mostly unlikely, but by evening a possible convergence-zone snow band Sunday night had emerged as the storm track shifted north. Mountain snow and the cold pattern stayed consistent across the day.",
+  "signature": "720fa0612c1f244a",
   "discussions": [
     "AFDSEW_202612181049",
     "AFDSEW_202612181822",
-    "AFDSEW_202612182329"
+    "AFDSEW_202612182329",
+    "AFDSEW_202612190429"
   ]
 }

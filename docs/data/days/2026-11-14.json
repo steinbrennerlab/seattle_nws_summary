@@ -1,11 +1,10 @@
 {
   "date": "2026-11-14",
-  "headline": "Gusty, wet front tonight into Sunday, then a drier spell midweek.",
-  "summary": "Pacific storms are pushing through western Washington, with a dip in the high-altitude winds, called an upper-level trough, over the area and a stronger front following. Tonight into Sunday brings steady rain and gusty south winds, strongest on the coast and San Juan Islands, plus a Wind Advisory there. A flood watch covers the Skokomish River. Sunday brings showers and easing winds. Monday stays unsettled, mainly in the hills, and turns cooler. A deep low is expected near the coast Wednesday, but most of its rain should stay south of the region. A drier spell follows Thursday, though forecasters are unsure about the midweek low and what comes next weekend, when wetter weather could return.",
-  "changes": "Earlier discussions expected the midweek storm track to stay well south of the region, with a dry, cool outlook. The latest discussion describes a deep low approaching the coast Wednesday, with less certainty about how close it gets.",
-  "signature": "b4b61a82e37caa79",
+  "headline": "Gusty, wet front tonight into Sunday, unsettled Monday, then a drier spell mid-week.",
+  "summary": "A Pacific storm front is crossing western Washington tonight and Sunday, bringing steady rain and gusty south winds. The strongest gusts, roughly 40 to 55 mph, hit the coast and San Juan Islands. Behind the front, a trough, a dip in the high-altitude winds, keeps Monday unsettled with light, scattered showers, mainly in the Olympics and Cascades, and temperatures cool into the low 50s. A deep low-pressure system is expected to approach the coast Wednesday, but forecasters expect most of its rain to stay south of the region. Drier weather follows Thursday. Confidence is lower for the midweek system and beyond, and next weekend could turn more active again. A flood watch covers the Skokomish River, and high surf is expected on the Grays Harbor and northern coasts.",
+  "changes": "The morning discussion said the midweek storm track was still coming into focus among computer models. By the evening discussion, forecasters expected the low to keep most of its rain south of western Washington, though some doubt remains about how close it gets.",
+  "signature": "fa913e25265599f7",
   "discussions": [
-    "AFDSEW_202611141002",
     "AFDSEW_202611141727",
     "AFDSEW_202611142113",
     "AFDSEW_202611150311"

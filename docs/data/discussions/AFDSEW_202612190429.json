@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202612190429",
+  "issued": "2026-12-19T04:29:00+00:00",
+  "headline": "Snow for the Cascades through Sunday, with a possible lowland snow surprise Sunday night into Monday.",
+  "summary": "Forecasters see an active, wet pattern. A series of Pacific weather systems is moving into Washington on steady westerly winds aloft. The next low pressure system is tracking a bit farther north and bringing colder air. After a drier Tuesday, a broad trough over the northeast Pacific will send more systems through the end of the week.\n\nFor most people, that means rain in the lowlands and heavy mountain snow, with the Cascades possibly getting around 3 feet by Sunday afternoon. The bigger question is Sunday night into Monday, when a possible convergence zone could drop 1 to 3 inches of snow in some lowland spots, most likely south of I-90. Highs will struggle to reach 40 on Sunday, and wet ground may refreeze Monday morning. Winds pick up Wednesday night through Friday, and high tides raise coastal flooding concerns next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain and mountain snow continue, with snow rates picking up above about 3,500 feet.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Mountain snow keeps falling while winds ease behind the front.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A low system shifts north, and lowland snow is possible where a convergence zone sets up.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A drier, cold day, with most of the precipitation staying in Oregon.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Friday",
+      "what": "A new series of systems brings wind on the coast and Puget Sound, then more rain and mountain snow by Friday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Mountain snow and the cold pattern look fairly settled, but lowland snow is highly uncertain, with a wide range of 3 to 7 inches across the region and the convergence zone's exact location still unclear.",
+  "hazards": [
+    "Winter Storm Warning for Cascades passes in Pierce, Lewis, Snohomish, King, Whatcom, and Skagit counties until 4 PM Sunday.",
+    "Winter Weather Advisory for the Olympics until 10 AM Sunday.",
+    "High Surf Advisory for the Grays Harbor and northern Washington coasts until 10 AM Saturday.",
+    "Small Craft Advisories for coastal and inland waters, the Strait of Juan de Fuca, and Puget Sound and Hood Canal, ending between early and late Saturday."
+  ],
+  "glossary": [
+    {
+      "term": "convergence zone",
+      "definition": "A narrow band where air from different directions meets and forces extra precipitation to fall, often much heavier than surrounding areas."
+    },
+    {
+      "term": "wet bulb temperature",
+      "definition": "The lowest temperature air can reach through evaporation. When it is near freezing, falling rain can turn to snow."
+    },
+    {
+      "term": "trough",
+      "definition": "An elongated area of relatively low pressure in the upper atmosphere, often bringing unsettled weather."
+    },
+    {
+      "term": "stratiform precipitation",
+      "definition": "Steady, widespread rain or snow that falls from broad cloud layers, as opposed to showers or thunderstorms."
+    },
+    {
+      "term": "high astronomical tides",
+      "definition": "The highest tides, which occur when the sun and moon pull together, typically around new and full moons."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A convergence zone may bring lowland snow Sunday night into Monday.",
+      "about": "Sunday into Monday",
+      "stance": "possible",
+      "quote": "high resolution guidance from the Rapid Refresh Forecast System (RRFS) as well as the ECMWF EFI are showing potential for a convergence zone to develop",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "How much lowland snow falls this weekend is very uncertain, with a wide range of possible totals.",
+      "about": "this weekend",
+      "stance": "uncertain",
+      "quote": "there remains a large spread between the 25th and 75th percentiles, ranging from 3 to 7 inches across the region",
+      "source": "short_term",
+      "signer": "29"
+    },
+    {
+      "claim": "Coastal flooding is a concern next week because of high tides combined with weather.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "Coastal flooding will also need to be monitored next week due to the next round of high astronomical tides",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}
