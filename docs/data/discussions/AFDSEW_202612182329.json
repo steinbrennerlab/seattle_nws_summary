@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612182329",
+  "issued": "2026-12-18T23:29:00+00:00",
+  "headline": "Heavy mountain snow through Sunday, a possible lowland snow band Sunday night, then more rain.",
+  "summary": "A busy stream of Pacific storms keeps western Washington wet through the weekend. A low pressure system shifts a little farther north for Sunday into Monday and brings colder air, so more of the precipitation falls as snow. Forecasters expect a brief drier spell on Tuesday, then a broad trough of low pressure over the northeast Pacific steers a series of systems into Washington from Wednesday through Friday.\n\nThe Cascades could pick up upward of 3 feet of new snow through Sunday, so check pass conditions before traveling. Lowland highs stay in the 40s and overnight lows drop near freezing, so rain and slush can refreeze. A convergence zone may drop 1 to 3 inches of snow on some lowland areas Sunday night into Monday. Winds pick up along the coast and Puget Sound later in the week, and high tides next week raise the risk of coastal flooding.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain continues, and snow falls faster above 3,500 feet as a front moves in with gusty south winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Sunday",
+      "what": "Mountain snow keeps piling up, with the Cascades possibly getting upward of 3 feet through Sunday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday night into Monday",
+      "what": "Colder air arrives with a possible convergence zone that could drop 1 to 3 inches of snow in some lowland areas.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A short drier break, with most of the precipitation staying in Oregon and lows near freezing.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Friday",
+      "what": "A series of systems brings wind along the coast and Puget Sound and more rain and mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about mountain snow through Sunday and cold weather into early next week, but less sure where the Sunday-night snow band sets up: high-resolution models favor an area south of I-90 that could reach US 2, and the storm track has been shifting north in recent model runs. Later in the week, the discussion describes the systems only in general terms.",
+  "hazards": [
+    "Winter Storm Warning for the Cascades until 4 PM Sunday",
+    "Winter Weather Advisory for the Olympics until 10 AM Sunday",
+    "High Surf Advisory for the Grays Harbor and northern Washington coasts until 10 AM Saturday",
+    "Small Craft Advisories for coastal waters, the Strait of Juan de Fuca, Puget Sound, and Hood Canal through Saturday",
+    "Skokomish River near minor flood stage, receding now but expected to rise again",
+    "Elevated landslide risk because soils are saturated",
+    "Possible coastal flooding next week, to be monitored"
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band of enhanced rain or snow that forms where winds from different directions meet, often over Puget Sound or nearby lowlands."
+    },
+    {
+      "term": "Wet bulb temperature",
+      "definition": "The lowest temperature air can reach through evaporation alone. When it is low enough, precipitation falls as snow even if the air is slightly above freezing."
+    },
+    {
+      "term": "Stratiform precipitation",
+      "definition": "Steady, widespread rain or snow from a broad layer of clouds, as opposed to showers or thunderstorms."
+    },
+    {
+      "term": "Troughing",
+      "definition": "A stretch of relatively low air pressure in the upper atmosphere, where weather systems tend to form and move through."
+    },
+    {
+      "term": "QPF",
+      "definition": "Quantitative precipitation forecast, the expected amount of liquid precipitation, in this case rain and melted snow, over a set period."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A convergence zone may bring 1 to 3 inches of snow to some lowland areas, most likely south of I-90.",
+      "about": "Sunday afternoon into Monday morning",
+      "stance": "possible",
+      "quote": "1 to 3 inches of snow is possible wherever the convergence zone develops",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "A series of weather systems will move into Washington through the end of the week.",
+      "about": "Wednesday through Friday",
+      "stance": "expected",
+      "quote": "This broad low will direct a series of systems into Washington through the end of the week.",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Coastal flooding is a possible concern next week because of high tides and other weather factors.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "Coastal flooding will also need to be monitored next week due to the next round of high astronomical tides",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}

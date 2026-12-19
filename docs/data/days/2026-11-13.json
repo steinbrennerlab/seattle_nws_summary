@@ -1,11 +1,10 @@
 {
   "date": "2026-11-13",
-  "headline": "Wet, windy weekend with flood and wind alerts; drier, cooler weather returns midweek.",
-  "summary": "Storms from the Pacific keep western Washington wet and breezy, with a strong front arriving this weekend. Next week the storm track shifts south of the region, and a low drifts into Oregon. Later in the week, a blocking pattern (high pressure parked over the West that steers storms away) is expected to keep things dry. The weekend is the main concern. Saturday night into early Sunday brings the strongest winds, mostly on the coast and in San Juan County, plus heavy rain on the coast and in the Olympics. The Skokomish River is at risk of flooding, and big surf hits the coast. Sunday and Monday turn showery, with near-normal temperatures. Forecasters are confident about the weekend storm but less specific about the drier stretch.",
-  "changes": "The evening update made no changes to the weekend storm forecast. It added that a low drifting into Oregon will keep Sunday and Monday showery, with temperatures near normal.",
-  "signature": "3c61475b9bf72097",
+  "headline": "Wet, windy weekend with flood and wind alerts; drier weather expected midweek.",
+  "summary": "Storms coming in off the Pacific keep western Washington wet and breezy. The strongest system arrives this weekend, with the worst winds and most rain Saturday night into early Sunday. Rain totals are a few inches on the coast and about an inch or less inland. Flooding is possible in the Olympics, especially on the Skokomish River, and wind and surf alerts cover the coast and San Juan County. Sunday and Monday turn showery, with near-normal temperatures. Next week, storms are expected to shift south of the region. Drier weather should follow by late in the week, though forecasters have less detail on that part.",
+  "changes": "",
+  "signature": "8d813b9f0f900f5d",
   "discussions": [
-    "AFDSEW_202611132351",
     "AFDSEW_202611140432"
   ]
 }

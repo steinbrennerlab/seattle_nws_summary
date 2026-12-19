@@ -1,11 +1,12 @@
 {
   "date": "2026-12-18",
-  "headline": "Wet weekend with heavy mountain snow; lowland snow unlikely early next week.",
-  "summary": "Moist westerly winds off the Pacific keep sending weather systems into western Washington. Through the weekend, each brings rain to the lowlands and heavy snow to the Cascades, with saturated soils raising landslide risk. Early next week, a cold upper-level low passes overhead Monday, bringing a rain and snow mix to the lowlands with little accumulation, though the Cascade foothills have the best chance of snow. Winds then turn to blow from land toward the sea, bringing a cold, dry Tuesday with highs in the 30s. Rain and mountain snow return Wednesday and Thursday. Forecasters are fairly confident about the mountain snow and dry Tuesday, but less sure about lowland snow and the timing of Wednesday's change. Coastal flooding from high tides is also a concern.",
-  "changes": "The later discussion called lowland snow on Monday mostly unlikely, with little accumulation, and it no longer lists the flood watch or Skokomish River flooding among its hazards.",
-  "signature": "268ac8b7542da465",
+  "headline": "Heavy mountain snow through Sunday, a possible lowland snow band Sunday night, then more rain.",
+  "summary": "A busy stream of Pacific storms keeps western Washington wet through the weekend. A low shifting slightly north brings colder air, so more precipitation falls as snow. The Cascades could get upward of 3 feet through Sunday, so check pass conditions. Lowland highs stay in the 40s, so slush may refreeze. A narrow snow band may drop 1 to 3 inches on some lowlands Sunday night, most likely south of Interstate 90. Tuesday is briefly drier. Then a broad low over the northeast Pacific steers more systems in Wednesday through Friday, with winds picking up on the coast and Puget Sound. Coastal flooding from high tides is possible next week, and saturated soils keep landslide risk high.",
+  "changes": "The 10:22 AM discussion played down lowland snow, but this afternoon's version adds a possible Sunday-night snow band as the storm track shifts north. Forecasters are still unsure exactly where that band will set up.",
+  "signature": "803697cc5be8c240",
   "discussions": [
     "AFDSEW_202612181049",
-    "AFDSEW_202612181822"
+    "AFDSEW_202612181822",
+    "AFDSEW_202612182329"
   ]
 }

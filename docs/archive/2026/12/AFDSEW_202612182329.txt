@@ -1,0 +1,173 @@
+FXUS66 KSEW 182329
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+329 PM PST Fri Dec 18 2026
+
+.SYNOPSIS...
+Rain and mountain snow continue across western Washington this
+afternoon. The active pattern will continue over the weekend,
+with a variety of weather hazards in play. Significant mountain
+snow totals will continue through Sunday, with high resolution
+model guidance suggesting the possibility of a convergence zone
+Sunday night into Monday in certain lowland locations. Colder
+temperatures are forecast through the first half of next week,
+with quieter conditions expected on Tuesday before more systems
+are poised to move in through the end of the week. 
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH SUNDAY NIGHT/...
+Rain, mountain snow, and even an isolated thunderstorm have
+occurred this afternoon. The rain and mountain snow will
+continue throughout this evening, with snowfall rates
+accelerating tonight into Saturday for areas above 3,500 feet.
+Between now and Sunday afternoon, expect the Cascades to receive
+upward of 3 feet of new snow, with around a foot of snow in the
+Olympics. Make sure to check pass conditions with WSDOT if
+travel is planned over the Cascades this weekend and abide by
+requirements for said travel. 
+
+The next system to bring weather into the area is a low pressure
+system that in the most recent model runs is shifting slightly
+further north on Sunday into Monday. This system is accompanied
+by a colder airmass, and will be more conducive to additional
+mountain snow. That said, high resolution guidance from the
+Rapid Refresh Forecast System (RRFS) as well as the ECMWF EFI
+are showing potential for a convergence zone to develop Sunday
+afternoon into Monday morning. Right now, the favored location
+for it to develop is south of I-90, but its range is up to US 2
+to the north. Given the colder airmass and additional moisture
+to work with, stratiform precipitation that is moderate to heavy
+in nature may be enough to bring the wet bulb temperatures down
+enough to facilitate snowfall underneath the convergence zone. 1
+to 3 inches of snow is possible wherever the convergence zone 
+develops and could make for locally hazardous driving 
+conditions. Highs on Sunday are going to struggle to get much 
+above 40 in the Puget Sound area, with freezing temperatures 
+expected in the mountains. Any rain and/or snow that falls has 
+the potential to refreeze overnight with Monday morning lows in 
+the low 30s. 
+
+&&
+
+.LONG TERM /MONDAY THROUGH FRIDAY/...
+Cold conditions persist in through the first part of next week,
+with highs remaining in the low 40s and lows hovering around
+freezing in the lowlands. Tuesday will feature drier weather
+across the area, with more of the precipitation lingering in
+Oregon. The break is short lived as the next system gears up to
+move in on Wednesday as broad troughing settles over the NE
+Pacific. This broad low will direct a series of systems into
+Washington through the end of the week. Winds are expected to
+pick up late Wednesday night into Thursday along the coast and
+through Puget Sound. Breezy and active conditions are expected
+to persist into Friday for additional rounds of rain and
+mountain snow. 
+
+Coastal flooding will also need to be monitored next week due to
+the next round of high astronomical tides and potential
+alignment of exacerbating weather factors. 
+
+21
+
+&&
+
+.AVIATION...
+Westerly flow aloft persists with the next in a series of frontal 
+systems expected to shift onshore across Western Washington late 
+tonight. Primarily VFR ceilings will begin to deteriorate late this 
+afternoon with MVFR ceilings expected by this evening along with 
+areas of surface visibility of 3 to 5 statute miles in increasing 
+rain. Isolated thunderstorms will remain possible into this evening 
+mainly near the coast. Gusty south to southwest surface winds can 
+be expected ahead of and with the front as it shifts onshore around 
+06Z or so. Winds will ease the behind it, but poor ceilings in the 
+IFR or low end MVFR categories will persist areawide through much of 
+Saturday.
+
+KSEA...VFR ceilings expected through around 00Z before increasing 
+rain arrives and ceilings fall back to MVFR. Low end MVFR ceilings 
+are expected to prevail from this evening through much of Saturday. 
+There's a 30-50% probability of a period of IFR mid/late morning on 
+Saturday. Surface winds southerly 10 to 15 knots...with gusts of 20-
+25 knots with the arrival of the front later tonight. Winds will 
+then ease overnight.
+
+27
+
+&&
+
+.MARINE...
+The next in a series of fronts will move onshore late this evening 
+with a round of mostly small craft advisory winds across area 
+waters. Winds will ease behind the front on Saturday as weak surface 
+ridging builds across the waters. The flow will turn more northerly 
+on Sunday in response to surface ridging over the interior of 
+British Columbia and an area of low pressure moving toward the 
+Oregon coast. A weak frontal boundary will stall over the interior 
+waters early next week with relatively light winds. Another frontal 
+system will move into the coastal waters toward the middle of the 
+coming week. 
+
+Coastal seas of 17 to 22 feet today will gradually subside over the 
+weekend, but will remain above 10 feet into the first half of next 
+week.
+
+27
+
+&&
+
+.HYDROLOGY...
+The Skokomish river remains the only river in flood stage, but
+is receding at this time. The expectation based on the
+anticipated QPF and the flow upstream is that the river will
+temporarily dip just below minor flood stage on Saturday
+morning, but with additional inbound precipitation, rise again
+to just above minor flood. This forecast will continue to be
+evaluated and altered based on the QPF and anticipated
+streamflow. Additional peaks into minor flood are expected by
+the 24th and 25th as more weather systems are forecast to move
+into the area. 
+
+Additional rainfall continues to raise the potential for
+landslides as soils remain saturated. 
+
+21 
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning until 4 PM PST Sunday for Cascades of 
+     Pierce and Lewis Counties-Cascades of Snohomish and 
+     Northern King Counties-Cascades of Southern King County-
+     Cascades of Whatcom and Skagit Counties.
+
+     Winter Weather Advisory until 10 AM PST Sunday for Olympics.
+
+     High Surf Advisory until 10 AM PST Saturday for Grays Harbor 
+     County Coast-Northern Washington Coast.
+
+PZ...Small Craft Advisory until 7 PM PST Saturday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-Grays Harbor Bar.
+
+     Small Craft Advisory until 4 AM PST Saturday for Central U.S. 
+     Waters Strait Of Juan De Fuca-West Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 10 AM PST Saturday for East 
+     Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory until 2 AM PST Saturday for Puget Sound 
+     and Hood Canal.
+
+&&
+
+$$
