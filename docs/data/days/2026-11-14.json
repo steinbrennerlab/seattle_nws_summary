@@ -1,11 +1,10 @@
 {
   "date": "2026-11-14",
-  "headline": "Wet, windy front through Sunday, unsettled Monday, then a drier spell midweek.",
-  "summary": "A Pacific storm is pushing a cold front across western Washington tonight into Sunday, bringing steady rain and gusty south winds, strongest on the coast and San Juan Islands. Behind it, a dip in the upper-level flow, called a trough, keeps showers around Monday, with temperatures cooling into the low 50s. Midweek, a deep low pressure system tracks toward Northern California, and forecasters expect most of its rain to stay south of us. A drier spell follows Thursday. Confidence is lower beyond that, with the pattern possibly turning more active next weekend. Wind advisories cover the coast, San Juan Islands and Whidbey Island, and a flood watch is in effect for the Skokomish River and southern Puget Sound through Sunday morning.",
-  "changes": "The later update pinned the midweek low to Wednesday and described Monday's showers as light and scattered, mainly on the Olympics and in the Cascades. It also made the pattern after Thursday less certain, with a possibly wetter next weekend.",
-  "signature": "46fd59e57d71156d",
+  "headline": "Gusty, wet front tonight into Sunday, unsettled Monday, drier spell mid-week.",
+  "summary": "A Pacific storm is sending a front across western Washington tonight and into Sunday, bringing steady rain, then showers, and strong south winds that are strongest on the coast and in the San Juan Islands. Wind advisories cover those areas, high surf alerts are posted along the coast, and a flood watch is in place for the Skokomish River area. Behind the front, a dip in the upper-level air flow, called a trough, keeps Monday unsettled and cooler, in the low 50s, with only light, scattered showers, mostly on the Olympic Peninsula and in the Cascades. A deep storm system approaches the coast Wednesday, but most of its rain should stay south of us, and a drier spell follows Thursday. Forecasters are less sure beyond that, and the pattern could turn more active next weekend.",
+  "changes": "",
+  "signature": "e2b661b5298f4ab8",
   "discussions": [
-    "AFDSEW_202611142113",
     "AFDSEW_202611150311"
   ]
 }

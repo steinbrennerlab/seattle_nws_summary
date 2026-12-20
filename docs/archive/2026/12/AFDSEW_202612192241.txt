@@ -1,0 +1,159 @@
+FXUS66 KSEW 192241
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+241 PM PST Sat Dec 19 2026
+
+.SYNOPSIS...
+Precipitation is beginning to fade over western Washington this
+afternoon, but it isn't the end of the active pattern. The
+system responsible for the precipitation will swing back north
+tomorrow before moving east of the area. Cooler air returns
+early next week with a temporary reprieve in the weather on
+Tuesday. Additional systems will progress through the area
+Wednesday into Thursday and likely through the end of the week. 
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH MONDAY NIGHT/...
+Radar imagery this afternoon shows a tapering trend in the
+precipitation, with orographic support in the Cascades starting
+to wane. Precipitation will be focused south overnight, with
+lows cooling into the mid 30s overnight throughout Puget Sound,
+with mid 20s in the mountains.  
+
+Sunday will be dynamic as the moisture shifts north again.
+Mountain snowfall will continue, but there is now a winter
+weather advisory that will go into effect tomorrow afternoon for
+the Cascade valleys and foothills zones from Snohomish County 
+south. Two to four inches of snow is expected along the lower
+elevations of I-90 and areas south (North Bend, Enumclaw,
+Buckley) and US 2 (Barring and Skykomish). Areas south of Mount
+Rainier and in the US 12 corridor could see locally higher
+amounts of snow between Sunday afternoon and Monday afternoon.
+For Seattle, probabilities for measurable snow (at least a tenth
+of an inch) are around 20% for Sunday afternoon. Temperatures
+are going to remain above freezing so anything that accumulates
+will only do so briefly. Going into Monday and into Monday
+afternoon, those chances are increased slightly to 25-30% but 
+will be dependent upon a convergence zone that is expected to 
+develop. There is still significant variability in where it will
+be, though the suggestion in the higher resolution models at
+this time favor the location to be in Snohomish and northern
+King County. The crux to the mountain snow potential in Puget 
+Sound and at lower elevations really are the temperatures that 
+are going to be above freezing. Despite a northerly component to
+the wind, there is not a bank of cold air coming with it to 
+make the snow more of a sure thing. This forecast is going to 
+remain highly variable and dependent upon short term conditions 
+being conducive or not. 
+
+&&
+
+.LONG TERM /TUESDAY THROUGH SATURDAY/...
+Tuesday will garner a brief reprieve in the activity as high
+pressure returns to the area. A few coastal showers are
+possible, but much of the interior will be drier. Tuesday
+morning lows will be colder, with upper 20s expected throughout
+Puget Sound and low 20s to teens in the mountains. Any
+precipitation that has fallen on Monday and Monday night may be
+susceptible to re-freezing and hazardous driving conditions on
+Tuesday morning. 
+
+Snow levels are expected to remain below pass level throughout
+the rest of the week, and as activity returns through the rest
+of the week, additional mountain snow, foothills and valley
+snow and lowland rain are expected. Breezy and windy conditions
+are possible on Wednesday night and Thursday, particularly
+along the coast and north interior. With holiday travel ramping
+up across the Cascades and the threat for additional mountain
+snow, please continue to check with WSDOT for the latest on pass
+conditions and travel requirements. 
+
+Coastal flooding threats also increase throughout the week,
+starting along the coast on Monday and transitioning inland
+throughout the week. Vulnerable shorelines and locations may be
+at risk through the end of the week, with adjacent roadways and
+beaches possibly becoming flooded. The coastal flood threat will
+continue to be monitored with the combination of active weather. 
+
+By the end of the week, there is some variability on the
+forecast solution, where some scenarios keep rain and mountain
+snow in the forecast, others suggest a quieter regime. For now,
+chance PoPs remain in the forecast into next weekend. 
+
+21
+
+&&
+
+.AVIATION...
+A frontal system to the south over Oregon, will shift 
+inland Sunday allowing precipitation and lower ceilings to lift back 
+into Western Washington Sunday as an upper level wave moves into 
+southern Oregon. Westerly flow aloft will become southwesterly 
+Sunday morning. The low level air mass remains moist with MVFR to 
+IFR conditions with little overall change in the ceilings 
+overnight. 
+
+KSEA...Abundant low level moisture have been supporting IFR ceilings 
+just below 1 kft and visibilities at or below 3 miles. This will 
+likely continue this evening and overnight with ceilings near 1kft to 
+1.5 kft. Light rain will spread northward to the terminal Sunday 
+morning by 17Z. Easterly winds 5-8kt will veer to the SW during the 
+evening then become northeasterly by 12z Sun. 
+
+&&
+
+.MARINE...
+Seas will remain elevated this weekend over both the
+Coastal Waters and west entrance to the Strait of Juan de Fuca.
+Northwesterly winds will increase on Sunday the frontal system to 
+the south shifts inland, Southerly winds and seas increase toward 
+midweek as another strong frontal system moves into area waters. 
+
+&&
+
+.HYDROLOGY...
+The Skokomish river has fallen below flood stage and will
+continue to recede. With additional precipitation expected later
+in the week, the river is forecast to rise above flood stage
+again so additional headlines may be necessary. No other rivers
+are expected to flood. Additionally, the landslide threat will
+continue to be monitored with additional precipitation inbound
+on saturated soils. 
+
+21
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning until 4 PM PST Sunday for Cascades of 
+     Pierce and Lewis Counties-Cascades of Snohomish and 
+     Northern King Counties-Cascades of Southern King County.
+
+     Winter Weather Advisory from 4 PM Sunday to 4 AM PST Monday 
+     for Foothills and Valleys of Central King County-
+     Foothills and Valleys of Pierce and Southern King 
+     Counties-Foothills and Valleys of Snohomish and Northern 
+     King Counties-Foothills and Valleys of Thurston and Lewis 
+     Counties.
+
+     Winter Weather Advisory until 10 AM PST Sunday for Olympics.
+
+PZ...Small Craft Advisory until 4 AM PST Sunday for Grays Harbor 
+     Bar.
+
+     Small Craft Advisory until 4 PM PST Sunday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+&&
+
+$$

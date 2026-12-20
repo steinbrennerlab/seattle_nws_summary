@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612192241",
+  "issued": "2026-12-19T22:41:00+00:00",
+  "headline": "Snow chances return Sunday and Monday, then a stormy, wetter pattern builds through late week.",
+  "summary": "A weather system weakening over western Washington this afternoon does not mark the end of the active pattern. It swings back north on Sunday before moving east, and cooler air settles in early next week. Tuesday brings a brief break as high pressure returns. More systems then move through from Wednesday into Thursday and likely through the end of the week.\n\nThe main story for most people is snow in the mountains and foothills on Sunday, with two to four inches possible at lower elevations along I-90 and US 2. Seattle has only a small chance of measurable snow, since temperatures stay above freezing and anything that falls will melt quickly. On Monday, a convergence zone may bring snow to Snohomish and northern King counties, but its exact location is uncertain. Refreezing on Tuesday morning could make roads hazardous. Wind and coastal flooding risks grow later in the week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain tapers off in the north while showers stay focused to the south, with lows in the mid 30s around Puget Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Moisture shifts north again, bringing snow to the foothills and passes, with a winter storm warning in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A convergence zone may bring extra snow to Snohomish and northern King counties, though its location is uncertain.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A brief break with mostly dry weather inland and a few coastal showers, but cold enough for refreezing.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "Another system brings rain, mountain and foothill snow, and breezy to windy conditions, especially on the coast.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the overall wet, active pattern, but less sure about snow at lower elevations because temperatures near freezing make accumulation hit-or-miss, and the convergence zone's location is still unclear; the outlook for the end of the week is also uncertain.",
+  "hazards": [
+    "Winter storm warning in the Cascades until 4 PM Sunday",
+    "Winter weather advisory for foothills and valleys from 4 PM Sunday to 4 AM Monday",
+    "Winter weather advisory for the Olympics until 10 AM Sunday",
+    "Small craft advisories for coastal and Strait waters through Sunday",
+    "Coastal flooding threat increasing through the week",
+    "Skokomish River expected to rise above flood stage again later in the week",
+    "Landslide risk on saturated soils as more rain arrives"
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, often producing a strip of heavier precipitation."
+    },
+    {
+      "term": "Orographic support",
+      "definition": "Extra rain or snow produced when moist air is forced up over mountains."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "PoPs",
+      "definition": "Probability of precipitation, meaning the forecast chance that measurable rain or snow falls at a given spot."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A marine alert warning that winds or seas may be hazardous for boats smaller than large commercial vessels."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A convergence zone may develop Monday, with its location still uncertain.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "will be dependent upon a convergence zone that is expected to develop",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Monday's precipitation could refreeze overnight and make Tuesday morning driving hazardous.",
+      "about": "Tuesday morning",
+      "stance": "possible",
+      "quote": "may be susceptible to re-freezing and hazardous driving conditions on Tuesday morning",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Forecasters are unsure whether the end of the week will stay wet or turn quieter.",
+      "about": "By the end of the week",
+      "stance": "uncertain",
+      "quote": "some scenarios keep rain and mountain snow in the forecast, others suggest a quieter regime",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}
