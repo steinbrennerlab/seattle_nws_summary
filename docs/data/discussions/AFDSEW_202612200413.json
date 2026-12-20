@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612200413",
+  "issued": "2026-12-20T04:13:00+00:00",
+  "headline": "Wet, unsettled stretch continues, with mountain snow Sunday and more systems through the week.",
+  "summary": "A storm system that brought rain is fading tonight, but the storm track over the region stays active. The system swings back north Sunday, then moves east of the area. Cooler air arrives early next week, with a brief break on Tuesday. More systems then move in from Wednesday into Thursday and likely through the end of the week.\n\nFor most of western Washington, expect rain in the lowlands and snow in the mountains and foothills, with some breezy conditions. Lowland snow is uncertain because temperatures stay near or above freezing, so any accumulation would be brief. Snow on Sunday mainly affects the Cascade foothills and valleys. Holiday travel over the mountain passes may be difficult. The coastal flooding threat grows through the week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers fade over western Washington, and most areas stay dry while moisture shifts north later.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Moisture returns, bringing mountain snow and a winter weather advisory for the Cascade foothills and valleys, with a few inches of snow at lower elevations near I-90.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A convergence zone may bring a bit more snow to Snohomish and northern King County, though lowland snow chances stay low.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A brief break as high pressure returns, with a few coastal showers and colder mornings that could leave wet roads icy.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "More systems bring rain, mountain and foothill snow, and breezy to windy conditions, especially on the coast and north interior.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the cooler air and the return of active weather, but they are uncertain about where the Monday convergence zone will set up, whether lowland snow will stick, and whether the pattern stays wet through next weekend because models disagree on the details.",
+  "hazards": [
+    "Winter storm warning for the Cascades until 4 PM Sunday.",
+    "Winter weather advisory for foothills and valleys from 4 PM Sunday to 4 AM Monday, including central King, Pierce, Snohomish, Thurston, and Lewis counties.",
+    "Winter weather advisory for the Olympics until 10 AM Sunday.",
+    "Small craft advisories for coastal waters and the Grays Harbor bar.",
+    "Coastal flooding threat increasing through the week, with possible flooding of beaches and roads.",
+    "Skokomish River expected to rise above flood stage again later in the week.",
+    "Landslide threat on saturated soils as more rain arrives."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and enhance clouds and precipitation, often setting up over parts of the Puget Sound area."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Probability of precipitation (PoPs)",
+      "definition": "The forecast chance that measurable precipitation will fall at a given location during a stated period."
+    },
+    {
+      "term": "High-resolution models",
+      "definition": "Computer forecast models with a finer grid, which can show local features such as convergence zones in more detail."
+    },
+    {
+      "term": "Flood stage",
+      "definition": "The river level at which flooding of nearby land begins, as set by the National Weather Service for each river gauge."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A convergence zone may develop Monday, but its exact location is still uncertain.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "There is still significant variability in where it will be",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Lowland snow is unlikely to stick because temperatures stay above freezing.",
+      "about": "Sunday and Monday",
+      "stance": "doubtful",
+      "quote": "Temperatures are going to remain above freezing so anything that accumulates will only do so briefly.",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The pattern late in the week could either stay wet or turn quieter, and forecasters do not yet know which.",
+      "about": "By the end of the week",
+      "stance": "uncertain",
+      "quote": "By the end of the week, there is some variability on the forecast solution",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}
