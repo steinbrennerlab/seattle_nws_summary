@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612201200",
+  "issued": "2026-12-20T12:00:00+00:00",
+  "headline": "Cold rain today, snow in the foothills tonight, drier Tuesday, then another system Wednesday.",
+  "summary": "A low pressure system off Oregon is lifting north over the area today and moving east tonight. Behind it, a cold upper-level trough (a dip in the high-altitude flow) keeps showers going Monday. Drier northwesterly air arrives Monday night and lasts into Tuesday, with a brief ridge of high pressure passing through. A new system arrives Wednesday into Thursday, and more systems are expected around Christmas and Saturday.\n\nToday brings cold rain that turns to a rain and snow mix this afternoon, with snow in the foothills tonight. The southern foothills could see 2 to 4 inches, while any lowland snow will be wet and add up to an inch or less. Monday brings showers and a possible band of snow whose location is still uncertain. Tuesday is chilly, with lows in the 20s and highs in the 30s. Wednesday into Thursday brings wind, lowland rain, and more snow in the mountains, with snow levels likely below the passes for Christmas Eve travel.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Cold rain spreads north, turns to a rain and snow mix this afternoon, and northerly winds gust to about 30 mph.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Snow falls in the foothills and Cascades, while lowland snow is possible but light.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Showers continue, with a possible snow band near Puget Sound and rain in most lowlands.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Drier and chilly under a brief ridge, with lows in the 20s and highs in the 30s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "Wind, lowland rain, and another round of Cascade snow as a front moves through.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the overall pattern and the cold air, but unsure how much snow falls in the lowlands and where Monday's convergence zone forms, since the cold air is marginal and depends on how strong the onshore flow develops.",
+  "hazards": [
+    "Winter storm warnings for the Cascades through this afternoon, and for foothills south of Seattle through early Monday.",
+    "Winter weather advisories for the eastside, the foothills and valleys near Seattle, and the Olympics this morning.",
+    "Small craft advisories for coastal and Puget Sound waters through Monday.",
+    "Coastal flood advisory for the eastern Strait of Juan de Fuca this morning.",
+    "Expected: coastal flooding likely from Wednesday, and the Skokomish River likely back above flood stage after Thursday's rain."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that usually brings cooler air and showers to the surface below."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-altitude bulge in the winds that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Puget Sound convergence zone",
+      "definition": "A narrow band of showers or snow that can form when air flows together over the Sound and the Cascade foothills, sometimes dropping heavier precipitation in one spot."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which bring moist marine air inland."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters lean toward the convergence zone forming south of I-90 on Monday morning.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "Leaning towards the southern solution at this point so will have higher pops Monday morning for the South Sound.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Snow levels are expected to stay below the mountain passes for Christmas Eve travel.",
+      "about": "Christmas Eve",
+      "stance": "expected",
+      "quote": "At this point the snow levels look to be below all the passes",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Coastal flooding is likely to begin as storms bring low pressure and strong winds to the coast.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "coastal flooding issues are likely beginning Wednesday",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

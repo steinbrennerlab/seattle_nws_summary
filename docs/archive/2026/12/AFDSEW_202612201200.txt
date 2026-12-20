@@ -1,0 +1,228 @@
+FXUS66 KSEW 201200
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+400 AM PST Sun Dec 20 2026
+
+.SYNOPSIS...
+System over Western Oregon lifting north today over the area. 
+The system will move east tonight. Cool upper level trough 
+Monday keeping showers in the forecast. Drying northwesterly 
+flow aloft developing Monday night will continue into Tuesday. 
+Temporary upper level ridge moving through Tuesday night. Next 
+system arriving Wednesday into Thursday with locally windy 
+conditions, lowland rain and another round of snow for the 
+mountains. Additional systems will move through Christmas day 
+and Saturday.
+
+&&
+
+.SHORT TERM /TODAY THROUGH TUESDAY/...
+Satellite imagery shows cloudy skies over Western Washington
+this morning. Doppler radar has most of the precipitation from
+Cowlitz county southward. Temperatures were in the mid 30s to
+lower 40s. 
+
+It's a month too late but it is going to be hard to hold a
+candle today in Western Washington, not only from the cold rain
+but the increasing northerly winds as well. 
+
+So far so good with the forecast. The band of precipitation 
+sunk south last night into early this morning. 
+
+Upper level trough digging south back near 140W. This has
+started the process of buckling the flow aloft from westerly to
+southwesterly. As this process continues this morning the band
+of precipitation will lift north into at least the area from
+Everett southward. Temperatures will be above freezing, in the 
+upper 30s, so the precipitation will initially be in the form of
+rain. Temperatures, both at the surface and aloft, will begin 
+cooling late this morning into the afternoon hours. Like 
+previous runs model 1000-850 mb thickness values drop below 1300
+meters after 18z/10 am, 925 mb temperatures lowering to a 
+little below 0C and 850 mb temperatures down to -4 or -5C by 
+late afternoon. Good to see the thickness values below 1300 
+meters but the 925mb and 850 mb temperatures are marginal for 
+snow down to the surface. Will need help getting the snow levels
+down to sea level and in this scenario that help will have to 
+be in the form of increasing precipitation rates. The best 
+chances for this to happen is in the Cascade foothills of Pierce
+and Lewis county. Have upgraded the winter weather advisory to 
+a winter storm warning for those locations beginning late this 
+afternoon. For most of the lowlands snow level hovering just 
+above the surface. That doesn't mean folks in the lower 
+elevations will not see snow. It's possible the precipitation 
+type turns to snow at times late in the afternoon even down to 
+sea level but the snow will not accumulate. Have added the 
+eastside to the winter weather advisory starting at 4 pm this 
+afternoon. Snow level will be low enough that places like Cougar
+and Tiger Mountain will see accumulating snow beginning late 
+this afternoon. Northerly winds picking up with gusts up to 30 
+mph this afternoon. If there was some cold air in Southern 
+British Columbia this would be the variable to drive the snow 
+level down to the surface but temperatures in Southern British 
+Columbia are in the mid to upper 30s, just like here in Western 
+Washington. 
+
+Summary of the last paragraph...rain developing this morning,
+precipitation changing to rain/snow mix later this afternoon
+with accumulating snow above about 500 feet over the southern
+portion of the area late afternoon.
+
+Precipitation band moving east of the Cascades tonight after
+06z. The window from 00z-06z will be the best time to see any
+accumulating snow in the elevations just above the surface.
+Precipitation rates very light north of Everett so expect the
+precipitation to be in the form of rain or rain snow mixed. A
+little bit higher precipitation rates from Everett southward
+increasing the chances for the precipitation to turn to snow
+just above the surface. Like what usually happens here the
+marginally cold air arrives as the precipitation moves out of 
+the area. Could see an inch or less in the lowlands down close
+to the surface. The snow is not going to be light and fluffy. 
+It's going to be wet and heavy so even if there is a tenth of an
+inch of water, which would be an inch of snow, in this case it 
+will result in less than an inch of snow accumulation. 
+Different story in the foothills with most locations above 500 
+feet getting just snow this evening into early Monday morning. 
+Heaviest precipitation rates expected south of I-90 in the 
+foothills with a winter storm warning for the foothills of 
+Southern King, Pierce and Lewis county. Could see total snow 
+accumulations as much as 6 inches by sunrise Monday morning with
+2 to 4 inches the most likely outcome. In the foothills of
+Central and Northern King county and Snohomish county a little
+less precipitation with 1 to 3 inch snow accumulations. In the
+Cascades an additional 3 to 6 inches of snow tonight with a
+little more at Mount Rainier. 
+
+Moving on to Monday morning the next forecast "issue" will be
+the possibility of a convergence zone setting up. The air mass
+will be cold enough for the precipitation type to be snow in the
+zone. The question is, does it form and where? Surface gradients
+turning onshore early Monday morning. This will warm the lower
+layers of the air mass enough to get the snow level away from
+close to sea level except where the precipitstion rates from
+convergence could drive it down tothe surface. Right now the 
+models are indicating two possible locations for the convergence
+zone. One in the usual location near the King/Snohomish county 
+border ( but closer to the Cascades than the Puget Sound ) and 
+the other is south of I-90. It will all depend on how strong the
+post system onshore flow develops. Leaning towards the southern
+solution at this point so will have higher pops Monday morning 
+for the South Sound. Upper level trough moving over the area 
+during the day keeping at least a chance for showers in the 
+forecast though the afternoon hours. For the most part with the 
+low level onshore flow the precipitation type outside the 
+convergence zone and higher elevations will be rain Monday 
+afternoon. Highs only in the 30s.
+
+Trough kicks out to the east Monday night with pops out of the
+forecast for most of the area by early Tuesday morning.
+Clearing skies will make for a cold morning with lows in the 
+20s even in the metro area. 
+
+Tuesday looks like a small break in the action with an upper
+level ridge building offshore and dry northwesterly flow aloft
+continuing through the afternoon. It will be a chilly day with 
+highs in the 30s except lower 40s along the coast. Felton 
+ 
+&&
+
+.LONG TERM /TUESDAY NIGHT THROUGH SATURDAY/...
+Upper level ridge moving through the area Tuesday night. Warm
+front brushing the northwest portion Wednesday. Precipitation
+with the trailing cold front arriving Wednesday night with
+increasing winds over the Northwest Interior. Cold front moving
+through Thursday with another round of snow for the Cascades. At
+this point the snow levels look to be below all the passes so if
+you are planning on traveling across the Cascades Christmas Eve
+be prepared for winter driving conditions. Additional systems
+moving through into the weekend. 
+
+Another round of high tides starts next week. With the lower
+pressure and winds accompanying the weather systems moving 
+through the area coastal flooding issues are likely beginning 
+Wednesday. Felton
+
+&&
+
+.AVIATION...A cool trough and upper low will move into the Pac
+NW today with a moist air mass in place. The flow aloft is SW to
+W. Near the surface, expect gusty N winds this afternoon and
+evening with gusts to 20-25 kt. Snow levels around 1000 ft,
+lowering to around 500-1000 ft tonight with a snow or rain/snow
+mix possible, especially King/Snohomish counties south. Precip 
+mostly shifting east and into the Cascades after 06z tonight. 
+Cool and showery on Monday with scattered showers, mainly coast 
+and central/southern interior. 33
+
+KSEA...Rain spreading north today with a rain/snow mix possible
+around 21z, and light snow by 00-06z. Gusty N winds to 20-25 kt
+this afternoon and evening. Winds easing and turning back 
+southerly near 12z Monday. 33
+
+&&
+
+.MARINE...Increasing northerly flow over the waters today as a
+980-985 mb low shifts east into Oregon. The flow will turn
+onshore on Monday as the low weakens and shifts farther inland.
+Seas remain elevated through Tuesday. Southerly flow increases
+midweek as another strong frontal system moves in with gales 
+likely. Elevated seas expected as well with west swells over 20
+ft. The pattern remains active into the weekend as additional
+frontal systems move in. 33
+&&
+
+.HYDROLOGY...
+The Skokomish River will remain in action stage through the
+middle of week. Heavy rain along the south slopes of the
+Olympics Thursday will most likely push the river back above
+flood stage. There is a good chance with additional systems that
+the river remains above flood stage though next weekend. 
+
+River flooding is not forecast on the remainder of the rivers 
+in the area in the next 7 days. Felton 
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Winter Storm Warning until 4 PM PST this afternoon for 
+     Cascades of Pierce and Lewis Counties-Cascades of 
+     Snohomish and Northern King Counties-Cascades of Southern 
+     King County.
+
+     Winter Weather Advisory from 4 PM this afternoon to 4 AM PST 
+     Monday for Eastside-Foothills and Valleys of Central King 
+     County-Foothills and Valleys of Snohomish and Northern 
+     King Counties.
+
+     Winter Storm Warning from 4 PM this afternoon to 4 AM PST 
+     Monday for Foothills and Valleys of Pierce and Southern 
+     King Counties-Foothills and Valleys of Thurston and Lewis 
+     Counties.
+
+     Coastal Flood Advisory from 8 AM this morning to noon PST 
+     today for Eastern Strait of Juan de Fuca.
+
+     Winter Weather Advisory until 10 AM PST this morning for 
+     Olympics.
+
+PZ...Small Craft Advisory until 4 PM PST Monday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-Grays Harbor Bar-
+     West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Small Craft Advisory from 10 AM this morning to 4 AM PST 
+     Monday for Admiralty Inlet-East Entrance U.S. Waters 
+     Strait Of Juan De Fuca-Northern Inland Waters Including 
+     The San Juan Islands-Puget Sound and Hood Canal.
+
+&&
+
+$$

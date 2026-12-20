@@ -1,11 +1,10 @@
 {
   "date": "2026-11-15",
-  "headline": "Showers taper Monday, drier Tuesday through Friday, more active weather possible next weekend.",
-  "summary": "The big picture is a large dip in the jet stream, called a trough, that has settled over the western U.S. behind a cold front. A deep low-pressure system well offshore is expected to drop south and move into California by Thursday, so most of its energy misses Washington. Showers taper off Monday, with light snow possible in the higher hills. Tuesday turns drier, with some afternoon sun and highs in the 50s. Wednesday brings breezy east winds through gaps in the Cascades, with showers mostly south of Seattle. Thursday and Friday look drier and near normal for the season. Coastal areas face high surf and small craft advisories (warnings for small boats) into early next week. Forecasters are less sure about next weekend, when the trough is expected to deepen again over the ocean and bring more active weather back.",
-  "changes": "The early discussions had a chance of rain Saturday, but the later ones dropped that and shifted the wetter weather to next weekend. The midweek system was also expected to miss Washington more clearly by afternoon.",
-  "signature": "ac67de834374f67e",
+  "headline": "Showers taper Monday, drier Tuesday through Friday, wetter weather possible next weekend.",
+  "summary": "A cool, unsettled pattern is slowly easing. A large dip in the jet stream, called a trough, sits over the western U.S. behind a cold front. Its main energy drops south out over the ocean, mostly missing Washington. Showers taper off Monday, with light snow possible in higher hills. Tuesday turns drier with some afternoon sun and highs in the 50s. Wednesday brings breezy east winds through Cascade gaps, with showers mostly south of Seattle. Thursday and Friday look drier and near normal. Forecasters are less sure about next weekend, when the trough may deepen over the ocean and bring more active weather back.",
+  "changes": "Earlier discussions pointed to a specific chance of rain on Saturday and possible morning fog Tuesday, but the later ones drop the Saturday rain chance and describe only a general return of active weather next weekend. The snow level estimate also came down to about 3,000 to 4,000 feet.",
+  "signature": "f0b6fe617e242323",
   "discussions": [
-    "AFDSEW_202611151125",
     "AFDSEW_202611151713",
     "AFDSEW_202611152142",
     "AFDSEW_202611160416"
