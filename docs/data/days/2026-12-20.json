@@ -1,10 +1,11 @@
 {
   "date": "2026-12-20",
-  "headline": "Rain and snow today, mostly drier Tuesday, another wet system Wednesday into Thursday.",
-  "summary": "A low off Oregon lifts north over the area today, and a cold dip in the high-altitude winds keeps showers going Monday. Cold rain today turns to rain and snow this afternoon, with a few inches possible in the southern foothills tonight but only wet, light snow in the lowlands. Drier air arrives Monday night and mostly holds through chilly Tuesday. Another system brings wind, lowland rain, and mountain snow Wednesday into Thursday, with snow levels likely below the passes for Christmas Eve travel. Forecasters are fairly confident in the overall pattern but unsure how much snow reaches the lowlands, since the cold air is marginal.",
-  "changes": "",
-  "signature": "b2b04da9b7fe4e81",
+  "headline": "Snow in the foothills tonight, dry chilly Tuesday, another wet system Thursday.",
+  "summary": "A low pressure system off Oregon is lifting north over western Washington, followed by a cold upper-level trough, a dip in the high-altitude winds, that keeps showers going Monday. Tuesday turns drier and chilly under a brief stretch of high pressure aloft, with lows in the 20s and highs in the 30s. Today's cold rain changes to a mix this afternoon, with snow mainly in the foothills tonight, where a few inches are possible south of Interstate 90. Monday's showers may bring a band of snow, but its location is uncertain because the cold air is only marginal. Another system arrives Wednesday into Thursday with gusty wind, lowland rain, and snow in the Cascade passes, and more systems are expected around Christmas and Saturday.",
+  "changes": "The later discussion narrowed the expected snow to foothills south of Interstate 90 and described it as a few inches, down from the earlier 2 to 4 inch estimate. It also no longer mentioned the coastal flooding and Skokomish River concerns from the morning update.",
+  "signature": "2c7fa93e34b03713",
   "discussions": [
-    "AFDSEW_202612201200"
+    "AFDSEW_202612201200",
+    "AFDSEW_202612201748"
   ]
 }

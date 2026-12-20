@@ -1,0 +1,73 @@
+{
+  "id": "AFDSEW_202612201748",
+  "issued": "2026-12-20T17:48:00+00:00",
+  "headline": "Snow in the foothills tonight, a dry, chilly Tuesday, then another wet system Thursday.",
+  "summary": "A low-pressure system off Oregon is lifting north over western Washington today, and a cold upper-level trough follows it into Monday, keeping showers in the forecast. Drying northwesterly flow then takes over Tuesday under a brief upper-level ridge, a stretch of high pressure aloft. The next system arrives Wednesday into Thursday with gusty winds, lowland rain, and more mountain snow, and more systems are expected Christmas Day and Saturday.\n\nWhat you will notice: today's rain turns to a rain-snow mix in the afternoon, with snow mainly in the foothills and little or none in the lowlands. Tonight the foothills south of Interstate 90 could get a few inches of snow, while Monday brings cold, showery weather with highs in the 30s. Tuesday is chilly, with lows in the 20s, and Thursday's storm will bring snow to the Cascade passes.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain turns to a rain-snow mix in the afternoon, with snow mainly in foothills above about 500 feet.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Heaviest snow falls in the foothills south of Interstate 90, while the lowlands see little or none.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Cold showers continue, with a possible snow-making convergence zone and highs in the 30s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A brief dry break brings chilly weather, with highs in the 30s and lows in the 20s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "Gusty winds, lowland rain, and more mountain snow arrive, with snow reaching the Cascade passes.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the overall pattern and mountain snow, but unsure where the Monday morning convergence zone forms and how much snow reaches the lowlands, since the cold air is only marginal.",
+  "hazards": [
+    "Winter Storm Warning for the Cascades of Pierce, Lewis, Snohomish, and King counties until 4 PM today.",
+    "Winter Storm Warning for the foothills and valleys of Pierce, southern King, Thurston, and Lewis counties until 4 AM Monday.",
+    "Winter Weather Advisory for the eastside and foothills of King and Snohomish counties until 4 AM Monday.",
+    "Coastal Flood Advisory for the eastern Strait of Juan de Fuca until noon today.",
+    "Small Craft Advisories for coastal waters, the Strait of Juan de Fuca, and Puget Sound until Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that brings cooler air and unsettled weather to the surface below."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the high-altitude winds that tends to bring drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and push air upward, which can produce heavier, localized precipitation. The Puget Sound convergence zone is a well-known example."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which bring moist, cool marine air inland."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding is likely starting Wednesday because of low pressure and strong winds from the incoming systems.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "With the lower pressure and winds accompanying the weather systems moving through the area coastal flooding issues are likely beginning Wednesday.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

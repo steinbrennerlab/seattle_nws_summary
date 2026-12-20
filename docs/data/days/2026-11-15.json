@@ -1,11 +1,10 @@
 {
   "date": "2026-11-15",
-  "headline": "Showers taper Monday, drier Tuesday through Friday, wetter weather possible next weekend.",
-  "summary": "A cool, unsettled pattern is slowly easing. A large dip in the jet stream, called a trough, sits over the western U.S. behind a cold front. Its main energy drops south out over the ocean, mostly missing Washington. Showers taper off Monday, with light snow possible in higher hills. Tuesday turns drier with some afternoon sun and highs in the 50s. Wednesday brings breezy east winds through Cascade gaps, with showers mostly south of Seattle. Thursday and Friday look drier and near normal. Forecasters are less sure about next weekend, when the trough may deepen over the ocean and bring more active weather back.",
-  "changes": "Earlier discussions pointed to a specific chance of rain on Saturday and possible morning fog Tuesday, but the later ones drop the Saturday rain chance and describe only a general return of active weather next weekend. The snow level estimate also came down to about 3,000 to 4,000 feet.",
-  "signature": "f0b6fe617e242323",
+  "headline": "Showers taper Monday, drier Tuesday through Friday, more active weather possible next weekend.",
+  "summary": "A large dip in the jet stream, called a trough, has settled over the western U.S. behind a cold front. A deep low aloft is forecast to dive south well offshore, reaching California by Thursday, so its main energy mostly misses Washington. Showers taper off Monday, with a few lingering and some light snow possible in higher hills. Tuesday turns drier with some afternoon sun and highs in the 50s. Wednesday's system mostly stays south of Seattle, though breezy east winds blow through some Cascade gaps. Thursday and Friday look drier and near normal for the season. Forecasters are less sure about next weekend, when the trough may deepen again offshore and bring more active weather back.",
+  "changes": "The later discussion adds that the Skokomish River should drop below flood stage Monday and stay there, and that snow levels sit around 3,000 to 4,000 feet during heavier showers. The coastal flood advisory from the afternoon is no longer listed, and coastal small craft advisories now extend into early Tuesday.",
+  "signature": "9a429e9641e7c87c",
   "discussions": [
-    "AFDSEW_202611151713",
     "AFDSEW_202611152142",
     "AFDSEW_202611160416"
   ]
