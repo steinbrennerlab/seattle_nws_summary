@@ -1,0 +1,96 @@
+{
+  "id": "AFDSEW_202612211117",
+  "issued": "2026-12-21T11:17:00+00:00",
+  "headline": "Dry, cold Tuesday, then rain and mountain snow Wednesday night into Thursday.",
+  "summary": "A storm that brought snow to the area has moved east. Today a cool upper-level trough, a dip in the upper-level flow, sits overhead before shifting east tonight. Drier northwesterly flow follows through Tuesday, then a ridge of high pressure passes Tuesday night. Another system arrives Wednesday night, with more weather systems possible into the weekend.\n\nToday's onshore flow and a convergence zone bring showers and a possible inch or two of snow near Snohomish and Skagit counties. Tuesday morning is likely the coldest of the season, with freezing wet roads. Wednesday warms to the mid 40s with rain. Thursday brings rain to the lowlands, heavy mountain snow and travel trouble in the passes, and gusty winds. King tides and storm winds worsen coastal flooding, mostly around Christmas.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers continue, with snow possible under a convergence zone near Snohomish and Skagit counties.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Skies clear and the air turns cold, setting up freezing conditions on less-traveled roads.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A sunny day with a cold morning, likely the coldest of the season, and highs only in the 30s to low 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Temperatures warm to the mid 40s, with a chance of rain and the start of another king tide cycle.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "A cold front brings lowland rain, heavy mountain snow in the Cascades, and gusty winds in the Northwest Interior.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters sound fairly sure about the cold Tuesday and the Wednesday warm-up, but snow amounts, the exact precipitation type, and the timing of the weekend systems are hedged with words like could and at this time.",
+  "hazards": [
+    "Winter storm warning until 4 AM today for the Cascades and some foothills and valleys in Pierce, King, Lewis, and Thurston counties.",
+    "Winter weather advisories until 4 AM today for parts of the Puget Sound lowlands and foothills, plus a Tuesday advisory for the Everett and Marysville area.",
+    "Coastal flood advisories today on the Strait of Juan de Fuca and the Grays Harbor coast.",
+    "Gale warning for outer coastal waters until 4 PM today, with small craft advisories on coastal and inland waters into Tuesday.",
+    "Expected: wind advisory-level winds in the Northwest Interior Thursday.",
+    "Expected: coastal flooding around Christmas Eve and Christmas Day during the king tides.",
+    "Expected: the Skokomish River near flood stage through the weekend.",
+    "Expected: a rising landslide threat as more rain falls on saturated soils."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and lift air, often producing a concentrated area of showers or snow."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude flow of air, usually linked to cooler, unstable weather at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A rise in the high-altitude flow of air, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Onshore flow",
+      "definition": "Winds blowing from the ocean toward land, which bring moist air and clouds to the coast and the western slopes."
+    },
+    {
+      "term": "King tide",
+      "definition": "An unusually high tide that occurs when the sun, moon, and Earth line up, raising the risk of coastal flooding."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Another round of significant snow is expected in the Cascades, with hard driving in the passes.",
+      "about": "Wednesday night into Thursday",
+      "stance": "expected",
+      "quote": "Snow levels will be below the passes making for another round of significant snow in the Cascades",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Coastal flooding from the king tides is expected to be worst around Christmas Eve and Christmas Day.",
+      "about": "Christmas Eve and Christmas Day",
+      "stance": "expected",
+      "quote": "The worst flooding will be Christmas Eve and Christmas day.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "The timing of a stronger system arriving this weekend is uncertain.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "a stronger system timed into the area Saturday night",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

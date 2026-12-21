@@ -1,11 +1,10 @@
 {
   "date": "2026-11-16",
-  "headline": "Mostly dry until Wednesday; wetter, more active pattern returns next weekend.",
-  "summary": "A deep upper-level low offshore drifts south Wednesday, while a trough, a dip in the winds aloft, deepens over the ocean into next weekend and steers wetter systems our way. Tonight a brief ridge of high pressure keeps things mostly dry. For the next couple of days, expect fog in the early mornings. Wednesday brings spotty showers over the southern half of the region, cooler highs, and gusty east winds through the Cascade gaps. Thursday and Friday look drier. The weekend and early next week turn wetter and more active, with rising chances of flooding on the Skokomish River, which is still below flood stage. Forecasters are fairly sure about the next two days, but the weekend timing and strength remain uncertain.",
-  "changes": "Since the afternoon discussion, forecasters added a possibility of gusts over 35 mph in the Cascade gaps Wednesday morning and rising flood chances on the Skokomish River early next week. The river is still below flood stage.",
-  "signature": "7c32b90df9af8dc3",
+  "headline": "Mostly dry until Wednesday, then a wetter, more active pattern returns next weekend.",
+  "summary": "A deep cold low sits offshore, a pocket of cold air high in the atmosphere, and drifts south Wednesday. Behind it, a dip in the winds aloft deepens over the ocean into next weekend, steering more wet systems toward us. A brief ridge of high pressure, a zone of higher air aloft, keeps the next two days mostly dry, with foggy early mornings. Wednesday brings spotty showers to the southern half of the region, cooler highs, and gusty east winds through gaps in the Cascades. Thursday and Friday look drier. The weekend and early next week turn wetter and more active, with rising chances of river flooding on the Skokomish River. Forecasters are fairly sure about the next two days, but the weekend timing and strength remain uncertain.",
+  "changes": "Forecasters now sound fairly sure about Wednesday's showers and gusty winds, where the earlier update called the gusts only a chance. A flood risk for the Skokomish River was added for early next week, though the river is currently below flood stage.",
+  "signature": "3b05d4f06265931f",
   "discussions": [
-    "AFDSEW_202611161045",
     "AFDSEW_202611161655",
     "AFDSEW_202611162248",
     "AFDSEW_202611170421"

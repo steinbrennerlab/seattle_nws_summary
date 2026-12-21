@@ -1,0 +1,74 @@
+{
+  "id": "AFDSEW_202612210403",
+  "issued": "2026-12-21T04:03:00+00:00",
+  "headline": "Snow ends Monday, a brief dry break Tuesday, then wet systems return through Christmas.",
+  "summary": "A cold, showery spell from the northwest is winding down. A brief break arrives Monday night into Tuesday as drier air and high pressure settle in. After that, Pacific weather systems arrive one after another from Wednesday through the weekend, bringing rain, mountain snow and wind.\n\nSnow in the Cascades, foothills and parts of the lowlands should end by Monday morning. Tuesday will be cold and dry, with lows in the mid 20s and highs only near the upper 30s. Wednesday brings rain and mountain snow, with the strongest winds along the coast and the eastern Strait. Snow levels should stay below the passes, so holiday travel could be difficult. Christmas Day looks showery, and the weekend looks wetter and breezier.",
+  "timeline": [
+    {
+      "when": "Tonight through Monday morning",
+      "what": "Snow tapers off in the lowlands, while snow continues over the Cascades, passes and foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Drier, colder air brings a brief break, with lows in the mid 20s and highs near the upper 30s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Tuesday night into Wednesday",
+      "what": "The next system brings rain and mountain snow, with the strongest winds on the coast and in the eastern Strait.",
+      "source": "long_term"
+    },
+    {
+      "when": "Christmas Day",
+      "what": "A weaker system brings showers.",
+      "source": "long_term"
+    },
+    {
+      "when": "Weekend",
+      "what": "Stronger activity is possible, with lowland rain, mountain snow and breezy winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure about the snow ending Monday and the cold, dry Tuesday, but they are less certain about the timing and strength of the systems later in the week, and they say snow amounts and snow levels for the holidays still need watching.",
+  "hazards": [
+    "Winter Storm Warning until 4 AM Monday for the Cascades, and for foothills and valleys in Pierce, Thurston, Lewis and southern King counties.",
+    "Winter Weather Advisories until 4 AM Monday for parts of the eastside, foothills and lowlands, and until 10 PM tonight for parts of Seattle, Everett, Olympia and the Shoreline area.",
+    "Coastal Flood Advisories Monday morning for the eastern Strait of Juan de Fuca and the Grays Harbor coast.",
+    "Gale Warnings for the outer coastal waters until 4 PM Monday.",
+    "Small Craft Advisories for Strait, Puget Sound and coastal waters into Monday.",
+    "The Skokomish River is expected to rise to minor flood stage late in the week, and the landslide threat continues with more rain on saturated soils."
+  ],
+  "glossary": [
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions meet and squeeze out a line of heavier showers or snow, often over the Sound or the Cascades."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. Snow levels below a mountain pass mean the pass will get snow."
+    },
+    {
+      "term": "Northwesterly flow",
+      "definition": "Winds blowing from the northwest, which usually bring cooler, drier air to western Washington after a system passes."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "Unusually high tides caused by the alignment of the sun, moon and earth, which can flood low waterfront areas, especially when combined with storm winds."
+    },
+    {
+      "term": "Gale warning",
+      "definition": "A marine warning for sustained winds of about 34 to 47 knots, which is dangerous for boats and can produce large waves."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "High tides next week could flood roads near waterfronts and erode beaches.",
+      "about": "next week",
+      "stance": "possible",
+      "quote": "Vulnerable waterfront locations may be susceptible to erosion and roads nearby may become flooded.",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}

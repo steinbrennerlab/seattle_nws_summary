@@ -1,34 +1,34 @@
 {
-  "start": "2026-11-15",
-  "end": "2026-12-14",
-  "headline": "A quiet start gave way to storm after storm, with more expected this week.",
-  "summary": "Mid-November began with a big dip in the jet stream (a trough) over the western U.S. Its main storm energy passed south into California. Forecasters expected a drier, foggy stretch, but from the first days they kept saying a more active pattern would return around the weekend of Nov 21–22. That call held. The dry, foggy days arrived as planned, and by Tuesday Nov 17 forecasters were already adding a wetter, windier week ahead.\n\nLate November was the stormiest stretch. A broad trough over the Pacific sent a steady line of storms toward Washington, with rain, mountain snow, gusty winds and coastal flooding worries made worse by very high tides. The expected peak shifted around, first Wednesday, then Tuesday, then Thursday Nov 26, but the overall stormy picture never wavered. A brief weekend break arrived as forecast. The next storm, on Monday Nov 30, was uncertain for days because computer models disagreed on its path. It ended up weaker than the worst-case versions.\n\nEarly December brought a quieter, mostly dry spell under high pressure. Forecasters first mentioned a possible atmospheric river (a long plume of Pacific moisture) on Dec 2, but at first it was aimed at British Columbia. By Dec 5–6 they were confident it would reach western Washington, and it brought two storms through about Dec 10. More systems followed, and the latest outlook is a strong cold front tonight with heavy mountain snow, then a wet week with another system Thursday into Friday. Forecasters are less sure about a cooler trend by Sunday.",
+  "start": "2026-11-22",
+  "end": "2026-12-21",
+  "headline": "A stormy month with brief dry breaks; coastal flooding concern now centers on Christmas.",
+  "summary": "Late November opened with forecasters confident in a wet, windy week. A slow-moving low-pressure system offshore was steering a string of Pacific storms toward western Washington. The uncertainty was how strong the midweek storm would be. The peak settled on Wednesday night into Thursday, with strong winds, heavy rain, heavy mountain snow, and coastal flooding from some of the year's highest tides. A dry weekend break was doubtful at first, then became a firm call. A possible strong storm for the holiday weekend faded. The Monday storm, Nov 30, was forecast to weaken as it moved into British Columbia, and flooding was limited mainly to the Skokomish River.\n\nEarly December was calmer, as high pressure kept things mostly dry. Forecasters first said only that the following week looked more active. On Dec 2 they named a specific threat: an atmospheric river (a long stream of moist air from the Pacific), though it was then aimed at British Columbia. By Dec 5 they had pinned it to Tuesday through Thursday, and that timing mostly held. The details kept shifting. The storms were described as two rounds, and the heaviest rain was later narrowed to a short, intense burst Thursday morning. Through mid-December, flood and landslide worries on saturated ground rose and fell. The Skokomish River stayed the main river concern.\n\nThe latest outlook has a cold, dry Tuesday, likely the coldest morning of the season. Rain returns Wednesday, followed by gusty winds and heavy mountain snow Thursday. Forecasters are most worried about coastal flooding around Christmas Eve and Christmas Day, when very high tides arrive, and about soaked ground. Lowland snow was a recurring question. It looked possible in the Dec 15 to 19 forecasts, with a narrow snow band the most uncertain piece. The snow band was dropped by Dec 20. More storms are possible into the weekend, but forecasters are least sure about their timing.",
   "turning_points": [
     {
-      "date": "Tue Nov 17",
-      "what": "Forecasters added a wetter, windier pattern for early the following week, ending hopes for a lasting quiet spell."
+      "date": "Thu Nov 26",
+      "what": "A possible strong storm for the holiday weekend was dropped. The focus moved to a Monday system whose track forecasters disagreed on."
     },
     {
-      "date": "Mon Nov 23",
-      "what": "Coastal flooding was expected to peak earlier, and flood watches were issued for the Seattle area and Puget Sound lowlands."
+      "date": "Mon Nov 30",
+      "what": "Flood worries shrank as the storm weakened heading into British Columbia. The late-week system was expected to fall apart with little impact."
     },
     {
-      "date": "Tue Nov 24",
-      "what": "The storm's peak moved to Thursday, with a winter storm watch added for the North Cascades."
-    },
-    {
-      "date": "Sat Nov 28",
-      "what": "Computer models began to agree on Monday's storm track, making a wet, windy Monday more likely and later in the week drier."
-    },
-    {
-      "date": "Sat Dec 5",
-      "what": "The loose idea of a stormier week became a confident atmospheric river forecast for Tuesday through Thursday."
+      "date": "Wed Dec 2",
+      "what": "A vague 'more active pattern' became a specific atmospheric river possible by Tuesday, though it was aimed at British Columbia."
     },
     {
       "date": "Wed Dec 9",
-      "what": "Thursday's storm was reshaped as a short, intense burst of wind and rain, followed by a cooler, showery Friday."
+      "what": "Heavy rain through Friday was replaced by a short, intense burst Thursday morning, followed by a cooler, showery Friday."
+    },
+    {
+      "date": "Fri Dec 18",
+      "what": "A possible Sunday-night lowland snow band appeared as the storm track shifted north. Earlier forecasts had called lowland snow mostly unlikely."
+    },
+    {
+      "date": "Sun Dec 20",
+      "what": "The Monday snow band disappeared from the outlook. Forecasters now expect snow to end Monday morning, then a dry Tuesday before storms return Wednesday."
     }
   ],
-  "signature": "fcd66d43ee2bc111",
-  "written": "2026-12-14"
+  "signature": "bba05552b9d80656",
+  "written": "2026-12-21"
 }

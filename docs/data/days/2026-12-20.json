@@ -1,12 +1,13 @@
 {
   "date": "2026-12-20",
-  "headline": "Snow tonight in the hills, cold dry Tuesday, then a wet, busy stretch into Christmas.",
-  "summary": "A busy, wet pattern is setting up, with storms arriving off the Pacific one after another. A low off Oregon is lifting north today, with a cold trough aloft keeping showers going Monday. Tonight into Monday morning, rain mixes with snow, mostly in the foothills and mountains. Monday night into Tuesday brings a brief dry break with cold northwesterly air, lows in the 20s and highs in the upper 30s. Wednesday brings rain, mountain snow, and strong southerly coastal winds, with snow levels below the passes complicating holiday travel. More systems are possible through Christmas and the weekend, though that stretch is least certain. Saturated ground raises landslide concerns, and the Skokomish River may reach minor flooding late week.",
-  "changes": "The afternoon discussion added a landslide threat on saturated soils and a possible minor flood on the Skokomish River, and it highlighted strong southerly coastal winds Wednesday. It also flagged the weekend as the least certain part of the outlook.",
-  "signature": "2938edcc31932502",
+  "headline": "Snow ends Monday, a brief dry Tuesday, then wet systems return through Christmas.",
+  "summary": "A cold, showery spell from the northwest is winding down. Snow in the Cascades, foothills, and parts of the lowlands should end by Monday morning. A brief break follows Monday night into Tuesday, when drier air and high pressure settle in, bringing a cold, dry day with lows in the 20s and highs near the upper 30s. After that, Pacific weather systems arrive one after another from Wednesday onward. Wednesday brings rain, mountain snow, and the strongest winds along the coast and the eastern Strait. The snow line should stay below the passes, so holiday travel could be difficult. Christmas Day looks showery, and the weekend looks wetter and breezier, though forecasters are least certain about that stretch.",
+  "changes": "Compared with the earlier discussions, the snow is now expected to end by Monday morning, and the possible Monday snow band is no longer mentioned. The later systems are described with less certainty about their timing and strength.",
+  "signature": "46c584d8b0a0d1fe",
   "discussions": [
     "AFDSEW_202612201200",
     "AFDSEW_202612201748",
-    "AFDSEW_202612210004"
+    "AFDSEW_202612210004",
+    "AFDSEW_202612210403"
   ]
 }
