@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612210004",
+  "issued": "2026-12-21T00:04:00+00:00",
+  "headline": "Snow-rain mix tonight, a brief dry Tuesday, then more wet systems into Christmas.",
+  "summary": "Forecasters see a busy, wet pattern, with weather systems arriving from the Pacific one after another. A short break comes Monday night into Tuesday, when drier northwesterly flow settles in and brings colder air. After that, the pattern turns active again, with another system Wednesday and more weather from Christmas through the weekend.\n\nFrom tonight into Monday morning, a rain and snow mix will fall, mostly as snow in the foothills, mountains, and areas east of Puget Sound, with little sticking on roads near the Sound. Tuesday will be dry but cold, with morning lows in the 20s and highs only in the upper 30s. Wednesday's system brings more rain and mountain snow, with strong southerly winds along the coast. Snow levels are expected to stay below the passes, which could complicate holiday travel.",
+  "timeline": [
+    {
+      "when": "Tonight through Monday morning",
+      "what": "A rain and snow mix spreads across western Washington, with snow most likely east of the Sound and to the south.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night through Tuesday night",
+      "what": "Drier northwesterly flow brings a brief break, with cold mornings and highs only in the upper 30s on Tuesday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A new system brings rain and mountain snow, with strong southerly winds along the coast and eastern Strait.",
+      "source": "long_term"
+    },
+    {
+      "when": "Christmas Day",
+      "what": "A weaker system brings showery conditions.",
+      "source": "long_term"
+    },
+    {
+      "when": "Over the weekend",
+      "what": "Stronger activity is possible, with lowland rain, mountain snow, and breezy winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the wet, snowy start and the cold Tuesday, but less sure about how much snow falls where, since surface temperatures are borderline near the Sound. The weekend is the least certain part, because the strength of the systems is still being worked out.",
+  "hazards": [
+    "Winter storm warning until 4 AM Monday for the Cascades, foothills, and valleys of Pierce, King, Thurston, and Lewis counties",
+    "Winter weather advisories for many lowland and eastside areas, some ending tonight and others Monday morning",
+    "Coastal flood advisories Monday morning and afternoon for the eastern Strait of Juan de Fuca and the Grays Harbor coast",
+    "Small craft advisories and gale warnings for coastal and inland waters through Monday",
+    "Skokomish River expected to rise to minor flooding late in the week",
+    "Landslide threat continuing as more rain falls on saturated soils"
+  ],
+  "glossary": [
+    {
+      "term": "Northwesterly flow",
+      "definition": "Winds blowing from the northwest, which usually bring cooler, drier air to western Washington after a system passes."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The elevation above which precipitation falls as snow rather than rain. Snow levels below pass elevations mean snow is likely over mountain passes."
+    },
+    {
+      "term": "Dew point",
+      "definition": "The temperature to which air must cool for water vapor to condense. When air temperature and dew point are close, precipitation is more likely."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "Unusually high tides caused by the alignment of the sun, moon, and Earth. They can flood low coastal areas, especially when strong winds or low pressure add to them."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A marine warning that winds or seas are hazardous for small boats, though below the strength of a gale warning."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Snow levels are expected to stay below pass level through the end of the week, so repeated mountain snow is likely.",
+      "about": "Wednesday through the end of the week",
+      "stance": "expected",
+      "quote": "Snow levels are expected to stay below pass level through the end of the week",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The weekend could bring stronger weather than the systems earlier in the week.",
+      "about": "the weekend",
+      "stance": "possible",
+      "quote": "stronger activity is possible over the weekend",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Coastal flooding risk next week is uncertain and will be watched closely as more systems arrive.",
+      "about": "next week",
+      "stance": "uncertain",
+      "quote": "the combination will be watched for any coastal flood exacerbation",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}
