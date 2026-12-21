@@ -1,12 +1,10 @@
 {
   "date": "2026-11-16",
-  "headline": "Mostly dry until Wednesday, then a wetter, more active pattern returns next weekend.",
-  "summary": "A deep cold low sits offshore, a pocket of cold air high in the atmosphere, and drifts south Wednesday. Behind it, a dip in the winds aloft deepens over the ocean into next weekend, steering more wet systems toward us. A brief ridge of high pressure, a zone of higher air aloft, keeps the next two days mostly dry, with foggy early mornings. Wednesday brings spotty showers to the southern half of the region, cooler highs, and gusty east winds through gaps in the Cascades. Thursday and Friday look drier. The weekend and early next week turn wetter and more active, with rising chances of river flooding on the Skokomish River. Forecasters are fairly sure about the next two days, but the weekend timing and strength remain uncertain.",
-  "changes": "Forecasters now sound fairly sure about Wednesday's showers and gusty winds, where the earlier update called the gusts only a chance. A flood risk for the Skokomish River was added for early next week, though the river is currently below flood stage.",
-  "signature": "3b05d4f06265931f",
+  "headline": "Mostly dry through Friday, then a wetter, more active pattern returns next weekend.",
+  "summary": "Forecasters are watching a deep pocket of cold air high in the atmosphere, offshore over the Pacific. It will drift south Wednesday and then deepen, steering more wet weather toward the area from the weekend on. Tonight a brief break of high pressure keeps most places dry. For the next couple of days, expect fog in the early mornings. Wednesday brings spotty showers to the southern half of the region, cooler highs, and gusty east winds through the Cascade gaps, the low spots in the mountains. Thursday and Friday look drier. The weekend and early next week turn wetter and more active, and the chance of river flooding rises early next week. Forecasters sound fairly sure about the next two days. The weekend rests on the latest model runs, and they did not say how confident they are about the timing or strength of those systems.",
+  "changes": "",
+  "signature": "63eaa230bed6ea47",
   "discussions": [
-    "AFDSEW_202611161655",
-    "AFDSEW_202611162248",
     "AFDSEW_202611170421"
   ]
 }

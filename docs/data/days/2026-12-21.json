@@ -1,10 +1,11 @@
 {
   "date": "2026-12-21",
-  "headline": "Dry, cold Tuesday, then rain and mountain snow Wednesday night into Thursday.",
-  "summary": "A snowy storm has moved east, and a cool dip in the upper atmosphere is passing overhead. Drier northwest winds follow through Tuesday, which is likely the coldest morning of the season, with freezing wet roads. High pressure brings a brief break Tuesday night. Another system arrives Wednesday night, after a mild, rainy Wednesday in the mid 40s. Thursday brings rain to the lowlands, heavy mountain snow with travel trouble in the passes, and gusty winds. More weather systems are possible into the weekend, though timing is uncertain. Coastal flooding is likely around Christmas Eve and Christmas Day during high king tides, and rivers and landslide risks rise as rain falls on already soaked ground.",
-  "changes": "",
-  "signature": "bbb52b41510b66be",
+  "headline": "Cold, sunny Tuesday, then a wet, windy system arrives Wednesday night into Thursday.",
+  "summary": "A storm that brought snow has moved east, and a cool dip in the upper-level winds is pulling out tonight. A ridge of high pressure brings dry, clear weather Tuesday, the likely coldest morning of the season, with leftover moisture that could freeze on back roads. A warm front brings rain and mid-40s temperatures Wednesday. A cold front Thursday brings rain to the lowlands, mountain snow that makes pass travel difficult, and gusty winds. Snow should stay in the passes through the holiday weekend, with more systems possible. Winds and high tides could cause coastal flooding mainly around Christmas, and rain on saturated soils raises landslide concern later this week. Forecasters are less certain about the weekend details.",
+  "changes": "The later discussion describes Wednesday as a warm front and Thursday as a cold front, and it adds that snow should stay in the passes through the holiday weekend. It also says the Skokomish River should rise back above flood stage Thursday, which the earlier discussion did not state.",
+  "signature": "874f070bb6c6029d",
   "discussions": [
-    "AFDSEW_202612211117"
+    "AFDSEW_202612211117",
+    "AFDSEW_202612211743"
   ]
 }

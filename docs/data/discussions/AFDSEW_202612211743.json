@@ -1,0 +1,96 @@
+{
+  "id": "AFDSEW_202612211743",
+  "issued": "2026-12-21T17:43:00+00:00",
+  "headline": "Cold, sunny Tuesday, then a wet, windy system arrives Wednesday night into Thursday.",
+  "summary": "A system that brought snow has moved east, and a cool trough aloft, a dip in the upper-level winds, is pulling out tonight. A ridge of high pressure aloft moves through Tuesday, bringing dry, clear weather. A warm front brushes the area Wednesday, a cold front follows Thursday, and more weather systems roll through into the weekend.\n\nThe biggest impacts are early-week cold: Tuesday morning should be the coldest of the season, and overnight freezing of leftover moisture could make less-traveled roads slick. Wednesday brings rain and mid-40s temperatures. Thursday's cold front brings rain, mountain snow that makes pass travel difficult, and gusty winds. Snow is expected to stay in the passes through the holiday weekend, and winds and high tides could bring coastal flooding, mainly around Christmas Eve and Christmas Day.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers taper off, with a light snow band lingering over Snohomish County before weakening and drifting south.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Skies clear and the air turns sharply colder, setting up a freezing night with slick roads.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A sunny but chilly day, with temperatures only reaching the mid 30s to lower 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A warm front brings rain to the coast and some rain inland, with highs in the mid 40s and king tides starting to cause coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A cold front brings rain, heavy mountain snow in the passes, and wind strong enough for advisories in the northwest interior.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "The discussion gives no formal confidence level, but it hedges the flooding timing with 'at this time' and describes the weekend systems in looser terms, so those details are less settled than the Tuesday and Thursday forecast.",
+  "hazards": [
+    "Winter Weather Advisory for snow in the Everett and Marysville lowlands, until 1 PM today",
+    "Coastal Flood Advisory for the eastern Strait of Juan de Fuca and Grays Harbor coast, until 1 PM today",
+    "Gale Warning for coastal waters, until 4 PM today",
+    "Small Craft Advisories for the Strait and coastal waters, through Tuesday morning",
+    "Expected: wind advisory-level winds in the northwest interior Thursday",
+    "Expected: coastal flooding during king tides, worst around Christmas Eve and Christmas Day",
+    "Expected: the Skokomish River back above flood stage Thursday and near flood stage through the weekend",
+    "Landslide threat being watched as more rain falls on saturated soils later this week"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds, usually linked to cooler, unsettled weather at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the high-altitude winds, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Convergence zone",
+      "definition": "A narrow band where winds from different directions collide, often producing a concentrated area of showers or snow."
+    },
+    {
+      "term": "King tide",
+      "definition": "An unusually high tide, typically around the time of a full or new moon, that can cause flooding along the coast, especially when storm winds add to it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ice pellets",
+      "definition": "Small, hard pellets of frozen rain or sleet, usually formed when a layer of warm air sits above freezing air near the ground."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The worst coastal flooding is most likely around Christmas Eve and Christmas Day.",
+      "about": "Christmas Eve and Christmas Day",
+      "stance": "possible",
+      "quote": "At this time the worst of the flooding looks to be Christmas Eve and Christmas day.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Thursday's system will bring heavy mountain snow and hard driving in the passes.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "Snow levels will be below the passes making for another round of significant snow in the Cascades and problematic driving conditions in the passes.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Freezing leftover moisture could make less-traveled roads hazardous overnight.",
+      "about": "Tonight",
+      "stance": "possible",
+      "quote": "This will freeze overnight potentially creating some travel problems on the roads less traveled.",
+      "source": "short_term",
+      "signer": "Felton"
+    }
+  ]
+}
