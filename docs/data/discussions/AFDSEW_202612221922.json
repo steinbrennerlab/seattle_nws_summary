@@ -1,0 +1,95 @@
+{
+  "id": "AFDSEW_202612221922",
+  "issued": "2026-12-22T19:22:00+00:00",
+  "headline": "Cold, dry day ahead, then a wet, windy, snowy Thursday with possible coastal flooding.",
+  "summary": "A ridge of high pressure sitting offshore is giving western Washington a brief dry spell, with cool days and cold nights. A warm front brushes the area Wednesday, then a stronger cold front arrives Thursday. Forecasters are watching for rain in the lowlands, heavy snow in the mountains, and gusty winds as these systems move through.\n\nThursday looks like the main event, with wind, heavy snow over the passes, and possible serious coastal flooding. The Skokomish River is forecast above flood stage Thursday, and the ground is already saturated, so landslides are being watched. A weaker system arrives Christmas day, and another front Saturday could bring strong easterly winds to the foothills. A ridge may try to build Sunday, bringing a possible break.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Dry and cool, with fog and low clouds in the morning and some sun possible in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A warm front brings rain to the coast and a chance of rain inland by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A cold front brings wet, windy weather, heavy mountain snow, and possible serious coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Christmas day",
+      "what": "A weaker system brings more showers after a brief lull.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Another front could bring strong easterly winds to the foothills.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the Wednesday and Thursday systems, but they are less sure about the strength and timing of the Saturday system and whether the ridge will arrive Sunday, since the models disagree.",
+  "hazards": [
+    "Winter Storm Watch for the Cascades from Wednesday afternoon through Friday afternoon.",
+    "Winter Storm Watch for the Olympics from Wednesday morning through Friday morning.",
+    "Wind advisories are likely to be issued for Thursday, with gusts of 40 to 50 mph in the northern interior.",
+    "High Surf Advisory for the Grays Harbor and northern Washington coasts from Wednesday afternoon to Thursday afternoon.",
+    "Coastal Flood Advisory for the Grays Harbor coast and the eastern Strait of Juan de Fuca through this afternoon.",
+    "Gale Watch for the coastal waters and the east entrance of the Strait of Juan de Fuca on Wednesday.",
+    "Small Craft Advisory for the coastal waters until noon today."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-pressure area in the upper atmosphere that usually brings dry, settled weather to the surface below."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass that moves in and usually brings steady, light to moderate rain."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a colder air mass that pushes warm air up and often brings a band of heavier rain and gusty winds."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that funnel through gaps and low points in terrain, such as passes and valleys at the foot of the mountains."
+    },
+    {
+      "term": "Ensemble members",
+      "definition": "Individual forecast runs from one computer model, each started with slightly different conditions, used to gauge how much forecasts could vary."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong easterly winds could hit the foothills on Saturday as a new front arrives.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "This scenario has the potential to produce some strong easterly winds in the foothills.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Coastal flooding could reach moderate to major levels Thursday, driven by low pressure and wind.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "The combination of lower pressure and winds Thursday could produce moderate to major coastal flooding along the coast",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "A ridge may bring a break Sunday, but forecasters are not sure it will hold.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "Models hinting at some ridge building Sunday but still enough ensemble members with precipitation to keep slight chance pops in the forecast.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

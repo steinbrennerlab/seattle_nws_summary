@@ -1,12 +1,10 @@
 {
   "date": "2026-11-17",
-  "headline": "Mostly dry Thursday and Friday; wetter, windier pattern expected early next week.",
-  "summary": "Western Washington sits between weather systems. A ridge of high pressure moves over the region Thursday and Friday, bringing sinking, drying air, so those days should be mostly dry with temperatures near or slightly below normal. A weak system over the weekend brings light rain and snow in the mountain passes, with little impact expected. The bigger change comes early next week, when a deep dip in the jet stream over the central Pacific steers a series of stronger storms toward the area. That should bring more widespread rain, mountain snow, and some wind, with rivers rising, though no flooding is forecast. Forecasters are still unsure of the details of the weekend and next week's storms, which should become clearer in the coming days.",
-  "changes": "The forecast firmed up through the day: the weekend system was described as weak with little impact, and the afternoon discussion first flagged a wetter, windier pattern for early next week. The morning outlook had left weekend rain chances broadly uncertain.",
-  "signature": "6060755e4d6ebf52",
+  "headline": "Mostly dry Thursday and Friday, then a wetter, windier pattern likely early next week.",
+  "summary": "Western Washington is sitting between weather systems. A storm offshore is heading south toward Oregon and California, so the area sees only light rain, mostly south of Everett, on Wednesday. Later in the week, a ridge of high pressure, a zone of high air pressure that brings sinking, drying air, settles over the area and keeps Thursday and Friday quiet and dry, with temperatures near or a bit below normal. A weak weekend system brings light rain and snow to the mountain passes with little impact. The bigger story is next week. A strong jet stream, a fast river of wind high in the atmosphere, is expected to dip the upper-level flow over the central Pacific, steering a series of stronger storms toward the region. That should bring wetter weather, mountain snow, and some wind, with rivers rising but no flooding expected. Details of those storms remain uncertain and should become clearer in the coming days. Coastal waters will see strong winds and high seas on Wednesday.",
+  "changes": "",
+  "signature": "1355a0979aec3181",
   "discussions": [
-    "AFDSEW_202611171622",
-    "AFDSEW_202611172135",
     "AFDSEW_202611180418"
   ]
 }
