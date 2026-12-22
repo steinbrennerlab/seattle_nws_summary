@@ -1,11 +1,10 @@
 {
   "date": "2026-11-17",
-  "headline": "Dry Thursday and Friday, then wetter, windier weather likely early next week.",
-  "summary": "Western Washington sits between weather systems. A storm offshore moves south Wednesday, bringing only light rain, mostly south of Everett. Later in the week, a ridge of high pressure, a dome of settled, dry air, moves overhead. Farther out, the jet stream, a fast band of high-altitude wind, dips deeply over the Pacific and steers stronger storms toward us early next week. Thursday and Friday look quiet and dry, with temperatures near or slightly below normal. A weak weekend system brings light rain and mountain-pass snow, with little impact. Early next week looks wetter and windier, with more widespread rain, mountain snow, and rivers rising, though no flooding is forecast. Details remain unsettled.",
-  "changes": "Early discussions focused on cold, foggy mornings and an uncertain weekend rain chance. By afternoon, forecasters added a wetter, windier pattern for early next week, and by evening they described the weekend system as weak with little impact.",
-  "signature": "0bd4136624ba8a6e",
+  "headline": "Mostly dry Thursday and Friday; wetter, windier pattern expected early next week.",
+  "summary": "Western Washington sits between weather systems. A ridge of high pressure moves over the region Thursday and Friday, bringing sinking, drying air, so those days should be mostly dry with temperatures near or slightly below normal. A weak system over the weekend brings light rain and snow in the mountain passes, with little impact expected. The bigger change comes early next week, when a deep dip in the jet stream over the central Pacific steers a series of stronger storms toward the area. That should bring more widespread rain, mountain snow, and some wind, with rivers rising, though no flooding is forecast. Forecasters are still unsure of the details of the weekend and next week's storms, which should become clearer in the coming days.",
+  "changes": "The forecast firmed up through the day: the weekend system was described as weak with little impact, and the afternoon discussion first flagged a wetter, windier pattern for early next week. The morning outlook had left weekend rain chances broadly uncertain.",
+  "signature": "6060755e4d6ebf52",
   "discussions": [
-    "AFDSEW_202611171116",
     "AFDSEW_202611171622",
     "AFDSEW_202611172135",
     "AFDSEW_202611180418"

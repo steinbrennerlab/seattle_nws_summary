@@ -1,0 +1,95 @@
+{
+  "id": "AFDSEW_202612220359",
+  "issued": "2026-12-22T03:59:00+00:00",
+  "headline": "Freezing cold through Tuesday, then wet, windy weather Wednesday into Thursday.",
+  "summary": "A brief stretch of high pressure brings clear, calm skies and bitter cold through Tuesday. A Pacific storm system then arrives Wednesday night and stays into Thursday, following a large dip in the upper-level winds over the northeast Pacific. Another weak system follows into Friday, while the weekend pattern remains unclear. Coastal flooding from high tides is also a growing concern through the end of the week.\n\nOvernight lows will drop into the 20s across the lowlands, with refreezing ice a risk on wet roads and freezing fog possible in the south Sound. Tuesday highs stay in the upper 30s. Wednesday brings clouds and southerly winds, and rain reaches the coast that afternoon and spreads inland overnight. Mountain snow is most likely in the North Cascades, Mount Rainier, and the Olympics, while the lowlands mostly see rain. The strongest gusts hit the coast and northern interior.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Skies clear and temperatures drop, with freezing fog possible in the south Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Lows in the 20s give way to highs in the upper 30s, and coastal flood advisories take effect.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Clouds thicken and southerly winds pick up, with rain reaching the coast in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "Rain spreads inland with mountain snow and strong winds, while lowland snow is unlikely.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday",
+      "what": "A weak system brings more rain, and the weekend outlook stays unclear.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the cold through Tuesday and the storm arriving Wednesday night, but freezing fog is uncertain and the weekend is unclear because the computer model ensembles disagree on whether troughing or high pressure will persist.",
+  "hazards": [
+    "Coastal flood advisory Tuesday for the Eastern Strait of Juan de Fuca and the Grays Harbor County coast",
+    "Coastal flooding along the shoreline through the end of the week, most significant from the 23rd through the 25th",
+    "Refreezing ice on roads and freezing fog Tuesday morning, especially where snow remains",
+    "Small craft advisory on coastal waters until early Tuesday",
+    "Gale-force winds expected on coastal waters Wednesday into Thursday, with gusts near storm force possible",
+    "Skokomish River may rise to minor flood stage Thursday evening into Friday",
+    "Landslide threat remains a concern as more rain falls on saturated soils"
+  ],
+  "glossary": [
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of supercooled water droplets that freeze on contact with cold surfaces, coating roads, trees, and other objects with a thin layer of ice."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "The highest tides of the month, caused by the alignment of the sun and moon. They raise the baseline water level, so storm surge or wind can flood low shoreline areas more easily."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. Forecasters watch it closely because it determines whether lowland or foothill areas get snow."
+    },
+    {
+      "term": "Cold air damming",
+      "definition": "A situation where cold, dense air sits against the terrain, such as the Hood Canal side of the Olympics, and resists being pushed out by an approaching warm system."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of forecast model runs, each starting from slightly different conditions. When the runs disagree, forecasters have less confidence in any single outcome."
+    },
+    {
+      "term": "Gale",
+      "definition": "A marine wind of about 34 to 47 knots (roughly 39 to 54 mph), strong enough to make boating hazardous."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding will be most significant from the 23rd through the 25th and may last to the end of the week.",
+      "about": "the 23rd through the 25th",
+      "stance": "expected",
+      "quote": "The most significant period of time for coastal flooding will be the 23rd through the 25th, with the threat lingering into the end of the week.",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Weekend weather is uncertain because computer models disagree on whether troughing or high pressure takes over.",
+      "about": "the weekend",
+      "stance": "uncertain",
+      "quote": "The prognosis for the weekend is less clear at this point as the ensembles are indeterminate on continued troughing or high pressure.",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "A little snow could fall in western Kitsap County near Hood Canal at the start of the storm, though it is unlikely.",
+      "about": "Wednesday evening into Thursday",
+      "stance": "possible",
+      "quote": "potential that there may be some minor lowland snow in this area",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 {
   "date": "2026-12-21",
-  "headline": "Cold, sunny Tuesday, then a wet, windy system arrives Wednesday night into Thursday.",
-  "summary": "A storm that brought snow has moved east, and a cool dip in the upper-level winds is pulling out tonight. A ridge of high pressure brings dry, clear weather Tuesday, the likely coldest morning of the season, with leftover moisture that could freeze on back roads. A warm front brings rain and mid-40s temperatures Wednesday. A cold front Thursday brings rain to the lowlands, mountain snow that makes pass travel difficult, and gusty winds. Snow should stay in the passes through the holiday weekend, with more systems possible. Winds and high tides could cause coastal flooding mainly around Christmas, and rain on saturated soils raises landslide concern later this week. Forecasters are less certain about the weekend details.",
-  "changes": "The later discussion describes Wednesday as a warm front and Thursday as a cold front, and it adds that snow should stay in the passes through the holiday weekend. It also says the Skokomish River should rise back above flood stage Thursday, which the earlier discussion did not state.",
-  "signature": "874f070bb6c6029d",
+  "headline": "Freezing cold through Tuesday, then wet, windy weather Wednesday into Thursday.",
+  "summary": "High pressure brings clear, bitter cold through Tuesday, with lows in the 20s, highs in the upper 30s, and possible icy roads and freezing fog. Then a large dip in the upper-level winds over the northeast Pacific sends a storm toward us. Clouds build Wednesday, and rain spreads inland Wednesday night, with mountain snow in the Cascades, Mount Rainier, and the Olympics. Gusty winds are strongest on the coast and northern interior. Another weak system follows Friday. Coastal flooding from high tides is a growing concern, most significant from the 23rd through the 25th, and the Skokomish River may reach minor flood stage. Saturated soils keep landslide risk elevated. The weekend is unclear because computer models disagree.",
+  "changes": "The morning discussions expected snow to stay in the passes through the holiday weekend, but later ones called the weekend unclear. Freezing fog was added in the afternoon, and the evening discussion added a weak Friday system.",
+  "signature": "80882928cc2fc129",
   "discussions": [
     "AFDSEW_202612211117",
-    "AFDSEW_202612211743"
+    "AFDSEW_202612211743",
+    "AFDSEW_202612212350",
+    "AFDSEW_202612220359"
   ]
 }

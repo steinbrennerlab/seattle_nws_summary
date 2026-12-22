@@ -1,0 +1,93 @@
+{
+  "id": "AFDSEW_202612221138",
+  "issued": "2026-12-22T11:38:00+00:00",
+  "headline": "Dry, cool start; wet, windy front arrives Thursday with heavy mountain snow.",
+  "summary": "An upper-level ridge, a stretch of high pressure aloft, is building offshore and moving over the region through tonight, bringing a dry, cool stretch. A warm front brushes the area Wednesday, then a trailing cold front pushes in Thursday, bringing rain to the lowlands, heavy snow to the mountains, and gusty winds. More systems arrive around Christmas and Saturday, and forecasters hint at a ridge trying to rebuild Sunday.\n\nHighs run from the 30s to the 50s, with near-freezing lows and slick roads early today, especially on back roads. Wednesday brings rain mainly to the coast and a chance inland. Thursday is the main event: wet, windy conditions in the morning, strong southeasterly winds inland, and 12 to 18 inches of new snow in the Cascades that will make the passes tough. Coastal flooding could become moderate to major Thursday, and the Skokomish River is forecast above flood stage. Rain on already saturated soils raises landslide concern.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Dry and cool, with morning fog and low clouds giving way to sunshine, and slick roads early.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A warm front brushes the area, bringing rain to the coast and a chance of rain inland in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A cold front brings wet, windy conditions, heavy snow in the Cascades, and possible coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Christmas day",
+      "what": "A weaker system brings showers after the Thursday front.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Another front passes, with strong easterly winds possible in the foothills.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters have more confidence in the Thursday front's rain, snow, and wind, but flooding, wind strength, and the Sunday ridge remain uncertain, with models hinting at a ridge yet still showing enough rain chances to keep slight odds in the forecast.",
+  "hazards": [
+    "Wind advisories are likely to be issued for Thursday, with gusts of 40 to 50 mph in the Northwest Interior (not yet issued).",
+    "Gale watch for coastal waters and the eastern Strait of Juan de Fuca, Wednesday morning through Wednesday afternoon.",
+    "Coastal flood advisories for the eastern Strait of Juan de Fuca and the Grays Harbor County coast, ending this afternoon.",
+    "Small craft advisory for coastal waters, ending at noon today.",
+    "Skokomish River forecast above flood stage Thursday, receding to near flood stage Friday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-pressure area in the upper atmosphere that usually brings dry, settled weather to the surface below."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of warmer air advancing into a colder air mass, often bringing steady, light rain."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling; precipitation below it falls as rain."
+    },
+    {
+      "term": "Cross-Cascade gradient",
+      "definition": "The difference in air pressure between the east and west sides of the Cascades, which drives strong winds through the mountain passes and foothills."
+    },
+    {
+      "term": "King tide",
+      "definition": "An unusually high tide, often near the yearly peak, that can flood coastal areas, especially when winds and low pressure add to it."
+    },
+    {
+      "term": "Negatively tilted front",
+      "definition": "A storm system whose upper-level trough leans back over its surface front, which can strengthen winds and precipitation quickly."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong southeasterly winds are expected to bring wind advisories to the Northwest Interior on Thursday.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "wind advisories ( winds gusting 40 to 50 mph ) likely to be issued in future forecast packages",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Low pressure and wind Thursday could cause moderate to major coastal flooding.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "could produce moderate to major coastal flooding along the coast",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "A ridge may try to build Sunday, but that is not yet certain.",
+      "about": "Sunday",
+      "stance": "uncertain",
+      "quote": "Models hinting at some ridge building Sunday but still enough ensemble members with precipitation",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

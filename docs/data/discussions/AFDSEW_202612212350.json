@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612212350",
+  "issued": "2026-12-21T23:50:00+00:00",
+  "headline": "Freezing fog and cold Tuesday; wet, windy system Wednesday night into Thursday.",
+  "summary": "A brief stretch of high pressure, which usually means settled air and clear skies, controls the weather through Tuesday. Behind it, a broad trough of low pressure, a dip in the upper atmosphere, sits over the northeast Pacific and keeps sending weather systems toward us. The first of these arrives Wednesday night, and more follow later in the week, so the pattern shifts from calm and cold to wet and active.\n\nExpect a cold, clear start, with lowland lows in the 20s and a chance of freezing fog and refrozen, slick roads Tuesday morning. Clouds thicken Wednesday, and rain spreads inland Wednesday night with gusty south winds and mountain snow. Coastal flooding from high tides becomes a growing concern late in the week, and the weekend outlook is unclear.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Skies clear and lowland temperatures drop into the low to mid 20s, with the Cascades in the upper teens.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Freezing fog is possible in parts of the south Sound, and refreezing can make surfaces icy, with highs in the upper 30s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Clouds build, highs reach the low 40s, and rain reaches the coast in the afternoon with gusty southerly winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "Rain spreads inland with mountain snow, and the most likely heavy snow falls in the North Cascades, Mount Rainier, and Olympics.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday into the weekend",
+      "what": "Showers linger into Friday, coastal flooding is a concern through the end of the week, and the weekend outlook is unclear.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the cold, clear weather through Tuesday, but freezing fog is uncertain because model guidance disagrees on whether it will form. Snow in western Kitsap is unlikely, and the weekend is unclear because model runs disagree on whether troughing or high pressure will dominate.",
+  "hazards": [
+    "Small Craft Advisory for coastal and Strait waters until 4 AM Tuesday",
+    "Freezing fog and refrozen, icy surfaces Tuesday morning, including roads",
+    "Gale-force southerly winds and high seas on coastal waters Wednesday into Thursday",
+    "Coastal flooding concern along vulnerable shorelines, most significant from the 23rd through the 25th",
+    "Skokomish River near action stage, with possible minor flooding Thursday evening into Friday",
+    "Landslide threat as more rain falls on saturated soils"
+  ],
+  "glossary": [
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of tiny water droplets that freeze when they touch cold surfaces, coating roads, trees, and cars with a thin layer of ice."
+    },
+    {
+      "term": "Dewpoint",
+      "definition": "The temperature the air must cool to before it becomes saturated and forms fog, dew, or clouds. When air temperature and dewpoint are close, fog is more likely."
+    },
+    {
+      "term": "Cold air damming",
+      "definition": "A setup where cold, dense air is trapped against the terrain, often on the east side of mountains or near an inlet, while warmer air moves in above it."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "The highest tides, which occur when the pull of the sun and moon line up. They raise water levels and make coastal flooding more likely, especially when storms add wind and low pressure."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Many model runs made with slightly different starting conditions. When the runs disagree, forecasters have less confidence in the outcome."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. It can change sharply within a single storm."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Freezing fog is possible Tuesday morning in the south Sound and nearby areas.",
+      "about": "Tuesday morning",
+      "stance": "possible",
+      "quote": "Freezing fog is possible for areas of the south Sound region, as well as in areas from Olympia south through the Chehalis Valley.",
+      "source": "short_term",
+      "signer": "21"
+    },
+    {
+      "claim": "Coastal flooding will be most serious from the 23rd through the 25th and may linger toward the end of the week.",
+      "about": "the 23rd through the 25th",
+      "stance": "expected",
+      "quote": "The most significant period of time for coastal flooding will be the 23rd through the 25th, with the threat lingering into the end of the week.",
+      "source": "long_term",
+      "signer": "21"
+    },
+    {
+      "claim": "The weekend forecast is unclear because model runs disagree on whether troughing or high pressure will dominate.",
+      "about": "the weekend",
+      "stance": "uncertain",
+      "quote": "The prognosis for the weekend is less clear at this point as the ensembles are indeterminate on continued troughing or high pressure.",
+      "source": "long_term",
+      "signer": "21"
+    }
+  ]
+}

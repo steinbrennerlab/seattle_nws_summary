@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-14",
-  "end": "2026-12-19",
-  "headline": "A steady parade of Pacific storms, with lowland snow chances shifting back and forth",
-  "summary": "From the start, forecasters saw a stormy pattern settling over western Washington. Winds high in the atmosphere blew straight in from the Pacific and lined up storms one after another. The week opened with an atmospheric river (a long plume of Pacific moisture) on Monday, then more systems for the weekend. The mountain forecast barely changed all week: heavy snow in the Cascade passes, with a Winter Storm Warning issued Thursday. The flood threat moved around more. Forecasters first singled out Friday night into Saturday, dropped the flood watches Tuesday as things looked calmer, brought them back Wednesday, then narrowed the worry to the Skokomish River area by Thursday.\n\nThe main uncertainty was a cold dip in the upper atmosphere (a trough) arriving early in the week of Dec 21. Forecasters were confident about the cooling, but whether it would bring snow to the lowlands kept changing. Tuesday called it a small chance, Thursday was less sure, and Friday raised a possible Sunday night snow band. That band forms where air flows together, a \"convergence zone\". By Saturday the idea was that Seattle itself probably stays too close to freezing for snow to stick, with a narrow band possible Monday near Snohomish and northern King counties. Tuesday looks dry and cold, with icy roads possible. Wetter, windier storms are expected Wednesday and Thursday, bringing more mountain snow and rising rivers, though forecasters are less sure how long the wet pattern lasts.",
+  "start": "2026-12-16",
+  "end": "2026-12-22",
+  "headline": "A stormy Pacific pattern held all week, with lowland snow hopes fading and flood worries growing",
+  "summary": "For the whole week, forecasters saw the same basic setup: Pacific storms lined up one behind another, steered at high altitude by winds blowing mostly west to east. That meant a steady supply of rain in the lowlands and heavy snow in the Cascades, on ground that was already soaked and prone to landslides. Mountain snow was the most consistent part of the forecast. A Winter Storm Watch for the Cascades was upgraded to a Warning on Thursday. The cold air expected early in the week was also a steady theme, even though the lowland snow it might bring kept changing. It first looked possible but uncertain, then mostly unlikely. By Friday a narrow band of snow Sunday night into Monday had been added as a surprise possibility, and by Sunday it was gone from the forecast.\n\nBy Monday, the focus had moved to a short, bitter-cold dry break on Monday and Tuesday, with freezing fog and icy roads possible. Forecasters then expected the storm train to return, with a wet, windy Thursday front, a foot or more of Cascade snow, and rising coastal flood concerns from high tides. As of Tuesday, they are less sure about the exact flooding, wind strength, and whether high pressure rebuilds by Sunday. Weekend details have stayed shaky since Sunday, when forecasters first said they were least sure of that stretch.",
   "turning_points": [
     {
-      "date": "Tue Dec 15",
-      "what": "Flood watches and the winter advisory dropped out, and the lowland snow chance shrank to a small chance of light snow."
-    },
-    {
-      "date": "Wed Dec 16",
-      "what": "Winter Storm and Flood Watches were added, and forecasters flagged much colder air next week with lowland snow possible but uncertain."
-    },
-    {
       "date": "Thu Dec 17",
-      "what": "The Cascade watch became a Warning, flood concern narrowed to Mason County, and confidence in next week's lowland snow dropped."
+      "what": "Cascade snow became a Warning, but forecasters grew less sure that cold air next week would bring lowland snow."
     },
     {
       "date": "Fri Dec 18",
-      "what": "A northward storm track brought a possible Sunday night snow band to the lowlands, replacing the earlier view that snow was unlikely."
+      "what": "A northward storm track added a possible Sunday night snow band to the lowlands, which earlier discussions had called unlikely."
+    },
+    {
+      "date": "Sun Dec 20",
+      "what": "The Monday snow band dropped out, snow was expected to end by Monday morning, and later storms looked less certain."
+    },
+    {
+      "date": "Mon Dec 21",
+      "what": "A cold, dry Tuesday was expected before a Wednesday-Thursday storm, with growing coastal flood concern and an unclear weekend."
     }
   ],
-  "signature": "cfc9fc0f314755f2",
-  "written": "2026-12-20"
+  "signature": "123cc02bf4a4d05a",
+  "written": "2026-12-22"
 }
