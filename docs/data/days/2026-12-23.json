@@ -1,10 +1,11 @@
 {
   "date": "2026-12-23",
-  "headline": "A strong front brings wind, heavy rain, and heavy mountain snow Wednesday into Thursday.",
-  "summary": "High pressure is moving off the West Coast while a deep low over the Gulf of Alaska pushes a strong cold front toward western Washington. An active pattern of systems from the Pacific is expected through the weekend, with a brief break possible Sunday. The front brings strong southeast winds that could knock down trees already weakened by recent snow, peaking Wednesday evening into early Thursday. Lowland rain will be heavy, mountain snow will be deep in the Olympics and Cascades, and the Skokomish River is expected to rise above flood levels Thursday. Large waves and coastal flooding are likely, and lowland highs will be in the 40s. Forecasters are more confident about the front and the mountain snow than about the wind gusts, and the systems after Friday are less certain.",
-  "changes": "",
-  "signature": "d2c5a0f6cd2c08fd",
+  "headline": "A strong front brings gusty winds, heavy rain, and deep mountain snow Wednesday into Thursday.",
+  "summary": "A dip in the upper atmosphere is steering a strong cold front into western Washington. The pattern turns stormy through the weekend, with system after system from the Pacific. The worst is Wednesday evening into Thursday: gusts near 50 mph on the coast and in the northwest interior, 30 to 40 mph elsewhere, and weakened trees could fall. Coastal rain could reach 2 to 3 inches, and the Olympics and Cascades could see 1 to 2 feet of snow. The Skokomish River is expected to rise above flood stage Thursday, and coastal flooding is likely. Lowland highs will be in the mid to upper 40s. Confidence is highest for Wednesday night and Thursday, with a brief possible break Sunday and later systems less certain.",
+  "changes": "The snow estimate for the Olympics and Cascades dropped from 1 to 3 feet to 1 to 2 feet, and the flood watch now covers Mason County, southern Puget Sound, and southwest Washington. Forecasters also said the strongest gust probabilities are running a bit high.",
+  "signature": "afa1b061fd6644d8",
   "discussions": [
-    "AFDSEW_202612231134"
+    "AFDSEW_202612231134",
+    "AFDSEW_202612231355"
   ]
 }

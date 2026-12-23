@@ -1,12 +1,10 @@
 {
   "date": "2026-11-18",
-  "headline": "Drying out Thursday and Friday, then a wetter, breezier weekend and stronger system Tuesday.",
-  "summary": "A ridge of high pressure is building in as a weakening low to the south drifts inland, ending the showers. That brings a dry but gray Thursday and Friday, with morning fog, highs in the upper 40s to low 50s, and chilly nights. The pattern shifts this weekend as a new low forms offshore and pushes moisture back in, bringing rain to the lowlands, light snow in the mountains, and breezy east winds. Tuesday's stronger system could bring widespread wind, mountain snow over the passes, and high tides that raise coastal flooding concern. Forecasters are fairly confident about Thursday and Friday but less settled on the weekend and Tuesday, since models keep showing a stronger system and details could still change.",
-  "changes": "The morning outlook described a weak front and a low stalling off Oregon this weekend, while later discussions describe a cutoff low forming offshore and a stronger, more organized system Tuesday. Coastal flooding concern from high tides was added in the afternoon.",
-  "signature": "cf96da7ac8fcda3b",
+  "headline": "Dry Thursday and Friday, then a wetter, breezier stretch starting this weekend.",
+  "summary": "A weather system to the south is weakening as it moves inland, ending the showers. High pressure then brings mostly dry weather Thursday and Friday, with morning fog, cloudy afternoons, highs in the upper 40s to low 50s, and possible freezing fog early Friday inland. The pattern shifts this weekend as a cut-off low, a storm cut off from the main flow, forms offshore and pushes moisture back in. Expect rain in the lowlands, light snow dusting the mountains, and breezy easterly winds through Cascade gaps. Monday may calm briefly, then a stronger system Tuesday could bring widespread wind, snow over the passes, and coastal flooding concern at high tides. Forecasters are fairly confident about Thursday and Friday but less so about the weekend and Tuesday.",
+  "changes": "",
+  "signature": "a592dd4e16f67db0",
   "discussions": [
-    "AFDSEW_202611181649",
-    "AFDSEW_202611182200",
     "AFDSEW_202611190438"
   ]
 }

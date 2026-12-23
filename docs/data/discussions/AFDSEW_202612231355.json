@@ -1,0 +1,99 @@
+{
+  "id": "AFDSEW_202612231355",
+  "issued": "2026-12-23T13:55:00+00:00",
+  "headline": "Strong front brings wind, heavy rain and mountain snow Wednesday into Thursday.",
+  "summary": "A large dip in the upper atmosphere, centered over the Gulf of Alaska, is steering a vigorous cold front into western Washington. The air aloft is also set up for a stormy stretch through the weekend. After a calm Wednesday morning, the pattern turns active, with several systems crossing the region and only a brief break likely on Sunday before more systems arrive next week.\n\nThe front brings the peak impacts Wednesday evening into Thursday. Gusts near 50 mph are expected on the coast and in the northwest interior, with 30 to 40 mph elsewhere, and trees weakened by recent snow could fall. Coastal rain totals of 2 to 3 inches are possible, with 1 to 2 feet of snow in the Olympics and Cascades. Coastal flooding, high surf, and a rise on the Skokomish River are also expected. Highs will be in the mid to upper 40s in the lowlands.",
+  "timeline": [
+    {
+      "when": "Wednesday",
+      "what": "Rain spreads inland and southeast winds build through the afternoon and evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday evening into Thursday",
+      "what": "The front brings peak winds, heavy rain, coastal flooding, high surf, and 1 to 2 feet of mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday night into Friday",
+      "what": "Another disturbance brings more showers and mountain snow, with winds easing.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday into Sunday",
+      "what": "Another system brings strong easterly gap winds through the Cascades early Saturday, then a front crosses.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A brief break in the weather is possible before the next system.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Another system moves in, and coastal flooding impacts continue into early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most confident about Wednesday night and Thursday, but they note that the highest wind-gust probabilities are running a bit high, and the weekend and next-week systems are described with hedged wording such as 'looks to' and 'possible.'",
+  "hazards": [
+    "Wind Advisories for the Washington coast, northwest interior, San Juan Islands, and Admiralty Inlet area, through early Thursday",
+    "Winter Storm Warnings for the Olympics and Cascades through Friday, with 1 to 2 feet of snow expected",
+    "Flood Watch for Mason County and parts of the Olympic Peninsula, southern Puget Sound, and southwest Washington, as the Skokomish River rises above flood stage Thursday",
+    "Coastal flood advisories and warnings for parts of the coast and Strait of Juan de Fuca",
+    "High Surf Advisory for the coast from Wednesday afternoon through Thursday afternoon",
+    "Gale and small craft warnings on coastal and inland waters through Thursday, with another round expected Friday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds where air is cooler and more unsettled, often linked to storms at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the high-altitude winds where air is warmer and generally calmer and drier."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Orographic lifting",
+      "definition": "The forced rising of moist air when it hits mountains, which wrings out extra rain or snow on the windward slopes."
+    },
+    {
+      "term": "Integrated vapor transport (IVT)",
+      "definition": "A measure of how much water vapor is moving through the atmosphere, used to judge how much moisture a storm is pulling in."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds funneled through low spots in mountain ranges, such as passes and gorges."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters think some model output may be overstating the chance of gusts above 60 mph along the coast and Bellingham Bay.",
+      "about": "Wednesday evening into Thursday",
+      "stance": "doubtful",
+      "quote": "REFS probabilities for gusts exceeding 60 MPH are running a bit hot",
+      "source": "short_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "A system on Saturday may bring strong easterly gap winds through the Cascades and foothills early that morning.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "strong easterly gap winds will be possible across the Cascade and along the foothills on Saturday morning",
+      "source": "long_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "Coastal flooding is expected to continue into early next week.",
+      "about": "Monday into Tuesday",
+      "stance": "expected",
+      "quote": "Coastal flooding impacts will continue into early next week.",
+      "source": "long_term",
+      "signer": "DM"
+    }
+  ]
+}
