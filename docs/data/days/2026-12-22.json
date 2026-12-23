@@ -1,11 +1,13 @@
 {
   "date": "2026-12-22",
-  "headline": "Dry, cool today; wet, windy, snowy Thursday front with possible coastal flooding.",
-  "summary": "A ridge of high pressure offshore is bringing a dry, cool spell, with cold nights and slick roads early in the day. A warm front brushes the area Wednesday, with rain mostly along the coast. Thursday is the main event: a cold front brings lowland rain, strong wind, and heavy mountain snow, with Winter Storm Watches for the Cascades and Olympics. Coastal flooding could turn serious, and the Skokomish River is forecast above flood stage on saturated ground, so landslides are a concern. A weaker system arrives Christmas Day, and a Saturday front could bring strong easterly winds to the foothills. A ridge may try to rebuild Sunday, but models disagree on the weekend.",
-  "changes": "The 11:22 AM update issued Winter Storm Watches for the Cascades and Olympics and added a High Surf Advisory for the coast. Forecasters now sound more confident about Wednesday and Thursday, while the Saturday and Sunday details remain uncertain.",
-  "signature": "b87b896938cc6d50",
+  "headline": "Wet, windy storm Wednesday night into Thursday, with heavy mountain snow and coastal flooding.",
+  "summary": "A ridge of high pressure aloft is moving over western Washington, bringing a short dry, cool break through tonight. Behind it, the jet stream keeps the pattern busy. A stronger storm from the Pacific arrives Wednesday evening and moves through Thursday, bringing rain to the lowlands, heavy mountain snow, strong winds, and high surf with coastal flooding. Roads may ice over Wednesday morning after wet spots refreeze. The Skokomish River in Mason County could approach flood stage. Rain tapers by Friday night, then a Saturday system brings more wind and rain, with strong east winds through the Cascade gaps. Sunday may bring a brief lull. Forecasters are less sure how strong the weekend system will be or exactly where it will track.",
+  "changes": "Since the morning, the main storm has been pinned to Wednesday evening through Thursday, and a flood watch now covers Mason County and nearby lowlands and foothills. Gale warnings now cover both Wednesday and Thursday.",
+  "signature": "20be9d4b155620dc",
   "discussions": [
     "AFDSEW_202612221138",
-    "AFDSEW_202612221922"
+    "AFDSEW_202612221922",
+    "AFDSEW_202612230024",
+    "AFDSEW_202612230315"
   ]
 }

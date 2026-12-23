@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612230315",
+  "issued": "2026-12-23T03:15:00+00:00",
+  "headline": "Wet, windy storm Wednesday into Thursday, with mountain snow and coastal flooding; more systems follow.",
+  "summary": "A ridge of high pressure aloft is moving over the region, giving western Washington a short dry break through tonight. A stronger system from the Pacific arrives Wednesday evening and moves through Thursday. Forecasters expect the pattern to stay active through the weekend, with more systems crossing the area. Sunday may bring a brief lull before more systems arrive next week.\n\nFor most people, the main event is Wednesday night into Thursday: rain in the lowlands, heavy snow in the mountains, strong winds, and high surf with coastal flooding. Roads may ice over Wednesday morning after wet spots refreeze. The Skokomish River in Mason County could approach flood stage. Rain tapers by Friday night, and then Saturday's system brings another round of wind and rain, with strong east winds through the Cascade gaps.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly dry inland, with a chilly night and possible icy spots on roads by Wednesday morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Rain spreads inland from the coast, snow begins in the mountains, and winds pick up through the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "The heaviest mountain snow, peak winds, rising rivers, and coastal flooding and high surf arrive together.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Rain and mountain snow continue, then taper by Friday night for a brief break.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Another system brings rain and strong easterly winds through the Cascade gaps and foothills.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most confident about Wednesday through Thursday, when the storm is already well defined, but they are less sure how strong and where the weekend systems will go, and they say confidence in the weekend system's strength and exact path is low.",
+  "hazards": [
+    "Winter Storm Watch for the Olympics and the Cascades from Wednesday through Friday, with up to 12 to 16 inches of snow possible in the mountains",
+    "Flood Watch for Mason County and other western Washington lowlands and foothills from Wednesday afternoon through Friday afternoon, including a possible Skokomish River rise above flood stage",
+    "Coastal Flood Warning for the Grays Harbor County coast on Wednesday",
+    "Coastal Flood Advisories for the Strait of Juan de Fuca and the northern coast on Wednesday",
+    "High Surf Advisory for the Grays Harbor and northern coasts from Wednesday afternoon into Thursday",
+    "Gale warnings for the coastal waters, the Strait of Juan de Fuca, and northern inland waters on Wednesday and Thursday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high pressure in the upper atmosphere, usually bringing dry, settled weather at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. It rises or falls as the air temperature changes."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass moving into a colder one, often bringing steady rain or snow."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low spots and passes in the Cascade Mountains where winds can funnel through, sometimes very strongly."
+    },
+    {
+      "term": "Flood stage",
+      "definition": "The river level at which water begins to flood nearby land, as set by the National Weather Service."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Saturday's system could bring strong east winds through the Cascade gaps and foothills in the early morning.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "Strong easterly winds will be possible across the Cascade gaps and along the foothills on Saturday morning as a result.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "A brief break from the weather is likely later Sunday, between systems.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "before a transient ridge brings a brief reprieve to the area again later Sunday",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The system arriving over the weekend is hard to judge, with its strength and track still uncertain.",
+      "about": "the weekend",
+      "stance": "uncertain",
+      "quote": "Another system will reach the waters over the weekend, but confidence in its strength and exact path is low at this time.",
+      "source": "marine",
+      "signer": "27"
+    }
+  ]
+}

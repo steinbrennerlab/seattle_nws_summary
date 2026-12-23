@@ -1,0 +1,95 @@
+{
+  "id": "AFDSEW_202612230024",
+  "issued": "2026-12-23T00:24:00+00:00",
+  "headline": "Wet, windy system Wednesday into Thursday; more rain likely through the weekend.",
+  "summary": "A ridge of high pressure aloft is moving over western Washington today and tonight, giving a short dry spell. Behind it, the Pacific jet stream keeps a busy pattern in place. A warm front and a cold front arrive Wednesday into Thursday, followed by a weaker system Friday and more systems Saturday and Monday night. Forecasters see only a brief break on Sunday before the next round arrives early next week.\n\nThe main event is Wednesday into Thursday: rain in the lowlands, heavy snow in the Olympics and Cascades, gusty winds that peak Wednesday night, and high surf and coastal flooding along the coast. Roads may turn icy Wednesday morning after wet spots refreeze overnight. The Skokomish River in Mason County may rise above flood stage. Showers taper Friday night, then wet weather and strong mountain winds return this weekend.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Mostly dry and cold; wet roads may refreeze and turn icy by Wednesday morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "The main system brings lowland rain, heavy mountain snow, gusty winds, high surf, and coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Lingering lowland rain and mountain snow taper off by Friday night.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday into Sunday",
+      "what": "Another system brings rain and strong easterly winds through the Cascade gaps, then a brief break Sunday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday night into Tuesday",
+      "what": "Another system moves in, keeping the wet pattern going into early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the wet, windy system Wednesday into Thursday, but they are unsure about the strength and exact path of the weekend system, and they say confidence there is low.",
+  "hazards": [
+    "Winter Storm Watch for the Olympics and Cascades, with over a foot of snow possible in the mountains through Friday",
+    "Flood Watch for Mason County, where the Skokomish River is expected to rise above flood stage Thursday morning",
+    "Coastal Flood Warning for the Grays Harbor County coast Wednesday",
+    "Coastal Flood Advisories for the northern coast and the eastern Strait of Juan de Fuca Wednesday",
+    "High Surf Advisory for the Grays Harbor and northern coasts Wednesday night into Thursday",
+    "Gale Warnings for Strait of Juan de Fuca and coastal waters Wednesday into Thursday",
+    "Small Craft Advisories for Puget Sound, Hood Canal, and the Grays Harbor bar"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of higher air pressure high in the atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Warm front",
+      "definition": "The leading edge of a warmer air mass pushing into colder air, typically bringing steady rain or snow as it passes."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low mountain passes and gaps through the Cascades that funnel strong winds from east to west."
+    },
+    {
+      "term": "Negatively tilted",
+      "definition": "Describes a storm system whose upper-air trough leans back toward the west, often allowing it to strengthen as it moves in."
+    },
+    {
+      "term": "Flood stage",
+      "definition": "The water level at which a river begins to cause flooding along its banks."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The weekend system's strength and exact track are hard to pin down right now.",
+      "about": "Saturday",
+      "stance": "uncertain",
+      "quote": "Another system will reach the waters over the weekend, but confidence in its strength and exact path is low at this time.",
+      "source": "marine",
+      "signer": "27"
+    },
+    {
+      "claim": "Strong easterly winds may hit the Cascade gaps and foothills Saturday morning.",
+      "about": "Saturday morning",
+      "stance": "possible",
+      "quote": "Strong easterly winds will be possible across the Cascade gaps and along the foothills on Saturday morning",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The Skokomish River is expected to rise above flood stage Thursday morning.",
+      "about": "Thursday morning",
+      "stance": "expected",
+      "quote": "the river is expected to rise above flood stage Thursday morning",
+      "source": "short_term",
+      "signer": "14"
+    }
+  ]
+}
