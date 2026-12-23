@@ -1,11 +1,10 @@
 {
   "date": "2026-11-18",
-  "headline": "Dry, foggy Thursday and Friday; a wetter, breezier stretch starts this weekend.",
-  "summary": "A weakening upper-level low to the south is drifting inland, ending the showers. A ridge of high pressure then brings dry, gray weather Thursday and Friday, with morning fog, highs in the upper 40s to low 50s, and possible freezing fog inland. The pattern turns this weekend as a cutoff low, a low cut off from the main flow, forms offshore. Expect lowland rain, a light dusting of snow in the mountains, and breezy east winds. Tuesday's stronger system could bring widespread wind, mountain snow, and high tides that raise coastal flooding concerns. Forecasters are confident about the dry days but less settled on the weekend and Tuesday.",
-  "changes": "Early discussions had the weekend low stalling off Oregon with uncertain rain reach. By afternoon, forecasters expected a cutoff low to form offshore late Saturday and push moisture in, and possible coastal flooding from high tides was first raised.",
-  "signature": "08684289e4abb700",
+  "headline": "Drying out Thursday and Friday, then a wetter, breezier weekend and stronger system Tuesday.",
+  "summary": "A ridge of high pressure is building in as a weakening low to the south drifts inland, ending the showers. That brings a dry but gray Thursday and Friday, with morning fog, highs in the upper 40s to low 50s, and chilly nights. The pattern shifts this weekend as a new low forms offshore and pushes moisture back in, bringing rain to the lowlands, light snow in the mountains, and breezy east winds. Tuesday's stronger system could bring widespread wind, mountain snow over the passes, and high tides that raise coastal flooding concern. Forecasters are fairly confident about Thursday and Friday but less settled on the weekend and Tuesday, since models keep showing a stronger system and details could still change.",
+  "changes": "The morning outlook described a weak front and a low stalling off Oregon this weekend, while later discussions describe a cutoff low forming offshore and a stronger, more organized system Tuesday. Coastal flooding concern from high tides was added in the afternoon.",
+  "signature": "cf96da7ac8fcda3b",
   "discussions": [
-    "AFDSEW_202611181056",
     "AFDSEW_202611181649",
     "AFDSEW_202611182200",
     "AFDSEW_202611190438"

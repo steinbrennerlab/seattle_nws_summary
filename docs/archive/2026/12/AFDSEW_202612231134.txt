@@ -1,0 +1,253 @@
+FXUS66 KSEW 231134
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+334 AM PST Wed Dec 23 2026
+
+.SYNOPSIS...
+A vigorous front will enter Wednesday evening into Thursday, 
+bringing a myriad of impacts including lowland rain, mountain 
+snow and gusty winds to western Washington. The pattern remains
+active into the weekend as additional systems move across 
+western Washington. A brief break is possible on Sunday, before 
+additional systems move into the area next week.
+
+&&
+
+.SHORT TERM /TODAY THROUGH FRIDAY/...
+This morning, upper-level troughing is present over the Gulf of
+Alaska while immediately downstream an upper-ridge is traversing
+across the West Coast. Much of the Intermountain West and Great
+Plains are under broad upper-troughing and like its western 
+counterpart, the eastern seaboard is experiencing ridging aloft.
+Closer to home, aforementioned ridging is the main influence
+across western WA as its axis cuts over the Olympic Peninsula 
+and stretches deep into BC as of 1130 UTC Wednesday. It has 
+lead to mostly benign conditions recently with help of large- 
+scale subsidence however, the pattern will deteriorate rapidly 
+as the day progress. A vigorous front, shown on current 
+satellite imagery as a shield of cloud coverage spanning across 
+the NE PAC, will enter the region as pre-frontal shower activity
+coalesces into steadier rainfall. Along with rainfall, a myriad
+of impacts are expected today and Thursday. Let's talk about 
+them.
+
+Wind: This frontal boundary is associated with a sub 950 mb area
+of low pressure over the Gulf of Alaska. It's responsible for 
+sweeping the front across the region before it weakens and 
+fills over Alaska. As this happens, model surface gradients are
+tightening as the area of low pressure interacts with broad,
+strong surface high pressure over much of the interior US and 
+BC. SE winds will increase as the day progress, peaking between 
+Wednesday evening and early Thursday morning. As a result, Wind
+Advisories have been issued for the WA coast, the northwest 
+interior, San Juan Islands as well as Admiralty Inlet and 
+surrounding areas. Wind gusts are expected to top out around 50 
+MPH during this event for these affected areas. Will mention, 
+REFS probabilities for gusts exceeding 60 MPH are running a bit 
+hot - with a 30-50% chance for areas along the immediate coast 
+and Bellingham Bay as well. Elsewhere, wind gusts are forecast 
+to top out around 30 to 40 MPH including Puget Sound and the 
+southwest interior. Already weakened trees from recent heavy wet
+snowfall may experience more duress under gusty winds - leading
+to the potential for more tree damage. Wind speeds will 
+decrease as Thursday morning progresses. 
+
+Mountain Snow: More mountain snow is on the way as snow levels
+are favored to remain below pass-level throughout the course of
+this event. This frontal boundary is well tapped into a deep-
+moisture plume as model PWATs are exceeding 1.00", around 200% 
+of normal for late-December. Deterministic IVT values are also
+300-600 kg/ms, indicative of ample moisture. These factors in 
+concert with orographic lifting will lead to sufficient snowfall
+production as a Winter Storm Warning has been issued for both 
+the Olympics and Cascades as 1 to 3 feet of snowfall is 
+expected with locations near Mt. Baker and Paradise likely 
+seeing the higher end. NBM probabilities of snowfall totals 
+exceeding 2' within a 48-hour period ending Friday morning for 
+both of these locations range between 70-95%. The passes are 
+currently favored to remain in the 12.00-18.00" inch range. 
+
+Coastal Flooding: Coastal flooding impacts will continue, with
+the threat gradually expanding to the interior coastlines by 
+Thursday. The combination of lower pressure over the area and 
+gusty winds may exacerbate flooding across the area at times 
+Wednesday into Thursday, especially for south facing shorelines 
+with moderate to major coastal flooding expected along the coast
+and minor coastal flooding expected across the interior. 
+Coastal flooding could post threats to vulnerable locations near
+waterfronts and shorelines, with significant beach erosion 
+possible in spots.
+
+High Surf: Large waves will build along the Pacific coast 
+Wednesday night into Thursday, before gradually subsiding again 
+through the day Thursday. Large breaking waves may run up 
+significant distances on area beaches and localized beach 
+erosion is expected. Those along the coast should keep a safe 
+distance from the water. A high surf advisory will go into 
+effect on Wednesday afternoon through Thursday afternoon. 
+
+The frontal boundary will gradually exit the area on Thursday
+but showers are favored to remain within this post-frontal
+regime. Rainfall totals are expected to range between 0.50-1.00"
+across the interior with anywhere between 2.00-3.00" for coastal
+areas and adjacent windward Olympics foothills. Persistent
+rainfall will also lead to a threat of river flooding along the
+Skokomish River as more details are provided in the hydrology
+section. An additional shortwave (apparent on both 500 mb and 
+850 mb) will enter Thursday night-Friday with more widespread 
+shower activity and periods of steadier rainfall and mountain 
+snow. Highs throughout the short term will top out in the mid to
+upper 40s while overnight lows continue in the upper 30s to 
+lower 40s. Mountain areas of course a bit cooler with highs in 
+the lower 30s and lows in the 20s.
+
+DM
+
+&&
+
+.LONG TERM /FRIDAY NIGHT THROUGH TUESDAY/...
+The pattern will remain active in the long term, with yet
+another system slated to move across western Washington on
+Saturday. This system looks to become negatively tilted as it
+approaches the area and deepen as models have a sub 960 mb low
+center developing offshore. With Cascade gradients tightening 
+during the early morning hours, strong easterly gap winds will 
+be possible across the Cascade and along the foothills on 
+Saturday morning as a result. The frontal system will move 
+across the area on Saturday night into early Sunday, before a 
+transient ridge brings a brief reprieve to the area again later 
+Sunday. Another system then looks to move into the Monday night 
+into Tuesday. Coastal flooding impacts will continue into early
+next week. 
+
+DM
+
+&&
+
+.AVIATION...
+A frontal system is approaching the region today with gradually 
+lowering MVFR to IFR ceilings as well as increasing precipitation. 
+Expect steadier rain top spread inland from the coast on Wednesday 
+morning with MVFR ceilings areawide. Gusty southeasterly surface 
+winds will develop across the region this afternoon and into the 
+overnight period, with the strongest gusts along the coast and 
+across the northern interior areas including KBLI as gusts to 30-50 
+mph develop.
+
+KSEA...Expect ceilings to gradually lower into the MVFR category 
+this morning as rain spreads inland ahead of the next approaching 
+front.  Surface winds remain southeast, increasing to around 15 kt 
+this afternoon with gusts to 25 kt this evening. Rain tapers and 
+winds easy later Thursday.
+
+&&
+
+.MARINE...
+A strong frontal system continues to approach the coastal waters 
+today with increasing winds as it enters the region. Expect 
+developing gales across most of the waters later today with advisory 
+strength winds over most of the Puget Sound/Hood Canal zone. It's 
+worth noting that there's moderate confidence in at least a few 
+isolated, occasional storm force gusts over the eastern Strait and 
+southern coastal waters tonight into early Thursday ahead of the 
+strong cold front. In addition to the winds, seas will become very 
+steep and sharply build to 18 to 24 ft late tonight through Thursday 
+morning. Another front arrives by Friday with additional small craft 
+advisories or gale warnings expected, with yet another disturbance 
+reaching the area by the weekend. Seas will also remain elevated 
+both due to the rounds of winds in the local area as well as several 
+larger wave groups generated over the NE Pacific moving into the 
+coastal waters.
+
+&&
+
+.HYDROLOGY...
+Periods of rainfall along the south slopes of the Olympics, 
+combined with snow levels rising to 5000-6000 ft across the 
+Olympic Peninsula on Wednesday evening, will bring rises to the 
+Skokomish River. A Flood Watch has been issued for Mason County
+as the river is expected to rise above flood stage Thursday 
+morning. The river will then gradually recede back to near 
+flood stage on Friday, but will remain in the vicinity of flood
+stage through the weekend.
+
+Elsewhere, river flooding is not expected over the next 7 days.
+
+The landslide threat will continue to be monitored with more 
+precipitation expected over saturated soils. 
+
+14
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory from 4 PM this afternoon to 7 AM PST Thursday 
+     for Island County-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-Port Townsend Area-San Juan County.
+
+     Winter Storm Warning from 4 PM this afternoon to 4 PM PST 
+     Friday for Cascades of Pierce and Lewis Counties-Cascades 
+     of Snohomish and Northern King Counties-Cascades of 
+     Southern King County-Cascades of Whatcom and Skagit 
+     Counties.
+
+     Flood Watch from this afternoon through Friday afternoon for 
+     Foothills of the Western and Southern Olympic Peninsula-
+     Middle Chehalis River Valley-Olympia and Southern Puget 
+     Sound-Olympics-Southern Hood Canal-Willapa and Black 
+     Hills.
+
+     Coastal Flood Advisory from 9 AM this morning to 3 PM PST this 
+     afternoon for Eastern Strait of Juan de Fuca.
+
+     Winter Storm Warning from 10 AM this morning to 10 AM PST 
+     Friday for Olympics.
+
+     Coastal Flood Advisory from 8 AM this morning to 2 PM PST this 
+     afternoon for Northern Washington Coast.
+
+     Wind Advisory from 1 PM this afternoon to 4 AM PST Thursday 
+     for Grays Harbor County Coast-Lower Chehalis River Valley-
+     Northern Washington Coast.
+
+     High Surf Advisory from 4 PM this afternoon to 1 PM PST 
+     Thursday for Grays Harbor County Coast-Northern 
+     Washington Coast.
+
+     Coastal Flood Warning from 8 AM this morning to 2 PM PST this 
+     afternoon for Grays Harbor County Coast.
+
+PZ...Small Craft Advisory from 11 AM this morning to 4 PM PST 
+     Thursday for Grays Harbor Bar.
+
+     Gale Warning from 10 AM this morning to 10 PM PST this evening 
+     for West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 2 PM this afternoon to 4 AM PST Thursday for 
+     Central U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 11 AM this morning to 2 AM PST Thursday for 
+     Admiralty Inlet-East Entrance U.S. Waters Strait Of Juan 
+     De Fuca.
+
+     Gale Warning from noon today to 4 AM PST Thursday for Northern 
+     Inland Waters Including The San Juan Islands.
+
+     Small Craft Advisory from noon today to 4 AM PST Thursday for 
+     Puget Sound and Hood Canal.
+
+     Gale Warning from 7 AM this morning to 9 PM PST this evening 
+     for Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From Cape Flattery To James 
+     Island Out 10 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

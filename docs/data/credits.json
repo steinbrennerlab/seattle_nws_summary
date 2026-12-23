@@ -1,5 +1,5 @@
 {
-  "judged_through": "2026-12-13",
+  "judged_through": "2026-12-20",
   "credits": [
     {
       "category": "early",
@@ -290,6 +290,52 @@
       "id": "clear:AFDSEW_202612081107:2e1a3b72",
       "week": "2026-12-07",
       "awarded": "2026-12-16"
+    },
+    {
+      "category": "early",
+      "signer": "JD",
+      "discussion": "AFDSEW_202612140957",
+      "issued": "2026-12-14T09:57:00+00:00",
+      "quote": "ensembles do suggest a cooler trend develops Sunday into early next week.",
+      "claim": "A cooler trend is suggested by ensemble models for Sunday into early next week.",
+      "why": "On Dec 14, six days ahead, forecasters said ensembles suggested a cooler trend from Sunday into early next week, and later discussions confirmed cold air, snow in the foothills and parts of the lowlands Monday, and a cold, dry Tuesday with lows in the 20s.",
+      "id": "early:AFDSEW_202612140957:41f9a9b2",
+      "week": "2026-12-14",
+      "awarded": "2026-12-23"
+    },
+    {
+      "category": "early",
+      "signer": "21",
+      "discussion": "AFDSEW_202612180435",
+      "issued": "2026-12-18T04:35:00+00:00",
+      "quote": "Additional weather systems are likely over the 24th and 25th, though details are still evolving at this lead time.",
+      "claim": "More weather systems are likely to arrive around the 24th and 25th, though their details are not yet settled.",
+      "why": "On Dec 17 forecasters said more weather systems were likely around the 24th and 25th, and later discussions confirmed a strong Pacific storm bringing wind, heavy rain, and heavy mountain snow Wednesday into Thursday, with more systems through Christmas.",
+      "id": "early:AFDSEW_202612180435:812f8c1a",
+      "week": "2026-12-14",
+      "awarded": "2026-12-23"
+    },
+    {
+      "category": "clear",
+      "signer": "JD",
+      "discussion": "AFDSEW_202612171057",
+      "issued": "2026-12-17T10:57:00+00:00",
+      "quote": "with GEFS showing a weaker development of the system, and thus a more progressive pattern (confining precip mainly south of the CWA), and EPS a bit stronger in the individual members.",
+      "why": "It names the two model groups, says how they differ on a low heading for Oregon, and ties that difference to whether the heaviest precipitation stays south of western Washington.",
+      "id": "clear:AFDSEW_202612171057:7b2bdd94",
+      "week": "2026-12-14",
+      "awarded": "2026-12-23"
+    },
+    {
+      "category": "clear",
+      "signer": "Felton",
+      "discussion": "AFDSEW_202612191208",
+      "issued": "2026-12-19T12:08:00+00:00",
+      "quote": "The problem is temperatures at the surface will be mostly above freezing in the morning and even with the winds switching to northerly there isn't any cold air in Southern British Columbia",
+      "why": "It explains why lowland snow is hard to get despite a cooling pattern: the northerly winds have no cold air source to draw from, and the discussion goes on to say what would have to change.",
+      "id": "clear:AFDSEW_202612191208:3e50507a",
+      "week": "2026-12-14",
+      "awarded": "2026-12-23"
     }
   ]
 }

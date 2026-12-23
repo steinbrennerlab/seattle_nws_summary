@@ -1,0 +1,82 @@
+{
+  "id": "AFDSEW_202612231134",
+  "issued": "2026-12-23T11:34:00+00:00",
+  "headline": "A strong front brings wind, heavy rain, and deep mountain snow Wednesday into Thursday.",
+  "summary": "A ridge of high pressure aloft is moving off the West Coast this morning, while a deep low pressure system over the Gulf of Alaska pushes a strong cold front toward western Washington. Forecasters expect an active pattern through the weekend, with system after system arriving from the Pacific. A brief break is possible Sunday before more systems arrive early next week.\n\nThe front brings southeast winds that gust to around 50 mph on the coast and in the northwest interior, peaking Wednesday evening into early Thursday, and it knocks down trees already weakened by recent snow. Lowland rain will be heavy, with 2 to 3 inches expected on the coast and windward Olympic foothills. The Olympics and Cascades could get 1 to 3 feet of snow, and the Skokomish River is expected to rise above flood stage Thursday. Coastal waves will be large, and coastal flooding is likely, especially on south-facing shorelines. Lowland highs will be in the 40s.",
+  "timeline": [
+    {
+      "when": "Wednesday into Thursday",
+      "what": "A strong cold front brings southeast winds that peak Wednesday evening into early Thursday morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday evening through Friday",
+      "what": "Heavy snow falls in the Olympics and Cascades, with the highest amounts near Mt. Baker and Paradise.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "The front exits, but showers continue, and the Skokomish River rises above flood stage.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Another disturbance brings more showers, steadier rain, and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday through Tuesday",
+      "what": "A stronger system arrives Saturday, a brief break is possible Sunday, and another system follows Monday night into Tuesday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are more confident about the front and the mountain snow, which is supported by a deep plume of moisture, than about the wind gusts, where they say the REFS model's probabilities for gusts over 60 mph are running high. The systems after Friday are described with less detail and are less certain.",
+  "hazards": [
+    "Wind Advisories for the coast, northwest interior, San Juan Islands, and Admiralty Inlet area through Thursday morning",
+    "Winter Storm Warnings for the Olympics and Cascades through Friday",
+    "Flood Watch for the Skokomish River area and other foothills and river valleys through Friday afternoon",
+    "Coastal Flood Advisories and a Coastal Flood Warning for the coast and parts of the Strait, through Thursday afternoon",
+    "High Surf Advisory for the coast through Thursday afternoon",
+    "Gale and Small Craft warnings for coastal and inland waters through Thursday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of higher air pressure high in the atmosphere, usually linked to calmer, drier weather at the surface. A trough is the opposite, a dip that tends to bring storms."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain. When it sits below a mountain pass, the pass gets snow."
+    },
+    {
+      "term": "Integrated vapor transport (IVT)",
+      "definition": "A measure of how much water vapor is moving through the atmosphere, often used to gauge how wet a storm can get. Values of 300 to 600 indicate a lot of moisture."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that funnel through mountain passes and gaps, often picking up speed as they spill out onto the foothills on the other side."
+    },
+    {
+      "term": "REFS",
+      "definition": "A regional ensemble forecast system, meaning a group of computer model runs. The spread among runs helps forecasters estimate how likely different outcomes are."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The REFS model may be overstating how likely gusts over 60 mph are in some areas.",
+      "about": "Wednesday into Thursday",
+      "stance": "doubtful",
+      "quote": "REFS probabilities for gusts exceeding 60 MPH are running a bit hot",
+      "source": "short_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "A Saturday system is expected to strengthen sharply offshore, which could bring strong gap winds in the Cascades and foothills early Saturday morning.",
+      "about": "Saturday",
+      "stance": "expected",
+      "quote": "This system looks to become negatively tilted as it approaches the area and deepen as models have a sub 960 mb low center developing offshore.",
+      "source": "long_term",
+      "signer": "DM"
+    }
+  ]
+}
