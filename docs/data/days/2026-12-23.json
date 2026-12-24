@@ -1,12 +1,13 @@
 {
   "date": "2026-12-23",
-  "headline": "Strong front brings high winds, heavy mountain snow, and river flooding Wednesday night into Thursday.",
-  "summary": "A busy stretch of Pacific storms is moving over western Washington, kept active by a deep dip in the upper atmosphere that favors storms. A strong cold front arrives tonight and moves through Thursday, bringing the biggest concerns: gusts of 50 to 60 mph on the coast and north of Seattle, possibly near 65 mph in spots, and heavy snow in the Cascades and Olympics. The Skokomish River in Mason County is expected to reach moderate flood stage Thursday, and high tides and surf threaten beaches. Showers follow Friday with temperatures in the mid to upper 40s, and a stronger offshore low brings more rain and wind Saturday, with strong winds blowing from the east possible in the foothills. A brief break may come late Sunday into Monday, but forecasters are unsure about Saturday's winds and the Sunday break, and they expect a stormy pattern to continue next week.",
-  "changes": "The afternoon update raised the expected gusts from near 50 mph to 50 to 60 mph, with a High Wind Warning replacing the earlier Wind Advisory, and it added possible strong easterly winds Saturday. It also raised the possible mountain snow totals for the Cascades and Olympics.",
-  "signature": "b74a40571052ef71",
+  "headline": "Strong front brings gusty winds, heavy mountain snow, and river flooding through Thursday.",
+  "summary": "A busy Pacific storm pattern keeps western Washington stormy into next week. The biggest impacts come tonight into Thursday, as a strong cold front brings gusts of 50 to 60 mph to the coast and north Sound, with possible power outages and tree damage. Heavy snow is falling in the Cascades and Olympics, and the Skokomish and Bogachiel rivers are forecast to rise to flood levels. Winds ease Thursday, with showers into Friday. Saturday brings more rain and strong easterly winds in the foothills, which forecasters are still watching closely. A brief drier spell may come Sunday into Monday, but its timing is uncertain.",
+  "changes": "Wind forecasts rose from gusts near 50 mph in the earlier discussions to 50 to 60 mph by evening, and a High Wind Warning replaced the earlier Wind Advisory for the coast and north Sound. The Bogachiel River was added to flood concerns, and possible strong easterly winds in the foothills on Saturday became a new worry.",
+  "signature": "4b7e5b0febc26b09",
   "discussions": [
     "AFDSEW_202612231134",
     "AFDSEW_202612231355",
-    "AFDSEW_202612232255"
+    "AFDSEW_202612232255",
+    "AFDSEW_202612240439"
   ]
 }

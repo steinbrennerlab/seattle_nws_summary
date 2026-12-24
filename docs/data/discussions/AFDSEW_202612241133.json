@@ -1,0 +1,74 @@
+{
+  "id": "AFDSEW_202612241133",
+  "issued": "2026-12-24T11:33:00+00:00",
+  "headline": "Strong front exits Thursday; snow, coastal flooding, then a windy storm Saturday.",
+  "summary": "A large upper-level trough, a dip in high-altitude winds with low pressure beneath it, sits over the northeast Pacific, while a ridge of high pressure extends over the Inland Northwest and Canada. This pattern keeps a busy stream of storms moving toward Washington. A strong cold front is leaving western Washington this morning, and the pattern stays active into the weekend, with a deep low pressure system forming offshore Saturday.\n\nFor western Washington, that means rain in the lowlands and snow in the mountains today, with wind gusts easing by midday and coastal flooding and high surf along the Pacific coast. Snow continues in the Cascades and Olympics into Friday, with heavy totals at the passes. Saturday's system could bring strong winds, more rain and snow, and big waves, especially on the coast and islands. Sunday may offer a brief break before more wind and rain arrive next week.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "The front moves inland with rain in the lowlands, mountain snow, strong gusts that ease by midday, and coastal flooding and high surf.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Snowfall eases for a time, a slight chance of thunderstorms is possible on the coast, and conditions stay cold behind the front.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Snow returns to the mountains with a few more inches, then the snow threat ends in the afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A deep low forms offshore, bringing a chance of strong winds, rain, mountain snow, and very high surf.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday into Monday",
+      "what": "A ridge may bring a brief period of drier weather before winds pick up again early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about today's front and the mountain snow and coastal impacts, but less sure how strong Saturday's low will get and whether its winds will reach warning levels, since model estimates vary.",
+  "hazards": [
+    "Winter Storm Warnings for the Cascades and Olympics through Friday, with up to a foot of snow at the passes.",
+    "Flood Watches for parts of the Olympic Peninsula, Mason County, Chehalis River Valley, and Willapa Hills.",
+    "Coastal Flood Warning for the Grays Harbor coast and Coastal Flood Advisories for Puget Sound, Hood Canal, and the Strait of Juan de Fuca areas this morning and afternoon.",
+    "High Surf Advisory for the coast through this afternoon.",
+    "High Wind Warnings for parts of northern western Washington expiring early this morning.",
+    "Gale and Storm Warnings for Puget Sound and coastal waters, with Small Craft Advisories continuing."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "An area in the high atmosphere where air pressure is low and winds bend downward, which tends to favor storms and unsettled weather below."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "An area in the high atmosphere where air pressure is high and winds bend upward, which tends to bring drier, calmer weather below."
+    },
+    {
+      "term": "Shortwave",
+      "definition": "A small, fast-moving disturbance within the upper atmosphere that can trigger bursts of rain or snow."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "A set of forecast model runs with slightly different starting conditions, used to show how confident forecasters can be about a pattern."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The deep low offshore Saturday could bring strong winds and big waves, but its strength is still uncertain.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "There remain some uncertain on it's intensity but a pressure drop of 24 mb or more within a 24-hour period appears favorable.",
+      "source": "short_term",
+      "signer": "DM"
+    }
+  ]
+}

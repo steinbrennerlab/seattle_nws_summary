@@ -1,11 +1,10 @@
 {
   "date": "2026-11-19",
-  "headline": "Foggy, dry days through Friday, then a wetter, windier pattern returns early next week.",
-  "summary": "A strong ridge of high pressure aloft, a dome of high pressure high in the atmosphere, is building over western Washington tonight. It brings clear skies, light winds, and a stretch of dry weather through Friday. Fog will form in the lowlands and river valleys each morning, and it could be freezing in colder spots. Highs will be in the 40s. The ridge fades over the weekend, and light rain and snow showers arrive Saturday evening, with little impact in the mountains. Early next week, a busy stretch of Pacific storm systems takes over. A stronger system Monday into Tuesday could bring widespread rain, breezy winds, strong winds on the coast, and minor coastal flooding at high tide. The wet, breezy pattern continues into midweek, though timing and strength remain uncertain.",
-  "changes": "Later discussions said confidence in strong coastal winds grew, with gale-force gusts and possible storm-force winds peaking Tuesday. They also added a Saturday evening rain and snow forecast, with snow levels near 2,000 feet, and extended the fog outlook through Friday night.",
-  "signature": "c02ae0e2f354888c",
+  "headline": "Foggy, dry, slightly cool days ahead; wetter, windier pattern returns early next week.",
+  "summary": "A ridge of high pressure aloft, a dome of high pressure high in the atmosphere, is building over western Washington tonight and will fade over the weekend. That keeps things dry for now. Clear skies and light winds let fog form in lowlands and river valleys through Friday, with highs in the 40s, cold nights, and possible freezing fog in colder spots. Saturday evening brings light rain to the lowlands and mountain snow showers, but little impact is expected. The bigger change comes early next week. A low lingering offshore gives way to a busy run of Pacific storms, and a stronger system from Monday into Tuesday could bring widespread rain, breezy winds, and minor coastal flooding at high tide. The wet, breezy pattern should continue into midweek, though timing and strength remain uncertain.",
+  "changes": "The morning discussion described early-next-week wind and possible coastal flooding, and the afternoon discussion moved toward a wetter, stormier pattern with flooding still only a potential. By evening, forecasters said their confidence in strong coastal winds was growing, while the timing and strength of the systems stayed uncertain.",
+  "signature": "775215606575eefd",
   "discussions": [
-    "AFDSEW_202611191114",
     "AFDSEW_202611191625",
     "AFDSEW_202611192244",
     "AFDSEW_202611200419"

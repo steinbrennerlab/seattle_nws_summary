@@ -1,0 +1,283 @@
+FXUS66 KSEW 241133
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+333 AM PST Thu Dec 24 2026
+
+.SYNOPSIS...
+A vigorous front will exit the region this morning but a myriad
+of impacts will remain including mountain snow, coastal flooding 
+and high surf for western Washington. The pattern remains 
+active into the weekend as an area of deep low pressure
+offshore Saturday with the potential for strong winds. A brief 
+break is possible later on Sunday before additional systems move
+into the area next week. 
+
+&&
+
+.SHORT TERM /TODAY THROUGH SATURDAY/...
+The synoptic pattern continues to show vast upper-level 
+troughing persisting over the NE PAC. Continuing east, an
+upper-level ridge axis is cutting into Alberta and southward
+through the Inland Northwest. Broad troughing is present over
+much of the central US while a highly amplified ridge noses into
+the far northeastern US. 
+
+Closer to home, active weather remains across western WA as a 
+robust frontal system tracks throughout the region here this 
+morning. Latest KATX/KLGX analysis is indicative of ongoing 
+stratiform precipitation observed as rain for the lowlands and 
+snow for the mountains. KLGX is picking up on narrow cold 
+frontal rain banding along the coast and Olympic Peninsula as of
+1125 UTC Thursday, showing the front's gentle progression 
+inland. Let's discuss the main impacts associated with this 
+disturbance here in the short-term
+
+Wind: The aforementioned front's associated low bottomed to an
+impressive 945 mb but has since filled. As the front has tracked
+inland, strong gusts have been prevalent as 60 MPH gust has 
+been observed at NAS Whidbey Island, 55 MPH gust at Bellingham 
+International & Friday Harbor with an observation of 52 MPH so
+far throughout the duration of this. As the morning progress, 
+winds should gradually decrease in magnitude from north to south
+throughout W WA as present High Wind warnings will be allowed to
+expire. Elsewhere, wind gusts up to 30 to 45 MPH are possible
+for areas adjacent to Puget Sound and the southwest interior. 
+The threat for strong wind gusts is forecast to subside by 
+midday.
+
+Mountain Snow: Abundant moisture is associated with this 
+frontal boundary as 1.00"+ PWAT values are modeled just 
+offshore. This steady plume of precipitation has lead to over
+10" of snow so far for both Mt. Baker and Mt. Crag respectively. 
+Snowfall intensity will gradually decrease throughout the day, 
+setting up somewhat of a brief reprieve by this evening. 
+However, a couple of subtle shortwaves will enter Thursday night
+and on Friday, opening up the potential for additional mountain
+snowfall accumulation before the threat ends Friday afternoon. 
+Winter Storm warnings continue for both the Cascades and 
+Olympics. Up to a foot of snowfall is in store for the passes 
+through early Friday morning. 12-18" is in the forecast for 
+higher elevations of the Cascade range for peaks such as Mt. 
+Baker while Hurricane Ridge may see an additional 5-10".
+
+Coastal Flooding: Coastal flood impacts will continue with the 
+threat expanding to the interior coastlines on Thursday. Lower 
+pressure over the area along with massive waves may exacerbate 
+impacts with significant coastal flooding expected along the 
+Pacific coast. Minor coastal flooding expected across the 
+interior. Coastal flooding could post threats to vulnerable 
+locations near waterfronts and shorelines, with significant 
+beach erosion possible in spots.
+
+High Surf: Large waves will build along the Pacific coast 
+into early Thursday, before gradually subsiding as the morning
+progress. Large breaking waves may run up significant distances
+on area beaches and localized beach erosion is expected. Those 
+along the coast should keep a safe distance from the water. A 
+high surf advisory is in effect through Thursday afternoon.
+
+As the front tracks inland this evening, a cold airmass aloft
+will follow in its wake. REFS modeled 700-500 mb lapse rates 
+has them around 7.00-7.50 C/km this evening. Surface CAPE is 
+next to none across much of the interior during this time but 
+200-300 j/kg is forecast just offshore. These factors in concert
+with the incoming shortwaves has a slight chance (15%) of 
+thunderstorms present along the WA coast tonight. Severe 
+thunderstorm potential is not expected. 
+
+We then turn our attention to Friday - Saturday. Within the
+broad upper-level trough encompassing much of the NE PAC, an 
+area of low-pressure is slated to develop and deepen overnight 
+Friday into Saturday. There remain some uncertain on it's 
+intensity but a pressure drop of 24 mb or more within a 24-hour 
+period appears favorable. Here is the window for the next wind 
+event, this time for the Cascade gaps and areas adjacent as 
+easterly offshore flow is expected to ramp up. San Juan and 
+Island counties along with portions of the Olympic Peninsula will
+be under duress as well by Saturday afternoon as the winds turn
+more southeasterly, in line with the forecast low center's 
+expected track along the BC coast. REFS probabilities of wind 
+gusts greater than 45 mph are around 50% for locations such as 
+North Bend, Friday Harbor and surrounding areas. Along with 
+gusty winds, a shot of lowland rainfall and mountain snow is in 
+the offing along with a major risk of High Surf impacting the 
+Washington coastline. Highs throughout the short term will top 
+out in the mid to upper 40s in concert with lows primarily in 
+the upper 30s to lower 40s. high temperatures in the mountains 
+are forecast in the upper 20s to lower 30s with lows in the mid 
+to upper 20s.
+
+DM
+
+
+&&
+
+.LONG TERM /SATURDAY NIGHT THROUGH WEDNESDAY/...
+Ensembles show upper ridging building over the interior Pacific
+Northwest late Sunday into Monday, potentially bringing a brief
+period of drier conditions. However, another period of 
+increased E/SE surface winds may exist early next week as an 
+elongated frontal boundary approaches the Pacific Northwest. 
+Ensembles are also consistent in deep troughing located over the
+NE PAC persisting through the middle of next week, with a 
+continued threat for periods of lowland rain, mountain snow, 
+coastal flooding, high surf, and increased winds. 
+
+&&
+
+.AVIATION...
+A strong cold front has reached the coast and will continue to 
+advance through the interior of the region early this morning. This 
+will maintain widespread rain and gusty southerly winds ahead of the 
+front, though ceilings and visibility remain primarily in the VFR 
+range this morning. Expect a temporary reduction in heavier rain as 
+the main frontal band pushes through, along with a wind shift and 
+subsiding speeds behind the front.  Rain will turn to showers with 
+winds easing toward mid-morning on Thursday as the front passes 
+eastward.
+
+KSEA...Predominantly VFR ceilings with gusty southerly winds and 
+rain this morning. Chances for MVFR conditions increase 12-16z with 
+lower ceilings and restricted visibility as rain increases ahead of 
+the frontal passage, with winds easing after this time. Guidance 
+continues to suggest MVFR ceilings may linger through much of the 
+day so will maintain this trend, though confidence decreases for the 
+later afternoon period. Winds remain southerly this afternoon, but 
+easing to 7 to 10 kt this afternoon.
+
+&&
+
+.MARINE...
+Gusty southerly winds across the interior waters continue ahead of 
+the incoming front, while winds have eased over the coastal waters 
+behind the front. Seas have reached 25 feet or higher over the 
+coastal waters this morning and will remain elevated this morning, 
+only gradually subsiding through the day. 
+
+A weak front will cross the waters on Friday, but will only result 
+in advisory strength winds for the waters. A much deeper low is then 
+expected to lift north over the offshore waters on Saturday with a 
+trailing cold front. This will likely bring gales to most of the 
+waters and a 50-60% chance of storm force gusts to at least the 
+outer coastal waters. Ensemble guidance continues to suggest 65+% 
+chances for seas to reach 25 ft over the coastal waters. This round 
+will likely feature a slightly longer period as it crosses the 
+waters, but even a run towards 30 ft looks possible.
+
+&&
+
+.HYDROLOGY...
+Steadier rainfall will continue along the Pacific coast and over
+the south slopes of the Olympics into this morning morning, 
+with total QPF amounts ranging between 1 to 3 inches in the 
+area over the next 12 to 24 hours. These QPF amounts, combined 
+with snow levels rising to 5000 feet will bring rises on the 
+Skokomish River in Mason County, as well as the Bogachiel River 
+near La Push. A Flood Watch remains for Clallam County, with 
+the Bogachiel potentially rising into Minor flood stage by 
+Thursday morning. A Flood Watch also remains in effect for 
+Mason County as well with the Skokomish River expected to rise 
+above flood stage early Thursday morning. The Skokomish will 
+crest in Moderate flood stage on Thursday, before gradually 
+receding through Friday. The river will remain near flood stage 
+through the weekend.
+
+The landslide threat will continue to be monitored with more 
+precipitation expected over saturated soils. 
+
+DM/JD/14
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...High Wind Warning until 7 AM PST this morning for Island 
+     County-Lowlands of Western Skagit and Northwestern 
+     Snohomish Counties-Lowlands of Western Whatcom County-
+     Port Townsend Area-San Juan County.
+
+     Coastal Flood Advisory from 4 AM to 10 AM PST this morning for 
+     City of Seattle-Downtown Everett / Marysville Area-
+     Eastern Kitsap County-Island County-Lowlands of Pierce 
+     and Southern King Counties-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-Northern Hood Canal-Olympia and Southern 
+     Puget Sound-Port Townsend Area-San Juan County-Shoreline 
+     / Lynnwood / South Everett Area-Southern Hood Canal.
+
+     Winter Storm Warning until 4 PM PST Friday for Cascades of 
+     Pierce and Lewis Counties-Cascades of Snohomish and 
+     Northern King Counties-Cascades of Southern King County-
+     Cascades of Whatcom and Skagit Counties.
+
+     Flood Watch through Friday afternoon for Foothills of the 
+     Western and Southern Olympic Peninsula-Middle Chehalis 
+     River Valley-Olympia and Southern Puget Sound-Olympics-
+     Southern Hood Canal-Willapa and Black Hills.
+
+     Flood Watch from 4 AM PST early this morning through this 
+     afternoon for Eastern Strait of Juan de Fuca-Lake 
+     Crescent Area Including US 101-Northern Washington Coast-
+     Western Strait of Juan de Fuca.
+
+     Coastal Flood Advisory from 10 AM this morning to 4 PM PST 
+     this afternoon for Eastern Strait of Juan de Fuca-Western 
+     Strait of Juan de Fuca.
+
+     Winter Storm Warning until 10 AM PST Friday for Olympics.
+
+     High Wind Warning until 4 AM PST early this morning for Grays 
+     Harbor County Coast-Northern Washington Coast.
+
+     High Surf Advisory until 1 PM PST this afternoon for Grays 
+     Harbor County Coast-Northern Washington Coast.
+
+     Coastal Flood Advisory from 9 AM this morning to 3 PM PST this 
+     afternoon for Lower Chehalis River Valley-Northern 
+     Washington Coast.
+
+     Coastal Flood Warning from 9 AM this morning to 3 PM PST this 
+     afternoon for Grays Harbor County Coast.
+
+     Wind Advisory until 4 AM PST early this morning for Lower 
+     Chehalis River Valley.
+
+PZ...Small Craft Advisory until 4 PM PST this afternoon for Grays 
+     Harbor Bar.
+
+     Gale Warning until 4 AM PST early this morning for Central 
+     U.S. Waters Strait Of Juan De Fuca-West Entrance U.S. 
+     Waters Strait Of Juan De Fuca.
+
+     Storm Warning until 7 AM PST this morning for East Entrance 
+     U.S. Waters Strait Of Juan De Fuca-Northern Inland Waters 
+     Including The San Juan Islands.
+
+     Gale Warning until 6 AM PST early this morning for Admiralty 
+     Inlet.
+
+     Gale Warning until 7 AM PST this morning for Puget Sound and 
+     Hood Canal.
+
+     Storm Warning until 3 AM PST early this morning for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+     Small Craft Advisory until 2 AM PST Friday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$

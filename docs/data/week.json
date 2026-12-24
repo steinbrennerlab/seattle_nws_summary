@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-16",
-  "end": "2026-12-22",
-  "headline": "A stormy Pacific pattern held all week, with lowland snow hopes fading and flood worries growing",
-  "summary": "For the whole week, forecasters saw the same basic setup: Pacific storms lined up one behind another, steered at high altitude by winds blowing mostly west to east. That meant a steady supply of rain in the lowlands and heavy snow in the Cascades, on ground that was already soaked and prone to landslides. Mountain snow was the most consistent part of the forecast. A Winter Storm Watch for the Cascades was upgraded to a Warning on Thursday. The cold air expected early in the week was also a steady theme, even though the lowland snow it might bring kept changing. It first looked possible but uncertain, then mostly unlikely. By Friday a narrow band of snow Sunday night into Monday had been added as a surprise possibility, and by Sunday it was gone from the forecast.\n\nBy Monday, the focus had moved to a short, bitter-cold dry break on Monday and Tuesday, with freezing fog and icy roads possible. Forecasters then expected the storm train to return, with a wet, windy Thursday front, a foot or more of Cascade snow, and rising coastal flood concerns from high tides. As of Tuesday, they are less sure about the exact flooding, wind strength, and whether high pressure rebuilds by Sunday. Weekend details have stayed shaky since Sunday, when forecasters first said they were least sure of that stretch.",
+  "start": "2026-12-18",
+  "end": "2026-12-24",
+  "headline": "A stormy Pacific pattern held all week, with the details shifting around Christmas",
+  "summary": "Forecasters saw an active Pacific storm track from the start. On Friday the 18th they expected a cold, wet weekend with heavy mountain snow. A lowland snow band Sunday night had just entered the picture and was highly uncertain. By Sunday the 20th the snow was expected to end Monday morning, and the band was no longer mentioned. A cold, dry break with high pressure was forecast for Tuesday and stayed in the forecast. It brought a chance of icy roads and freezing fog.\n\nThe main change came in the storms after that break. Early on, the late-week systems were vague. By Monday the 21st and Tuesday the 22nd, forecasters expected a stronger storm Wednesday night into Thursday. By Wednesday the 23rd they had raised the wind forecast to 50 to 60 mph gusts on the coast and north Sound, and river flooding was a concern. As of Thursday the 24th, that front was moving out. Forecasters expect mountain snow to continue into Friday and coastal flooding to persist. They also expect a deep low offshore Saturday that could bring strong winds, though they are unsure how strong. Sunday may bring a brief lull, but more wind and rain are likely next week.",
   "turning_points": [
     {
-      "date": "Thu Dec 17",
-      "what": "Cascade snow became a Warning, but forecasters grew less sure that cold air next week would bring lowland snow."
-    },
-    {
       "date": "Fri Dec 18",
-      "what": "A northward storm track added a possible Sunday night snow band to the lowlands, which earlier discussions had called unlikely."
+      "what": "A possible lowland snow band Sunday night appeared as the storm track shifted north, though forecasters were unsure where or whether it would form."
     },
     {
       "date": "Sun Dec 20",
-      "what": "The Monday snow band dropped out, snow was expected to end by Monday morning, and later storms looked less certain."
+      "what": "Snow was expected to end by Monday morning, and the Monday snow band dropped out of the forecast."
     },
     {
-      "date": "Mon Dec 21",
-      "what": "A cold, dry Tuesday was expected before a Wednesday-Thursday storm, with growing coastal flood concern and an unclear weekend."
+      "date": "Tue Dec 22",
+      "what": "The main storm was pinned to Wednesday evening through Thursday, and a flood watch was issued for Mason County and nearby areas."
+    },
+    {
+      "date": "Wed Dec 23",
+      "what": "Wind forecasts rose to 50 to 60 mph gusts on the coast and north Sound, and a High Wind Warning replaced the advisory."
     }
   ],
-  "signature": "123cc02bf4a4d05a",
-  "written": "2026-12-22"
+  "signature": "69ff0e11ec449df3",
+  "written": "2026-12-24"
 }
