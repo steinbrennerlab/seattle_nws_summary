@@ -1,11 +1,12 @@
 {
   "date": "2026-12-23",
-  "headline": "A strong front brings gusty winds, heavy rain, and deep mountain snow Wednesday into Thursday.",
-  "summary": "A dip in the upper atmosphere is steering a strong cold front into western Washington. The pattern turns stormy through the weekend, with system after system from the Pacific. The worst is Wednesday evening into Thursday: gusts near 50 mph on the coast and in the northwest interior, 30 to 40 mph elsewhere, and weakened trees could fall. Coastal rain could reach 2 to 3 inches, and the Olympics and Cascades could see 1 to 2 feet of snow. The Skokomish River is expected to rise above flood stage Thursday, and coastal flooding is likely. Lowland highs will be in the mid to upper 40s. Confidence is highest for Wednesday night and Thursday, with a brief possible break Sunday and later systems less certain.",
-  "changes": "The snow estimate for the Olympics and Cascades dropped from 1 to 3 feet to 1 to 2 feet, and the flood watch now covers Mason County, southern Puget Sound, and southwest Washington. Forecasters also said the strongest gust probabilities are running a bit high.",
-  "signature": "afa1b061fd6644d8",
+  "headline": "Strong front brings high winds, heavy mountain snow, and river flooding Wednesday night into Thursday.",
+  "summary": "A busy stretch of Pacific storms is moving over western Washington, kept active by a deep dip in the upper atmosphere that favors storms. A strong cold front arrives tonight and moves through Thursday, bringing the biggest concerns: gusts of 50 to 60 mph on the coast and north of Seattle, possibly near 65 mph in spots, and heavy snow in the Cascades and Olympics. The Skokomish River in Mason County is expected to reach moderate flood stage Thursday, and high tides and surf threaten beaches. Showers follow Friday with temperatures in the mid to upper 40s, and a stronger offshore low brings more rain and wind Saturday, with strong winds blowing from the east possible in the foothills. A brief break may come late Sunday into Monday, but forecasters are unsure about Saturday's winds and the Sunday break, and they expect a stormy pattern to continue next week.",
+  "changes": "The afternoon update raised the expected gusts from near 50 mph to 50 to 60 mph, with a High Wind Warning replacing the earlier Wind Advisory, and it added possible strong easterly winds Saturday. It also raised the possible mountain snow totals for the Cascades and Olympics.",
+  "signature": "b74a40571052ef71",
   "discussions": [
     "AFDSEW_202612231134",
-    "AFDSEW_202612231355"
+    "AFDSEW_202612231355",
+    "AFDSEW_202612232255"
   ]
 }

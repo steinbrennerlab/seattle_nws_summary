@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612232255",
+  "issued": "2026-12-23T22:55:00+00:00",
+  "headline": "A strong front brings high winds, heavy rain, and mountain snow Wednesday night into Thursday.",
+  "summary": "A busy stretch of Pacific storms is moving over western Washington. A strong front arrives tonight and moves through Thursday, followed by showers Friday. A stronger low pressure system well offshore brings more rain and wind Saturday. A deep trough, a dip in the upper atmosphere that favors storms, keeps the pattern active into next week. A brief break may come late Sunday into Monday as a ridge of high pressure builds.\n\nThe biggest concerns are tonight and early Thursday: gusts of 50 to 60 mph on the coast and north of Seattle, with lower-level winds of 30 to 45 mph elsewhere. Heavy snow falls in the Cascades and Olympics. Rivers and shorelines are also at risk, with the Skokomish River in Mason County expected to flood and high tides and surf threatening beaches. Temperatures edge up to the mid-to-upper 40s by Friday. Saturday could bring strong easterly winds to the foothills.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "A strong front brings steady rain, heavy mountain snow, and strong south winds, with the strongest gusts on the coast and north of Seattle.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday through Friday",
+      "what": "Winds ease Thursday morning, followed by scattered showers, more mountain snow, and a slow warming trend.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A stronger low pressure system offshore brings more rain and strong east and southeast winds, especially in the foothills.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late Sunday into Monday",
+      "what": "A brief drier spell is possible, followed by another front and more rain, wind, and coastal flooding threats through midweek.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about tonight's front and its strong winds and snow, since those are already in place. They are less sure about Saturday's easterly winds and the possible Sunday break, where individual model runs disagree and the winds still need monitoring. They are fairly consistent that a stormy pattern continues next week.",
+  "hazards": [
+    "High Wind Warning for the coast and areas north of Admiralty Inlet, with gusts of 50 to 60 mph and locally near 65 mph, tonight into Thursday morning.",
+    "Winter Storm Warning for the Cascades and Olympics through Friday, with 10 to 20 inches of snow possible at Cascade passes.",
+    "Flood Watch for Mason County, where the Skokomish River is expected to rise to moderate flood stage Thursday.",
+    "Coastal flood advisories and warnings for parts of the coast and Puget Sound shorelines Thursday morning, with possible beach erosion.",
+    "High Surf Advisory for the coast from tonight through Thursday afternoon.",
+    "Gale and storm warnings for many coastal and inland marine waters."
+  ],
+  "glossary": [
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere. Troughs tend to bring unsettled, stormy weather."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure high in the atmosphere. Ridges tend to bring drier, calmer weather."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Many model runs with slightly different starting conditions. When they agree, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Post-frontal",
+      "definition": "Happening after a front has passed, often with cooler air and showers."
+    },
+    {
+      "term": "Pressure gradient",
+      "definition": "How quickly air pressure changes over a distance. A steeper gradient means stronger winds."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong east-southeast winds may hit the Cascade foothills and valleys Friday night into Saturday.",
+      "about": "Friday night into Saturday",
+      "stance": "possible",
+      "quote": "this period will need to be monitored",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "A brief drier period may come as a ridge builds over the interior Northwest.",
+      "about": "Late Sunday into Monday",
+      "stance": "possible",
+      "quote": "potentially bringing a brief period of drier conditions",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "A deep trough over the northeast Pacific keeps rain, snow, wind, and coastal flooding threats going into midweek.",
+      "about": "through the middle of next week",
+      "stance": "expected",
+      "quote": "Ensembles are also consistent in deep troughing located over the NE Pacific through the middle of next week",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}
