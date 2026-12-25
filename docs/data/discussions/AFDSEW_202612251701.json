@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612251701",
+  "issued": "2026-12-25T17:01:00+00:00",
+  "headline": "Strong offshore storm brings wind, rain, and coastal flooding Friday night through Saturday.",
+  "summary": "A large, stubborn trough of low pressure sits over the Gulf of Alaska and northeast Pacific, while a ridge of high pressure sits over the interior West. Along the edge of this setup, a strong storm is intensifying far offshore and will track north along the coast. Forecasters expect this pattern to persist into next week, with more storm systems coming through.\n\nFor western Washington, the biggest impacts arrive Friday night into Saturday: gusty easterly winds through the Cascade gaps and foothills, widespread rain, high surf, and coastal flooding at high tide. Snow piles up in the Cascade passes. Sunday brings a brief break, then another front arrives Monday, and the deeper trough keeps wet, breezy weather going through much of next week.",
+  "timeline": [
+    {
+      "when": "Friday",
+      "what": "Showers ease through the day, with some sunbreaks by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "A strong low offshore brings gusty easterly winds to the Cascade gaps and foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Widespread rain, gusty southerly winds, high surf, coastal flooding at high tide, and snow in the Cascade passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A brief drier break, with highs in the upper 40s to near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A new front brings more rain and breezy easterly flow, with the wet pattern continuing through much of next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident a strong storm will bring wind and surf this weekend, but the chance of very strong gusts through the Cascade gaps remains uncertain. They are more confident the wet pattern continues into next week, since model runs agree closely on it.",
+  "hazards": [
+    "Winter storm warning for the Cascade passes until 4 PM Friday.",
+    "Winter storm warning for the Olympics until 10 AM Friday.",
+    "High wind watch for the foothills and valleys of central King and Pierce counties, late tonight through Saturday morning.",
+    "Coastal flood watch for Puget Sound lowlands and San Juan County, late tonight through Saturday morning.",
+    "Coastal flood advisory for Puget Sound lowlands until 10 AM Friday.",
+    "Coastal flood warning for the Grays Harbor coast until 3 PM Friday.",
+    "Coastal flood watch for the Grays Harbor and northern coast on Saturday.",
+    "Gale warning for the Strait of Juan de Fuca and northern inland waters, from 10 PM tonight to 4 PM Saturday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds, where air pressure is lower and storm systems tend to form and move. Troughs steer weather at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge of high-altitude winds where air pressure is higher. Ridges usually bring drier, calmer weather."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that funnel through gaps in mountains and hills, often much stronger than the winds nearby."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "Tides driven by the pull of the moon and sun, which are the highest tides of the month or season. Storms add to flooding risk when these are high."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front formed when a cold front overtakes a warm front, often bringing extended rain as a storm matures."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Very strong gusts through the Cascade gaps are possible but far from certain.",
+      "about": "late tonight through Saturday morning",
+      "stance": "possible",
+      "quote": "REFS probabilities for wind gusts exceeding 55 MPH for the Cascade gaps range between 30-60%.",
+      "source": "short_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Coastal flooding and high surf are likely to remain a threat through much of next week.",
+      "about": "through much of next week",
+      "stance": "expected",
+      "quote": "This will bring additional precipitation, especially along the Olympic Peninsula, increased winds at times, and a continued threat for high surf as well as coastal flooding due to higher astronomical tides through much of next week.",
+      "source": "long_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "The unsettled, stormy pattern is expected to continue into next week.",
+      "about": "Sunday night through Thursday",
+      "stance": "expected",
+      "quote": "Ensembles are then very consistent in deep troughing continuing across the Northeast Pacific heading through much of next week.",
+      "source": "long_term",
+      "signer": "DM"
+    }
+  ]
+}
