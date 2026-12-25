@@ -1,11 +1,10 @@
 {
   "date": "2026-11-19",
-  "headline": "Dry and foggy through Friday; a wet, windy storm pattern arrives early next week.",
-  "summary": "A high-pressure dome over the region keeps skies mostly clear and the air calm, so fog forms in lowlands and river valleys through Friday. That dome fades over the weekend as a storm lingers offshore, bringing light rain and mountain snow Saturday evening with small amounts. The bigger change comes early next week, when a broad dip in the upper atmosphere steers a series of Pacific storms toward us. Monday into Tuesday looks strongest, with widespread rain, breezy winds, and strong coastal gusts, plus possible minor coastal flooding at high tide. The wet pattern is expected to continue into midweek, though forecasters are less sure of the timing and strength of those systems.",
-  "changes": "The later discussion described Monday into Tuesday as a stronger system and said coastal winds could reach storm force, peaking Tuesday. It also said confidence in strong coastal winds is growing with each model run.",
-  "signature": "5dad54dae674ca1d",
+  "headline": "Foggy, dry, cool days ahead; wetter, windier storms return early next week.",
+  "summary": "High pressure aloft is building over western Washington, bringing calm, dry air that will fade over the weekend. Light winds and clear skies let fog form in lowlands and river valleys through Friday, with highs in the 40s and possible freezing fog, which can coat surfaces with ice, in colder spots. Light rain and mountain snow showers arrive Saturday evening, with little impact expected. A stronger Pacific system could bring widespread rain, breezy winds, and minor coastal flooding at high tide Monday into Tuesday. Forecasters are fairly confident in the dry, foggy stretch but less sure about the timing and strength of next week's systems, though confidence in strong coastal winds is growing. The wet, breezy pattern may continue into midweek.",
+  "changes": "",
+  "signature": "5b5d59a147456275",
   "discussions": [
-    "AFDSEW_202611192244",
     "AFDSEW_202611200419"
   ]
 }

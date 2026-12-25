@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612242348",
+  "issued": "2026-12-24T23:48:00+00:00",
+  "headline": "Wet, windy weekend: strong east winds Saturday, coastal flooding, and more storms next week.",
+  "summary": "A slow-moving front is drifting east into the Cascades. Offshore, a deep low-pressure system is deepening rapidly, and the steep pressure difference it creates will drive strong east winds on Saturday. After a brief break on Sunday, a deep trough, a dip in the upper atmosphere, is expected to return offshore next week and keep conditions unsettled.\n\nShowers and mountain snow continue through Friday. Saturday brings the strongest winds, peaking in the foothills east of Seattle, along with coastal flooding at high tides and large waves. The landslide threat stays elevated through the weekend. More rain and wind are likely next week, especially on the Olympic Peninsula.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers continue, with the heaviest mountain snow in the Cascades this afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "A weak system brings lowland showers and more mountain snow, with major coastal flooding during high tides.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday night through Saturday",
+      "what": "A deepening low brings the strongest east winds Saturday morning, mainly in the foothills near I-90, plus heavy mountain snow and big waves.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A brief break arrives, with drier weather late in the day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday through much of next week",
+      "what": "A front moves in Monday, and an unsettled pattern brings more rain, increased winds at times, and continued high surf and coastal flooding.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident that a deep low will bring strong winds and coastal flooding this weekend, but the exact wind speeds are uncertain, with only a fair chance of gusts over 55 mph near I-90. Next week's details are less settled, though model runs agree on a wet, unsettled pattern.",
+  "hazards": [
+    "High Wind Watch for the Cascade foothills near I-90, with winds of 50 to 60 mph possible Saturday",
+    "Winter Storm Warnings for the Cascades through Friday afternoon, and for the Olympics through Friday morning",
+    "Coastal Flood Advisory Friday morning for Seattle, Puget Sound, and nearby lowlands",
+    "Coastal Flood Watch late Friday night into Saturday for Puget Sound lowlands and San Juan Islands",
+    "Coastal flood warnings and advisories along the Grays Harbor and northern coasts",
+    "High Surf Warning for the north and Grays Harbor coasts this evening",
+    "Gale Watch and Storm Watch for coastal waters Friday evening through Saturday",
+    "Skokomish River near flood stage through the weekend",
+    "Landslide threat through the weekend"
+  ],
+  "glossary": [
+    {
+      "term": "Pressure gradient",
+      "definition": "The change in air pressure over a given distance. A steep, or tight, pressure gradient produces strong winds, because air rushes from high pressure toward low pressure."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere. Troughs often steer storms and bring unsettled weather."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Groups of computer model runs with slightly different starting conditions. When the runs agree closely, forecasters have more confidence in the outcome."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The regular rise and fall of the sea caused by the pull of the moon and sun. Higher astronomical tides are more likely to flood low coastal areas, especially when storms add to the water level."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Saturday morning winds could gust to 50 to 60 mph in the foothills east of Seattle.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "the potential magnitude of winds reaching 50 to 60 MPH",
+      "source": "short_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Major coastal flooding is expected at high tides along the coast Friday and Saturday.",
+      "about": "Friday and Saturday",
+      "stance": "expected",
+      "quote": "major coastal flooding is expected during high tides along the coast Friday and Saturday",
+      "source": "short_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "The deep trough and unsettled, wet, windy pattern are expected to continue through much of next week.",
+      "about": "Monday through much of next week",
+      "stance": "expected",
+      "quote": "Ensembles are then very consistent in deep troughing continuing across the Northeast Pacific heading through much of next week.",
+      "source": "long_term",
+      "signer": "JD"
+    }
+  ]
+}

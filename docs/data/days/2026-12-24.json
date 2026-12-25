@@ -1,10 +1,11 @@
 {
   "date": "2026-12-24",
-  "headline": "Strong front clears Thursday; mountain snow, coastal flooding, then a windy storm Saturday.",
-  "summary": "A large dip in high-altitude winds sits over the northeast Pacific, with high pressure over the Inland Northwest and Canada, steering a busy stream of storms toward Washington. A strong cold front is leaving western Washington this morning, bringing rain to the lowlands, snow to the mountains, and gusty wind that eases by midday. Coastal flooding and high surf are expected along the Pacific coast. Snow continues in the Cascades and Olympics into Friday, with heavy totals at the passes. A deep low forming offshore Saturday could bring strong winds, more rain and snow, and big waves, though forecasters are less sure how strong it will get. Sunday may offer a brief break before more wind and rain arrive next week.",
-  "changes": "",
-  "signature": "19a31931103f2058",
+  "headline": "Wet, windy weekend with strong Saturday winds, coastal flooding, and more storms next week.",
+  "summary": "A slow-moving front is drifting east into the Cascades, bringing showers and mountain snow through Friday. Offshore, a deep low-pressure system is strengthening rapidly. The steep pressure difference it creates will drive strong east winds on Saturday, peaking in the foothills east of Seattle, where winds of 50 to 60 mph are possible. Forecasters are fairly confident in the strong winds and coastal flooding, but less sure of exact speeds. Coastal flooding at high tides and large waves are expected, and the landslide threat stays elevated through the weekend. Sunday brings a brief break before a deep dip in the upper atmosphere returns offshore next week, keeping conditions wet and unsettled, especially on the Olympic Peninsula.",
+  "changes": "Since the morning, the offshore low is now expected to deepen rapidly, and a High Wind Watch has been issued for the Cascade foothills near I-90 for Saturday. The snow and coastal flooding outlook is largely unchanged, with the new details focused on the stronger winds and a wetter, more unsettled pattern next week.",
+  "signature": "0fc543c5bbc3c2c9",
   "discussions": [
-    "AFDSEW_202612241133"
+    "AFDSEW_202612241133",
+    "AFDSEW_202612242348"
   ]
 }
