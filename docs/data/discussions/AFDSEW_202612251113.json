@@ -1,0 +1,95 @@
+{
+  "id": "AFDSEW_202612251113",
+  "issued": "2026-12-25T11:13:00+00:00",
+  "headline": "Strong winds and coastal flooding Saturday, then unsettled weather into next week.",
+  "summary": "A large, persistent trough of low pressure sits over the Gulf of Alaska and northeast Pacific, while a ridge of high pressure sits over the Intermountain West. Between them, a deep low forming over the open Pacific will track north along the coast from late Friday into Saturday. Forecasters expect a brief drier spell Sunday before the trough deepens again next week.\n\nThe strongest impacts start late Friday night, when offshore winds funnel through the Cascade gaps into foothill communities such as North Bend and Enumclaw, and a High Wind Watch is in place. Saturday brings southerly winds with more widespread gusts, high tides and large waves that could cause significant coastal flooding, plus rain and several inches of snow in the Cascade passes. Next week brings more fronts, more rain especially on the Olympic Peninsula, and periodic gusty winds.",
+  "timeline": [
+    {
+      "when": "Today (Christmas Day)",
+      "what": "Showers continue across western Washington, tapering off through the afternoon and evening.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late Friday night",
+      "what": "Strong easterly gap winds hit the foothills, and coastal flooding and high surf begin.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Winds shift to the south with more widespread gusts, the worst coastal flooding and waves arrive, and rain and mountain snow spread across the region.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A brief break brings relatively drier weather, with highs around 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday and the rest of next week",
+      "what": "A new front brings more rain, especially to the Olympics, with periodic stronger winds, high surf, and coastal flooding risk.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident in the strong offshore low and its wind, surf, and coastal flooding impacts, but less certain about exactly how strong the Cascade gap winds will be (gust odds of roughly 30 to 60 percent over 55 mph) and whether more headlines are needed in nearby areas, while confidence is higher that a deep trough persists into next week because the model ensembles agree closely.",
+  "hazards": [
+    "High Wind Watch for the foothills and valleys of central King County, late Friday night through Saturday morning.",
+    "Coastal Flood Watch for many Puget Sound lowlands and islands, late Friday night through Saturday morning.",
+    "Coastal Flood Advisory for many Puget Sound areas, through 10 AM today.",
+    "Coastal Flood Warning for the Grays Harbor coast, 9 AM to 3 PM today.",
+    "Winter Storm Warning for the Cascades until 4 PM today, and for the Olympics until 10 AM today.",
+    "Storm Warning and Gale Warning for coastal and Strait of Juan de Fuca waters, Friday night through Saturday afternoon.",
+    "High surf along the coast, with large breaking waves and beach erosion expected; stay well away from the water."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds, where the air pattern favors clouds, instability, and storms at the surface below."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the high-altitude winds that tends to bring drier, calmer weather to the area beneath it."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that squeeze through low spots in mountain ranges, such as the Cascade gaps, and blow down onto nearby foothills and valleys."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of model runs with slightly different starting conditions; when the runs agree closely, forecasters have more confidence in the pattern."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The regular rise and fall of the sea caused by the pull of the moon and sun, which can be higher than usual at certain times of the month."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls rather than rain, which shifts up or down with storm temperatures."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The brief Sunday break is expected to be short, with the stormy pattern returning next week.",
+      "about": "Sunday, and next week",
+      "stance": "expected",
+      "quote": "However, it'll be brief as the pattern is favored to remain into next week.",
+      "source": "short_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "Forecasters expect a deep trough over the northeast Pacific to persist through much of next week, bringing more rain, wind, and surf.",
+      "about": "Monday through Thursday",
+      "stance": "expected",
+      "quote": "Ensembles are then very consistent in deep troughing continuing across the Northeast Pacific heading through much of next week.",
+      "source": "long_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "Additional high wind or coastal headlines may be needed in areas beyond the current warnings, including parts of the Olympic Peninsula and San Juan County.",
+      "about": "Late Friday night into Saturday",
+      "stance": "possible",
+      "quote": "More headlines may be needed for adjacent areas, portions of the Olympic Peninsula and San Juan county to name a few.",
+      "source": "short_term",
+      "signer": "DM"
+    }
+  ]
+}

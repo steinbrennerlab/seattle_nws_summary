@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612250443",
+  "issued": "2026-12-25T04:43:00+00:00",
+  "headline": "A stormy Christmas weekend: strong winds, heavy surf, and coastal flooding Saturday.",
+  "summary": "Western Washington is in a busy stretch of Pacific storms. A weak system brings more showers tonight and Friday. Then a deep low pressure system far out over the Northeast Pacific strengthens quickly and passes north of the region, driving strong winds and big seas Saturday. A brief drier spell is expected Sunday, but forecasters expect a large dip in the upper-level flow, called a trough, to persist offshore next week, keeping the region unsettled.\n\nLowland areas will get rain, and the mountains will keep getting snow through Friday and again Saturday. The strongest gusts are expected Saturday in the Cascade foothills east of Seattle, where a High Wind Watch is in effect. High tides with large waves could cause coastal flooding Friday and Saturday, and saturated slopes raise the risk of landslides. Expect more rain, wind, and surf next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers push inland along the coast, with rain in the lowlands and more snow in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "A weak system brings more rain and heavier mountain snow in the morning, plus minor coastal flooding at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A strong low passes to the north, bringing the peak of the wind, big seas, coastal flooding, and more mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A brief break from the rain, with drier weather arriving late in the day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday through next week",
+      "what": "A front brings renewed rain and wind, and deep offshore troughing keeps the area unsettled with high surf.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident a strong storm brings wind, surf, and flooding this weekend, but the exact strength of the winds is uncertain, with the chance of gusts over 55 MPH in the Cascade foothills only around even odds.",
+  "hazards": [
+    "High Wind Watch for the foothills and valleys of central King County, late Friday night through Saturday morning.",
+    "Winter Storm Warning for the Cascades until 4 PM Friday, and for the Olympics until 10 AM Friday.",
+    "Coastal Flood Advisory for Seattle, Everett, Olympia, and much of Puget Sound lowlands, Friday morning, with coastal flood watches for Saturday.",
+    "Coastal Flood Warning for the Grays Harbor County coast on Friday afternoon.",
+    "Small Craft Advisories and Gale Watches for the coastal and Strait of Juan de Fuca waters, with a Storm Watch for the outer coast Friday night into Saturday.",
+    "Landslide threat through the weekend on steep slopes, bluffs, road cuts, and recent burn areas."
+  ],
+  "glossary": [
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure high in the atmosphere, often bringing unsettled weather to the region beneath it."
+    },
+    {
+      "term": "Pressure gradient",
+      "definition": "How quickly air pressure changes across a distance. A steep gradient produces stronger winds."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front formed when a cold front catches up with a warm front, often bringing a mix of rain and wind as the storm matures."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The elevation above which precipitation falls as snow instead of rain."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "Predictable tide heights caused by the position of the moon and sun. Higher astronomical tides make flooding more likely when storms add surge."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "Forecasts from many model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Forecasters expect deep troughing to persist over the Northeast Pacific through much of next week, bringing more rain, wind, and surf.",
+      "about": "next week",
+      "stance": "expected",
+      "quote": "Ensembles are then very consistent in deep troughing continuing across the Northeast Pacific heading through much of next week.",
+      "source": "long_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Forecasters expect major coastal flooding during high tides along the coast on Friday and Saturday.",
+      "about": "Friday and Saturday",
+      "stance": "expected",
+      "quote": "major coastal flooding is expected during high tides along the coast Friday and Saturday",
+      "source": "short_term",
+      "signer": "JD"
+    },
+    {
+      "claim": "Additional high wind headlines may be issued for parts of the region late Friday night into Saturday.",
+      "about": "late Friday night into Saturday",
+      "stance": "possible",
+      "quote": "Additional headlines may be necessary late Friday night into Saturday for these regions.",
+      "source": "short_term",
+      "signer": "JD"
+    }
+  ]
+}

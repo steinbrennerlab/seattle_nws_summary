@@ -1,11 +1,12 @@
 {
   "date": "2026-12-24",
-  "headline": "Wet, windy weekend with strong Saturday winds, coastal flooding, and more storms next week.",
-  "summary": "A slow-moving front is drifting east into the Cascades, bringing showers and mountain snow through Friday. Offshore, a deep low-pressure system is strengthening rapidly. The steep pressure difference it creates will drive strong east winds on Saturday, peaking in the foothills east of Seattle, where winds of 50 to 60 mph are possible. Forecasters are fairly confident in the strong winds and coastal flooding, but less sure of exact speeds. Coastal flooding at high tides and large waves are expected, and the landslide threat stays elevated through the weekend. Sunday brings a brief break before a deep dip in the upper atmosphere returns offshore next week, keeping conditions wet and unsettled, especially on the Olympic Peninsula.",
-  "changes": "Since the morning, the offshore low is now expected to deepen rapidly, and a High Wind Watch has been issued for the Cascade foothills near I-90 for Saturday. The snow and coastal flooding outlook is largely unchanged, with the new details focused on the stronger winds and a wetter, more unsettled pattern next week.",
-  "signature": "0fc543c5bbc3c2c9",
+  "headline": "A stormy Christmas weekend: strong winds, heavy surf, and coastal flooding Saturday.",
+  "summary": "A large dip in the upper atmosphere, called a trough, sits out over the Pacific and keeps storms lined up toward Washington. A weak system brings showers tonight and Friday, with rain in the lowlands and snow in the mountains. Then a deep low-pressure system far offshore strengthens quickly and passes north of the region, driving strong winds and big seas Saturday. Sunday looks like a brief drier break before the offshore dip keeps things unsettled next week. The strongest gusts are expected Saturday in the foothills east of Seattle, where gusts over 55 mph are about even odds. Coastal flooding is possible at high tides Friday and Saturday, and waterlogged slopes raise the risk of landslides. Forecasters are fairly confident in the storm's impacts but unsure how strong the winds will be. More rain, wind, and surf are likely next week.",
+  "changes": "The 3:48 PM discussion gave a fair chance of gusts over 55 mph near I-90, while the latest update puts that closer to even odds and narrows the High Wind Watch to central King County foothills and valleys, timed late Friday night through Saturday morning.",
+  "signature": "ef0dc2d9e0f34c9e",
   "discussions": [
     "AFDSEW_202612241133",
-    "AFDSEW_202612242348"
+    "AFDSEW_202612242348",
+    "AFDSEW_202612250443"
   ]
 }

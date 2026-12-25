@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612251119",
+  "issued": "2026-12-25T11:19:00+00:00",
+  "headline": "Strong Pacific storm brings wind and coastal flooding Saturday; wet weather next week.",
+  "summary": "A deep trough of low pressure has parked over the Gulf of Alaska and the northeast Pacific and is staying there. Inland, a large ridge of high pressure is over the Intermountain West. A strong low offshore is deepening and will track north along the Washington coast from Friday night into Saturday. A brief break is expected Sunday, but the trough is expected to deepen again offshore next week.\n\nThe strongest impacts come Friday night into Saturday. Strong easterly winds will funnel through the Cascade gaps, with gusts near North Bend and Enumclaw. Saturday brings southerly winds with gusts of 20 to 35 mph more widely. Seas near the coast could reach 25 to 30 feet, causing coastal flooding at high tide. Snow is likely in the Cascade passes, and Sunday should be drier, with highs in the upper 40s to near 50. Next week, another front arrives Monday, and more rain, wind, high surf, and coastal flooding are likely.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Gusty easterly winds build through the Cascade gaps, and a High Wind Watch covers the central King County foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "The strongest winds, peak seas, and coastal flooding at high tide arrive, along with widespread rain and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A brief drier break arrives before the pattern turns unsettled again.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The next front brings more rain, and easterly winds pick up again in the Cascade foothills.",
+      "source": "long_term"
+    },
+    {
+      "when": "Next week",
+      "what": "The deep offshore trough keeps unsettled weather going, with more rain, wind, high surf, and coastal flooding through much of the week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the offshore storm and its coastal impacts, since the marine forecast has high confidence in storm-force winds. They are less certain about exact wind gusts in the Cascade gaps, and the next-week pattern is consistent across models, but the details of each system remain uncertain.",
+  "hazards": [
+    "High Wind Watch for the foothills and valleys of central King County, late tonight through Saturday morning",
+    "Coastal Flood Watch for much of the Puget Sound lowlands and San Juan County, late tonight through Saturday morning",
+    "Coastal Flood Watch and Advisory for other coastal and inland areas, through Saturday",
+    "Winter Storm Warnings for the Cascades and Olympics, ending this morning or afternoon",
+    "Storm Warning and Gale Warning for coastal and Strait waters, into Saturday",
+    "High surf along the coast, with large breaking waves and beach erosion",
+    "Skokomish River near flood stage, with another rise likely Saturday; Chehalis River rising toward action stage"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds where cooler, unsettled air sits, which tends to favor clouds, showers, and storms below it."
+    },
+    {
+      "term": "Ridge",
+      "definition": "A stretch of high-altitude winds that bulges north, bringing drier and often calmer weather under it."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that squeeze through mountain passes and gaps, such as the Cascade gaps near North Bend and Enumclaw."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "A set of computer forecast runs with slightly different starting conditions; when they agree closely, forecasters have more confidence in the pattern."
+    },
+    {
+      "term": "Astronomical tides",
+      "definition": "The predictable high and low tides caused by the moon and sun, which are highest around the new and full moons."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The deep trough over the northeast Pacific is expected to persist through much of next week, bringing more rain, wind, surf, and coastal flooding.",
+      "about": "Next week, Monday through Thursday",
+      "stance": "expected",
+      "quote": "Ensembles are then very consistent in deep troughing continuing across the Northeast Pacific heading through much of next week.",
+      "source": "long_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "The Sunday break will be short, because the pattern is expected to stay unsettled into next week.",
+      "about": "Sunday into next week",
+      "stance": "expected",
+      "quote": "However, it'll be brief as the pattern is favored to remain into next week.",
+      "source": "short_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "Gusts strong enough to matter in the Cascade gaps are possible but far from certain.",
+      "about": "Friday night into Saturday",
+      "stance": "uncertain",
+      "quote": "REFS probabilities for wind gusts exceeding 55 MPH for the Cascade gaps range between 30-60%.",
+      "source": "short_term",
+      "signer": "DM"
+    }
+  ]
+}

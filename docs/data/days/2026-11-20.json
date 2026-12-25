@@ -1,11 +1,10 @@
 {
   "date": "2026-11-20",
-  "headline": "Foggy, dry Friday night; light rain Saturday; stormy, breezy stretch Monday into Tuesday.",
-  "summary": "A high-pressure ridge aloft keeps western Washington mostly dry tonight, though fog and low clouds form in valleys and lowlands. That ridge weakens over the weekend as a low settles offshore and wanders along the coast. Saturday brings light rain to the lowlands and snow showers to the mountains, with no major impacts expected. Next week turns stormy: a broad trough over the northeast Pacific sends a series of storm systems toward Washington, with a stronger one arriving Monday night into Tuesday. It brings widespread rain, gusty winds, high seas, and possible minor coastal flooding at high tides, and the Skokomish River is likely to reach flood stage later next week. Forecasters are less sure about the timing and strength of those systems.",
-  "changes": "Forecasters softened the overnight fog forecast, since models are backing off and satellite images show breaks in the clouds. Confidence in strong winds and high seas Monday into Tuesday has grown.",
-  "signature": "454c4f1a3a27537a",
+  "headline": "Foggy, dry start gives way to a wet, breezy, active pattern next week.",
+  "summary": "A ridge of high pressure aloft keeps things mostly dry tonight, though fog and low clouds form in valleys and lowlands. That ridge weakens over the weekend, and next week a broad trough sends a series of storm systems toward Washington. Saturday brings light rain to the lowlands and snow showers to the mountains, with small amounts. Sunday's showers mostly stay offshore, but steadier rain reaches the coast and Olympic Peninsula. A stronger system early next week brings widespread rain, gusty winds, and minor coastal flooding around high tides. The Skokomish River is likely to reach flood stage mid to late next week. Forecasters are confident about the strong winds Monday into Tuesday but less sure about the fog, since models have backed off.",
+  "changes": "Since the afternoon discussion, forecasters have grown less sure about tonight's fog, because models have backed off and satellite images show breaks in the clouds, while confidence in strong winds Monday into Tuesday has grown. The Sunday forecast also now has showers mostly staying offshore, with steadier rain reaching the coast and Olympic Peninsula.",
+  "signature": "5f1da9149d15eb14",
   "discussions": [
-    "AFDSEW_202611201053",
     "AFDSEW_202611201902",
     "AFDSEW_202611202309",
     "AFDSEW_202611210428"
