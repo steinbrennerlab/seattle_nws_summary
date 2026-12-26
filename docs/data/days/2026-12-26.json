@@ -1,10 +1,11 @@
 {
   "date": "2026-12-26",
-  "headline": "Strong winds and coastal flooding today; calmer Sunday, then wet weather returns Monday.",
-  "summary": "A deep storm far out over the Pacific is strengthening and moving north toward the coast. It is being fed by a large dip in the upper-level winds over the northeast Pacific, which keeps sending storms toward the West Coast. Today brings strong winds, strongest in the Cascade foothills, along with rain, snow in the mountains, and high tides and big waves that will cause coastal flooding. Winds ease during the afternoon. A brief break arrives Sunday, which will be drier with highs near 50. The next front arrives Monday with more rain and mountain snow. Forecasters expect a wet pattern through the week, with a new system every day or two, but they are less certain about the later part of the week, when the systems may weaken and turn showery.",
-  "changes": "",
-  "signature": "c03e366fd7d60aad",
+  "headline": "Strong winds and coastal flooding today; mostly dry Sunday, rain returns Monday.",
+  "summary": "A deep storm off the Washington coast is driving today's weather, and a large dip in the upper atmosphere keeps sending systems toward the Northwest. A brief break of high pressure aloft gives a drier stretch Saturday night into Sunday, but the pattern stays active. Today brings strong southeast winds, with gusts that could approach 60 mph in the foothills near the Cascades, plus steady rain, mountain snow, and coastal flooding at high tide along the outer and inner coast, including the Seattle and Everett areas. Winds ease this afternoon. Sunday is mostly dry, with highs near 50. Rain and mountain snow return Monday and continue in waves into next week, though forecasters are less sure about late in the week.",
+  "changes": "Forecasters now describe Sunday as mostly dry and mild, and the 8:36 AM update expanded coastal flood warnings to the Seattle, Everett, Olympia, and Hood Canal areas. It also raised the possibility that the jet stream shifts well south late next week, which could change the type of precipitation.",
+  "signature": "e9e64a5617775d5a",
   "discussions": [
-    "AFDSEW_202612261041"
+    "AFDSEW_202612261041",
+    "AFDSEW_202612261636"
   ]
 }

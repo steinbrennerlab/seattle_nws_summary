@@ -1,0 +1,61 @@
+{
+  "id": "AFDSEW_202612261636",
+  "issued": "2026-12-26T16:36:00+00:00",
+  "headline": "Strong winds and coastal flooding today; drier Sunday, then unsettled weather returns Monday.",
+  "summary": "A deep low-pressure system far out over the northeast Pacific is driving today's storm, and a broad upper-level trough (a large dip in the upper atmosphere) keeps sending weather systems toward the Pacific Northwest. A brief ridge of high pressure aloft brings a drier break Saturday night into Sunday, but the pattern stays active. Another front arrives Monday, and forecasters expect unsettled weather to continue through the rest of the week.\n\nToday is the main event: strong southeast winds, strongest in the foothills near the Cascades, with gusts that could approach 60 mph. Steady rain, mountain snow, and coastal flooding during high tides are also expected. Winds ease through the afternoon, and Sunday is mostly dry and mild, with highs near 50. Rain and mountain snow return Monday and come in waves through much of next week.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "A strong storm brings strong southeast winds, rain, mountain snow, and coastal flooding, with winds easing by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight into Sunday",
+      "what": "A brief break with mostly drier weather and highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The next front brings another round of rain and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night through Friday",
+      "what": "Weather systems keep arriving every day or two, possibly weakening into showers late in the week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about today's storm and the return of rain on Monday, but less sure about late next week, since the jet stream is expected to shift well south of the region and could change the type of precipitation.",
+  "hazards": [
+    "High Wind Warning until late morning today for the foothills and valleys of King, Pierce, and Snohomish counties, with gusts up to 55 to 60 mph possible.",
+    "Wind advisories today for the coast, Olympic Peninsula, Strait of Juan de Fuca, San Juan and Island counties, and parts of the northwest interior.",
+    "Coastal flood warnings today for the outer coast, much of the inner coast, and the Seattle, Everett, Olympia, and Hood Canal areas, with homes, businesses, and infrastructure at risk.",
+    "High Surf Warning for the Grays Harbor and northern Washington coasts until early Sunday.",
+    "Winter Weather Advisory for the Cascades until early Sunday.",
+    "Skokomish River near or slightly above flood stage through early next week.",
+    "Gale warnings and small craft advisories on local waters today."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level ridge",
+      "definition": "A long area of high pressure in the upper atmosphere that usually brings drier, calmer weather to the surface below."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the upper atmosphere that tends to bring clouds, showers, and storms beneath it."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front formed when a cold front catches up to a warm front, often bringing steady rain and gusty winds."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds funneled through low spots in the mountains, which can gust much harder than winds in open areas."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": []
+}
