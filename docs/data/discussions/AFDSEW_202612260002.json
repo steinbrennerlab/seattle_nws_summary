@@ -1,0 +1,95 @@
+{
+  "id": "AFDSEW_202612260002",
+  "issued": "2026-12-26T00:02:00+00:00",
+  "headline": "Strong east winds and major coastal flooding Saturday, then a wet, unsettled week.",
+  "summary": "A deep low-pressure system far out over the Pacific will track north past the coast, pulling a cold front across western Washington around midday Saturday. A brief ridge of high pressure follows Saturday night. After that, a large, cold upper-level trough over the eastern Pacific keeps sending weather systems our way every day or two through late next week, and forecasters expect those systems to weaken as they arrive.\n\nTonight, strong easterly winds develop in the Cascade foothills, with gusts near 60 mph possible. Saturday brings rain, mountain snow, and the worst coastal flooding, around the afternoon high tide, with major flooding along inland waters too. Sunday is calmer, with another, less severe round of coastal flooding. The Skokomish River is expected to flood Saturday night into Sunday.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Strong easterly winds build in the foothills after midnight, with rain holding off on the coast until later.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A front brings rain and mountain snow, winds ease by late morning, and major coastal and inland flooding hits around the afternoon high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Showers early, a brief lull, then a weak warm front brings a chance of rain, with less severe coastal flooding at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The next system stalls offshore Sunday and moves inland Monday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late next week",
+      "what": "Systems keep arriving but weaken, and the pattern may shift toward cool showers.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters sound confident about Saturday's wind and flooding setup, which already has warnings in place, but they are unsure whether water levels will break records, and details later in the week are less certain because the systems are expected to weaken as they arrive.",
+  "hazards": [
+    "High Wind Warning for the Cascade foothills and valleys of King, Pierce, and Snohomish counties from midnight tonight to late morning Saturday, with sustained easterly winds to 40 mph and gusts near 60 mph.",
+    "Wind Advisories for many lowland, coastal, and Strait areas, including Seattle's Shoreline area, with gusts of 40 to 50 mph into Saturday morning.",
+    "Coastal Flood Warnings for the coast and many Puget Sound and lowland areas Saturday morning and midday, with major flooding expected around high tide.",
+    "Winter Weather Advisory for Cascade areas of Whatcom, Skagit, Pierce, and Lewis counties from Saturday morning to Sunday morning.",
+    "High Surf Warning for the north and Grays Harbor coasts from Saturday morning to early Sunday, with surf near 20 feet or higher.",
+    "Skokomish River expected to rise above flood stage Saturday night through Sunday.",
+    "Gale and storm warnings for the Strait of Juan de Fuca, northern inland waters, and outer coastal waters Friday night into Saturday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the jet stream high in the atmosphere, usually linked to cooler air and storm systems at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the jet stream high in the atmosphere, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Pressure gradient",
+      "definition": "The change in air pressure over a distance; a larger change pushes air faster, which creates stronger winds."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Winds funneled through low spots or passes in the mountains, which can gust much harder than winds in open areas."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "High surf",
+      "definition": "Large ocean waves breaking near the shore, often 15 feet or more, that can cause dangerous conditions and coastal erosion."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Some new high-water records could be set during Saturday's high tide, and the top five levels are likely even if records are not broken.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "It is possible some new high water marks will be set.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Late in the period, the systems may stop being organized storms and turn into cooler showers.",
+      "about": "late in the period",
+      "stance": "possible",
+      "quote": "could bring about an end to organized systems moving through and turn the precipitation type more to showers",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "The incoming systems should weaken as they reach land because the jet stream is split.",
+      "about": "Monday through Friday",
+      "stance": "expected",
+      "quote": "A bit of a split in the flow aloft will weaken the systems as they reach the area.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

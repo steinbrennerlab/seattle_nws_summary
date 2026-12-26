@@ -1,12 +1,13 @@
 {
   "date": "2026-12-25",
-  "headline": "Strong offshore storm brings wind, rain, and coastal flooding Friday night through Saturday.",
-  "summary": "A strong storm intensifying offshore will track north along the coast, steered by a large, stubborn trough of low pressure over the Gulf of Alaska and northeast Pacific. A ridge of high pressure sits over the interior West. The biggest impacts come Friday night into Saturday. Easterly winds will funnel through Cascade gaps toward foothill communities, with widespread rain, high surf, and coastal flooding at high tide. Snow is expected in the Cascade passes. Sunday should be a brief break before another front arrives Monday, and the wet, breezy pattern is expected to continue through much of next week. Forecasters are fairly confident in the storm and its coastal effects, but unsure how strong the mountain-gap gusts will be.",
-  "changes": "The 9 AM discussion added Pierce County to the High Wind Watch, added a Coastal Flood Watch for the northern coast on Saturday, and said the Winter Storm Warnings end Friday afternoon. The river flooding notes from the early discussion, including the Skokomish near flood stage, were not repeated.",
-  "signature": "e2666c48b0b9a0e2",
+  "headline": "Strong east winds and major coastal flooding Saturday, then a wet week ahead.",
+  "summary": "A large, cold trough of low pressure over the eastern Pacific keeps the pattern unsettled, with high pressure inland. A deep storm far offshore will track north past the coast, pulling a cold front across western Washington around midday Saturday. Strong east winds hit the Cascade foothills tonight, with gusts near 60 mph possible. Saturday brings rain, mountain snow, and the worst coastal flooding, plus major flooding along inland waters. Sunday is calmer, though another round of coastal flooding is possible and the Skokomish River may flood Saturday night into Sunday. Weather systems then keep arriving every day or two through late next week, though forecasters expect them to weaken. It is unclear whether water levels will set records.",
+  "changes": "Later discussions upgraded the wind and flooding alerts: a High Wind Warning replaced the earlier watch, and forecasters now expect major coastal flooding Saturday. Snow in the passes was also downgraded to a Winter Weather Advisory.",
+  "signature": "841eed007c3306ac",
   "discussions": [
     "AFDSEW_202612251113",
     "AFDSEW_202612251119",
-    "AFDSEW_202612251701"
+    "AFDSEW_202612251701",
+    "AFDSEW_202612260002"
   ]
 }

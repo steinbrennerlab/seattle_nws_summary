@@ -1,11 +1,10 @@
 {
   "date": "2026-11-20",
-  "headline": "Foggy start, light weekend rain, then a windy, wet, active pattern next week.",
-  "summary": "A high-pressure ridge aloft is settling over western Washington, bringing mostly dry weather, though fog and low clouds are likely in valleys and lowlands. The weekend stays quiet: light rain returns to the lowlands Saturday, with snow showers in the mountains, and steadier rain reaches the coast Sunday. Next week a series of Pacific storm systems moves in. The strongest arrives Monday into Tuesday with widespread rain, gusty winds, and strong winds and high seas along the coast. Minor coastal flooding is possible around high tides, and the Skokomish River is likely to reach flood stage mid to late next week, though widespread river flooding isn't expected. Forecasters are confident about Monday and Tuesday's windy, wet system, but less sure about the fog.",
-  "changes": "The later discussion added a Sunday timeline, with showers mostly offshore followed by steadier rain on the coast and Olympic Peninsula, plus possible minor coastal flooding around Sunday's high tides. Confidence in the overnight fog dropped because models have backed off and satellite images show breaks in the clouds.",
-  "signature": "33aab1a2d77e224d",
+  "headline": "Mostly dry, foggy start, then a wet, windy, active pattern into next week.",
+  "summary": "A ridge of high pressure aloft keeps skies mostly dry tonight, though fog and low clouds form in valleys. That ridge weakens this weekend as a low settles offshore and another wanders along the coast. Next week a broad trough, a dip in the upper-level flow, sends a series of weather systems toward Washington. Saturday brings light rain to the lowlands and snow showers to the mountains, with little accumulation. Sunday's showers mostly stay offshore, with steadier rain reaching the coast and Olympic Peninsula. Early next week a stronger system brings widespread rain, gusty winds strongest on the coast, and minor coastal flooding around high tides. Forecasters are confident about Monday and Tuesday's winds but less sure about overnight fog.",
+  "changes": "",
+  "signature": "2025ccb36fad6311",
   "discussions": [
-    "AFDSEW_202611202309",
     "AFDSEW_202611210428"
   ]
 }
