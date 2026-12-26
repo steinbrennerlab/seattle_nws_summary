@@ -1,11 +1,10 @@
 {
   "date": "2026-11-21",
   "headline": "Light rain this weekend, then a wet, windy, active week with coastal flooding risk.",
-  "summary": "A cold low-pressure system high in the atmosphere, called an upper low, is drifting slowly offshore and stalling for a day or so, partly blocked by high pressure over northern British Columbia. Around Sunday night into Monday it gets pulled into a broad trough, a dip in the upper-level flow over the northeast Pacific, and the pattern turns much more active. For the weekend, light rain covers the lowlands and light snow falls in the mountains. Steadier rain reaches the Olympics Sunday night and spreads inland Monday, with snow levels rising. From Tuesday through late in the week, expect repeated rounds of widespread rain, mountain snow, and gusty winds. Coastal flooding is a growing concern, especially on the Grays Harbor coast, while the Strait and Puget Sound still need close watching. Forecasters are fairly confident about the light weekend weather and the busier week, but less sure about the timing and strength of each system.",
-  "changes": "Later discussions added a winter weather advisory for the Olympics, with 5 to 10 inches of snow possible at Hurricane Ridge, and a Gale Watch for coastal waters, while the wetter, windier week ahead stayed about the same. The latest discussion also flagged minor river flooding on the Skokomish River around midweek.",
-  "signature": "f3c3679111388a1a",
+  "summary": "A cold upper low, a low-pressure system high in the atmosphere, drifts slowly offshore and stalls for a day or so. Light rain and light mountain snow continue through Sunday, with little snow at the passes. Once the low is pulled into a broad trough over the northeast Pacific Sunday night, the pattern turns more active. Steadier rain reaches the Olympics Sunday night and spreads inland Monday as snow levels rise. From Tuesday through late in the week, expect repeated rounds of widespread rain, mountain snow, and gusty winds. Coastal flooding is a growing concern, especially on the Grays Harbor coast. Forecasters are fairly confident in the quiet weekend but less sure of the timing and strength of each system.",
+  "changes": "Later updates added a Winter Weather Advisory for the Olympics, with 5 to 10 inches of snow possible at Hurricane Ridge, and a Coastal Flood Advisory for Sunday morning. The latest discussion also added a Gale Watch for coastal waters and warned of minor flooding on the Skokomish River around midweek.",
+  "signature": "2ec99351f4d2bb4f",
   "discussions": [
-    "AFDSEW_202611211033",
     "AFDSEW_202611211908",
     "AFDSEW_202611212350",
     "AFDSEW_202611220414"

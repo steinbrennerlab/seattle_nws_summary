@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-18",
-  "end": "2026-12-24",
-  "headline": "A stormy Pacific pattern held all week, with the details shifting around Christmas",
-  "summary": "Forecasters saw an active Pacific storm track from the start. On Friday the 18th they expected a cold, wet weekend with heavy mountain snow. A lowland snow band Sunday night had just entered the picture and was highly uncertain. By Sunday the 20th the snow was expected to end Monday morning, and the band was no longer mentioned. A cold, dry break with high pressure was forecast for Tuesday and stayed in the forecast. It brought a chance of icy roads and freezing fog.\n\nThe main change came in the storms after that break. Early on, the late-week systems were vague. By Monday the 21st and Tuesday the 22nd, forecasters expected a stronger storm Wednesday night into Thursday. By Wednesday the 23rd they had raised the wind forecast to 50 to 60 mph gusts on the coast and north Sound, and river flooding was a concern. As of Thursday the 24th, that front was moving out. Forecasters expect mountain snow to continue into Friday and coastal flooding to persist. They also expect a deep low offshore Saturday that could bring strong winds, though they are unsure how strong. Sunday may bring a brief lull, but more wind and rain are likely next week.",
+  "start": "2026-12-20",
+  "end": "2026-12-26",
+  "headline": "A cold snap gave way to a stormy Christmas week, with wind and coastal flooding Saturday.",
+  "summary": "Forecasters began the week expecting a cold, showery spell to end, a brief dry break Tuesday, and then a string of Pacific storms from Wednesday on. That basic pattern held all week: a large dip in the upper-level winds over the northeast Pacific kept lining up storms toward Washington. The first big one, a strong cold front, was expected Wednesday night into Thursday with rain, heavy mountain snow, gusty winds and rising rivers. Forecasters were consistently unsure about the weekend, because computer models disagreed.\n\nThe weekend storm came into focus as the week went on. By Thursday a deep low far offshore was expected to pass north of the region on Saturday. Concern shifted toward strong east winds in the Cascade foothills and, by Friday, toward possibly record coastal flooding at high tides. Forecasters stayed less sure about exactly how strong the winds would be and how fast the front would move. Saturday's discussion expects winds to ease in the afternoon, a calmer, drier Sunday with highs near 50, then more rain and mountain snow Monday. They expect a wet pattern to continue next week, though the later systems may weaken and turn showery.",
   "turning_points": [
     {
-      "date": "Fri Dec 18",
-      "what": "A possible lowland snow band Sunday night appeared as the storm track shifted north, though forecasters were unsure where or whether it would form."
-    },
-    {
-      "date": "Sun Dec 20",
-      "what": "Snow was expected to end by Monday morning, and the Monday snow band dropped out of the forecast."
-    },
-    {
-      "date": "Tue Dec 22",
-      "what": "The main storm was pinned to Wednesday evening through Thursday, and a flood watch was issued for Mason County and nearby areas."
+      "date": "Mon Dec 21",
+      "what": "Forecasters moved from a simple storm-return outlook to flagging a stronger Wednesday storm, coastal flooding concerns and an unclear weekend."
     },
     {
       "date": "Wed Dec 23",
-      "what": "Wind forecasts rose to 50 to 60 mph gusts on the coast and north Sound, and a High Wind Warning replaced the advisory."
+      "what": "Wind forecasts rose to gusts of 50 to 60 mph, a High Wind Warning replaced the advisory, and river flooding and Saturday foothill winds became new worries."
+    },
+    {
+      "date": "Thu Dec 24",
+      "what": "Attention shifted to a deep offshore low for Saturday, with the foothill wind threat narrowed to central King County and put at about even odds."
+    },
+    {
+      "date": "Fri Dec 25",
+      "what": "The Saturday storm became a major coastal flooding threat, possibly with record water levels, while foothill east winds were forecast to start overnight."
     }
   ],
-  "signature": "69ff0e11ec449df3",
-  "written": "2026-12-24"
+  "signature": "ab6c930ce54439a7",
+  "written": "2026-12-26"
 }

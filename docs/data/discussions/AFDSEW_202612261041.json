@@ -1,0 +1,78 @@
+{
+  "id": "AFDSEW_202612261041",
+  "issued": "2026-12-26T10:41:00+00:00",
+  "headline": "Strong winds and coastal flooding today; brief calm Sunday, then wet weather Monday.",
+  "summary": "A deep low-pressure system about 350 nautical miles off the Washington coast is strengthening and tracking north. It is being fed by a broad upper-level trough over the northeast Pacific that keeps sending storms at the West Coast. A short-lived upper-level ridge brings a break Saturday night into Sunday, then the next front arrives Monday. Forecasters expect the wet, unsettled pattern to continue through the week, with a new system every day or two.\n\nToday brings strong winds, strongest in the Cascade foothills, plus rain, mountain snow, and high tides with big seas that will cause coastal flooding. Winds ease through the afternoon. Sunday is drier, with highs near 50. Monday's front brings more rain and mountain snow. Later in the week the systems may weaken and turn showery.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Strong winds, rain, and high tides bring coastal flooding and big surf, and winds ease by afternoon.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night into Sunday",
+      "what": "A brief break with drier weather and highs near 50.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The next front brings more rain and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday night through Friday",
+      "what": "New systems keep arriving every day or two, and they may weaken and turn showery later in the period.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today's storm, but less certain about the rest of the week, since the pattern is only \"favored\" to stay active and the systems may weaken late in the period.",
+  "hazards": [
+    "High Wind Warning in the Cascade foothills and valleys of King, Pierce, and Snohomish counties until 11 AM today, with gusts up to 55 to 60 mph possible",
+    "Wind Advisories for the coast, parts of the Olympic Peninsula, the Strait of Juan de Fuca, San Juan and Island counties, and parts of the northwest interior through this morning",
+    "Coastal Flood Warnings for the outer coast and much of the inner coast today, including parts of Puget Sound and the Seattle area",
+    "High Surf Warning for the Grays Harbor and northern Washington coasts until 4 AM Sunday",
+    "Winter Weather Advisory for Cascade passes until 4 AM Sunday",
+    "Flood stage expected on the Skokomish River Saturday night through Sunday",
+    "Gale and Storm Warnings on coastal and inland waters today, with Small Craft Advisories continuing into Sunday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that usually brings unsettled, stormy weather at the surface beneath it."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A bulge in the high-altitude winds that usually brings drier, calmer weather at the surface."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds that squeeze through mountain passes and gaps and then spill down into nearby lowlands."
+    },
+    {
+      "term": "Mb (millibars)",
+      "definition": "A unit of air pressure. Lower numbers mean a stronger low-pressure system; 950 mb is very deep for this area."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow river of wind high in the atmosphere that steers storms; its position strongly affects where storms go."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A brief ridge brings a short break Sunday, but the wet pattern is expected to return and continue into next week.",
+      "about": "Sunday, Monday",
+      "stance": "expected",
+      "quote": "it'll be brief as the pattern is favored to remain into next week",
+      "source": "short_term",
+      "signer": "DM"
+    },
+    {
+      "claim": "Big seas and high tides are expected to cause significant coastal flooding along the outer coast today.",
+      "about": "Today",
+      "stance": "expected",
+      "quote": "This will set the stage for significant coastal flooding during high tides along the outer waters.",
+      "source": "short_term",
+      "signer": "DM"
+    }
+  ]
+}

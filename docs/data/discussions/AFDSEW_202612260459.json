@@ -1,0 +1,91 @@
+{
+  "id": "AFDSEW_202612260459",
+  "issued": "2026-12-26T04:59:00+00:00",
+  "headline": "Strong easterly windstorm and major coastal flooding expected Saturday as a deep low passes.",
+  "summary": "A deep low pressure system is strengthening over the Pacific off the coast of Washington and moving north-northeast, close to where the computer models predicted. Its approaching cold front is the leading edge of a large, cold upper-level trough over the eastern Pacific, which is sending a series of weather systems toward the region every day or two. A brief upper-level ridge, a stretch of higher pressure aloft, gives a short break Saturday night.\n\nThe main concern is Saturday. Winds will pick up after midnight, with strong easterly gusts in the Cascade foothills, which is unusual for the area and could bring down trees and cut power. Rain and snow will follow the front. Combined with already high tides, the low will cause major coastal flooding and possibly new high-water records. Sunday brings a lull, then more systems from Monday on. They should weaken as they move inland, with showers and cooler air possible late in the week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Strong easterly winds build in the Cascade foothills after midnight, and wind advisories spread to nearby areas.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "The strongest winds ease by late morning, a front brings rain and snow, and major coastal flooding peaks at the afternoon high tides.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Showers taper early, a brief lull follows, and a weaker round of coastal flooding comes with the afternoon high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "The next system stalls offshore Sunday night and then moves inland Monday, bringing more rain.",
+      "source": "long_term"
+    },
+    {
+      "when": "End of next week",
+      "what": "Systems weaken as they reach land, and the rain may turn to showers in a cool, somewhat unstable air mass.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident about the deep low's track and the coming wind and flood threats, since it is already where the models said it would be. They are less sure about timing and details: the front is expected to slow as it moves inland, and the later systems are expected to weaken, so their rain and snow amounts are less certain.",
+  "hazards": [
+    "High Wind Warning for the Cascade foothills and valleys of King, Pierce, and Snohomish Counties, from midnight tonight to late morning Saturday, with sustained winds to 40 mph and gusts near 60 mph.",
+    "Wind Advisories for many lowland, coastal, Strait of Juan de Fuca, and Olympic Peninsula areas through Saturday morning or midday.",
+    "Coastal Flood Warnings for Seattle, Everett, Olympia, Port Townsend, Hood Canal, Puget Sound, and the coast, timed to Saturday's high tides, with water up to about 3 to 3.75 feet above ground inland.",
+    "Winter Weather Advisory for the Cascades of Pierce, Lewis, Whatcom, and Skagit Counties from Saturday morning to Sunday morning, with 3 to 8 inches of snow in the southern Cascades.",
+    "High Surf Warning for the northern and Grays Harbor coasts, with waves up to about 20 feet, from Saturday morning to early Sunday.",
+    "Flooding expected on the Skokomish River, which is forecast to rise above flood stage Saturday night through Sunday.",
+    "Gale and Storm Warnings and Small Craft Advisories for the coastal and inland waters through Saturday, with seas up to 25 to 35 feet offshore."
+  ],
+  "glossary": [
+    {
+      "term": "Surface low",
+      "definition": "A low-pressure center near the ground. Lows like this one bring rain, wind, and changing weather as they move."
+    },
+    {
+      "term": "Pressure gradient",
+      "definition": "The difference in air pressure between two places. A bigger difference pushes air faster, so strong gradients mean strong winds. The cross-Cascade gradient is the difference between the west and east sides of the mountains."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-pressure area in the atmosphere, above the surface, that usually brings calmer, drier weather."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the upper atmosphere where cold air is pushed toward the surface, often producing unsettled weather. A large trough over the eastern Pacific is steering the storms."
+    },
+    {
+      "term": "Gap winds",
+      "definition": "Strong winds funneled through low spots in terrain, such as mountain passes and gaps between hills. Here, easterly winds are squeezing through the Cascades and hitting the foothills."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong easterly winds are expected to develop in the Cascade foothills overnight and continue into Saturday morning.",
+      "about": "Tonight into Saturday morning",
+      "stance": "expected",
+      "quote": "Still expecting high winds to develop in the foothills overnight and continue into Saturday morning.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Coastal flooding could set new high-water records, though forecasters say that is not certain.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "It is possible some new high water marks will be set.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Later systems may weaken enough to end organized storms, with showers and cooler air replacing them.",
+      "about": "Late in the period",
+      "stance": "possible",
+      "quote": "could bring about an end to organized systems moving through and turn the precipitation type more to showers",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

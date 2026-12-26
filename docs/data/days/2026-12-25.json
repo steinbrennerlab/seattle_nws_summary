@@ -1,13 +1,14 @@
 {
   "date": "2026-12-25",
-  "headline": "Strong east winds and major coastal flooding Saturday, then a wet week ahead.",
-  "summary": "A large, cold trough of low pressure over the eastern Pacific keeps the pattern unsettled, with high pressure inland. A deep storm far offshore will track north past the coast, pulling a cold front across western Washington around midday Saturday. Strong east winds hit the Cascade foothills tonight, with gusts near 60 mph possible. Saturday brings rain, mountain snow, and the worst coastal flooding, plus major flooding along inland waters. Sunday is calmer, though another round of coastal flooding is possible and the Skokomish River may flood Saturday night into Sunday. Weather systems then keep arriving every day or two through late next week, though forecasters expect them to weaken. It is unclear whether water levels will set records.",
-  "changes": "Later discussions upgraded the wind and flooding alerts: a High Wind Warning replaced the earlier watch, and forecasters now expect major coastal flooding Saturday. Snow in the passes was also downgraded to a Winter Weather Advisory.",
-  "signature": "841eed007c3306ac",
+  "headline": "Strong winds and major coastal flooding expected Saturday as a deep low passes.",
+  "summary": "A deep low far out over the Pacific is strengthening and will track north past the Washington coast, pulling a cold front across the region around midday Saturday. A large pool of cold air aloft keeps sending weather systems our way every day or two. Tonight, strong east winds pick up in the Cascade foothills, with gusts possibly near 60 mph, which could bring down trees and cut power. Saturday brings rain, mountain snow, and the worst coastal flooding, possibly setting new high-water records along the coast and inland waters. Sunday is calmer, with another weaker round of coastal flooding. More systems arrive from Monday on, likely weakening as they move inland. Timing and details remain uncertain, since the front may slow down.",
+  "changes": "Earlier discussions described Saturday's winds as southerly and focused on Cascade gap winds, while the evening discussions centered on strong east winds in the foothills and possible record flooding. The later discussions also added that the front may slow and that later systems are expected to weaken as they move inland.",
+  "signature": "103559a1f4c78291",
   "discussions": [
     "AFDSEW_202612251113",
     "AFDSEW_202612251119",
     "AFDSEW_202612251701",
-    "AFDSEW_202612260002"
+    "AFDSEW_202612260002",
+    "AFDSEW_202612260459"
   ]
 }
