@@ -1,11 +1,10 @@
 {
   "date": "2026-11-21",
-  "headline": "Light rain this weekend, then a wet, windy, active week with coastal flooding risk.",
-  "summary": "A cold upper low, a low-pressure system high in the atmosphere, drifts slowly offshore and stalls for a day or so. Light rain and light mountain snow continue through Sunday, with little snow at the passes. Once the low is pulled into a broad trough over the northeast Pacific Sunday night, the pattern turns more active. Steadier rain reaches the Olympics Sunday night and spreads inland Monday as snow levels rise. From Tuesday through late in the week, expect repeated rounds of widespread rain, mountain snow, and gusty winds. Coastal flooding is a growing concern, especially on the Grays Harbor coast. Forecasters are fairly confident in the quiet weekend but less sure of the timing and strength of each system.",
-  "changes": "Later updates added a Winter Weather Advisory for the Olympics, with 5 to 10 inches of snow possible at Hurricane Ridge, and a Coastal Flood Advisory for Sunday morning. The latest discussion also added a Gale Watch for coastal waters and warned of minor flooding on the Skokomish River around midweek.",
-  "signature": "2ec99351f4d2bb4f",
+  "headline": "Light weekend rain, then a wet, windy week with coastal flooding risk.",
+  "summary": "A cold low-pressure system high in the atmosphere is drifting slowly offshore this weekend and stalling for a day or so, partly held in place by a high-pressure system over northern British Columbia. Sunday night into Monday, it gets pulled into a broad dip in the upper-level flow over the northeast Pacific, and the pattern turns more active. This weekend brings light rain to the lowlands and light snow in the mountains. Steadier rain reaches the Olympics Sunday night and spreads inland Monday, with snow levels rising. From Tuesday through late in the week, expect repeated rounds of widespread rain, mountain snow, and gusty winds. Coastal flooding is a growing concern, especially on the Grays Harbor coast. Forecasters are fairly confident about the light weekend weather and the busier pattern next week, but less sure of the timing and strength of each system.",
+  "changes": "The 8:14 PM update added a coastal flood advisory for Sunday morning, a gale watch for coastal waters, and expected minor river flooding on the Skokomish River around midweek. It also says forecasters are less sure of the exact timing and strength of each system.",
+  "signature": "7149a4c313d88634",
   "discussions": [
-    "AFDSEW_202611211908",
     "AFDSEW_202611212350",
     "AFDSEW_202611220414"
   ]
