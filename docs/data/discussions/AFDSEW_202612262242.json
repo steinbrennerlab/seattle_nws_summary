@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612262242",
+  "issued": "2026-12-26T22:42:00+00:00",
+  "headline": "Showers ease tonight, then windy, wet weather Sunday and Monday before a drier spell.",
+  "summary": "A large, cool upper-level trough (a dip in the high-altitude winds) sits offshore, with the jet stream well south of Washington. Weak fronts keep rolling in, with a couple more expected Monday, Tuesday night, and Wednesday night. Late in the week the trough moves inland, leaving us on its northern edge, and a weak ridge of high pressure tries to build in on Saturday.\n\nFor most people, that means showers tonight and a damp Sunday. The most noticeable event is gusty east-southeast winds in the foothills from Sunday evening into Monday morning. Monday's cold front brings rain west of Puget Sound and possible light snow in the passes. Minor coastal flooding near high tides and gales on the water are also expected. Temperatures stay in the 40s and 50s.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers taper off overnight, with a few coastal thunderstorms possible early on.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A warm front brings cloudy skies, highs near 50, and rain mainly west of Puget Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday night",
+      "what": "Gusty east-southeast winds develop in the foothills, and wind advisories take effect.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cold front brings rain west of Puget Sound, and the foothill winds ease by late morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night and Wednesday night",
+      "what": "Two more systems move through, splitting off with the jet stream well south of the area.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most confident about Sunday and Monday, where the wind and rain details are firm, and they say the later systems and possible Thursday and Friday showers are less certain.",
+  "hazards": [
+    "Wind advisory for foothills and valleys in King, Pierce, and Snohomish counties from Sunday evening to Monday morning, with gusts up to 45 mph.",
+    "Winter weather advisory for Cascade passes until early Sunday.",
+    "Coastal flood advisories for many Puget Sound, Hood Canal, and northwest Washington lowlands Sunday morning.",
+    "Coastal flood warning and high surf warning on the Grays Harbor and northern coast, mostly through early Sunday.",
+    "Gale warnings for coastal waters and parts of the Strait of Juan de Fuca and inland waters, with gale watches for Sunday and Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that tends to bring cooler, unsettled weather at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A rise in the high-altitude winds that usually brings warmer, drier weather at the surface."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast-moving band of wind high in the atmosphere that steers storms; when it sits far south, storms tend to pass to the south of the area."
+    },
+    {
+      "term": "Gap wind",
+      "definition": "Strong wind funneled through a gap in the mountains, here through the Cascades, that can blow hard on the eastern side of the range."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Gusty east-southeast winds are expected in the foothills Sunday night, driven by pressure differences across the Cascades.",
+      "about": "Sunday night",
+      "stance": "expected",
+      "quote": "Another windy scenario for the foothills setting up Sunday night",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Showers are possible Thursday and Friday, though forecasters cannot rule them out with confidence.",
+      "about": "Thursday through Friday",
+      "stance": "possible",
+      "quote": "Can't rule out showers in the cool and slightly unstable air mass over the area Thursday through Friday.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "A dry start to next weekend is likely as a weak ridge of high pressure builds in.",
+      "about": "Saturday",
+      "stance": "possible",
+      "quote": "Weak upper level ridge trying to build into the area Saturday for a good chance of a dry start to next weekend.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

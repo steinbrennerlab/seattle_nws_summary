@@ -1,11 +1,12 @@
 {
   "date": "2026-12-26",
-  "headline": "Strong winds and coastal flooding today; mostly dry Sunday, rain returns Monday.",
-  "summary": "A deep storm off the Washington coast is driving today's weather, and a large dip in the upper atmosphere keeps sending systems toward the Northwest. A brief break of high pressure aloft gives a drier stretch Saturday night into Sunday, but the pattern stays active. Today brings strong southeast winds, with gusts that could approach 60 mph in the foothills near the Cascades, plus steady rain, mountain snow, and coastal flooding at high tide along the outer and inner coast, including the Seattle and Everett areas. Winds ease this afternoon. Sunday is mostly dry, with highs near 50. Rain and mountain snow return Monday and continue in waves into next week, though forecasters are less sure about late in the week.",
-  "changes": "Forecasters now describe Sunday as mostly dry and mild, and the 8:36 AM update expanded coastal flood warnings to the Seattle, Everett, Olympia, and Hood Canal areas. It also raised the possibility that the jet stream shifts well south late next week, which could change the type of precipitation.",
-  "signature": "e9e64a5617775d5a",
+  "headline": "Showers ease tonight, then windy, wet weather Sunday and Monday before a drier spell.",
+  "summary": "A large, cool dip in the high-altitude winds (an upper-level trough) sits offshore, with the jet stream running well south of Washington. That keeps weak weather systems coming in from the Pacific. Showers ease tonight, then Sunday is damp, with highs in the 40s and 50s. The most noticeable event is gusty east-southeast winds in the foothills from Sunday evening into Monday morning. Monday's cold front brings rain west of Puget Sound and possibly light snow in the passes, along with minor coastal flooding at high tides and gales on the water. More weak fronts follow Monday night through midweek. Late in the week the trough moves inland, and a weak ridge of high pressure may bring a drier spell Saturday. Thursday and Friday showers are less certain.",
+  "changes": "Sunday shifted from the morning's mostly dry, mild outlook to a damp day, with gusty winds returning Sunday evening into Monday. The later outlook now points to a drier spell late in the week, though forecasters are less sure about the details.",
+  "signature": "acd4194aadbc636e",
   "discussions": [
     "AFDSEW_202612261041",
-    "AFDSEW_202612261636"
+    "AFDSEW_202612261636",
+    "AFDSEW_202612262242"
   ]
 }
