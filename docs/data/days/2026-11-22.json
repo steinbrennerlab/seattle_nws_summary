@@ -1,11 +1,10 @@
 {
   "date": "2026-11-22",
-  "headline": "Wet, windy week ahead with a stormy Wednesday-Thursday and coastal flooding risk.",
-  "summary": "A cold upper-level low, a spinning low-pressure system aloft, sits offshore. On Monday it gets absorbed into a broad trough over the northeast Pacific, opening the door to a series of storms through late week. Tonight brings light rain to the lowlands and snow showers to the mountains. Monday and Tuesday turn wetter and windier, with gusty southeast winds on the coast and possible coastal flooding at Monday morning's high tide. Wednesday into Thursday looks wettest, with heavy rain over the Olympics. Highs stay near 50, and winds and high surf continue into the weekend. Forecasters are confident in a wet, windy week but unsure how strong the midweek low will be, since its path matters.",
-  "changes": "The 8 PM discussion now expects winds and high surf to persist into the weekend, replacing the earlier forecast of a brief Friday break, and it drops the Skokomish River flood concern. The Monday coastal flood risk for Grays Harbor was raised to a warning.",
-  "signature": "ae3b80b14215f969",
+  "headline": "Wet, windy week with repeated storms; coastal flooding and gales possible through late week.",
+  "summary": "A cold upper-level low offshore brings light rain to the lowlands and snow showers to the mountains tonight. On Monday it gets absorbed into a broad dip in the jet stream over the northeast Pacific, opening the door to a series of storm systems through late week. Monday and Tuesday turn wetter and windier, with gusty southeast winds on the coast and minor to moderate coastal flooding possible at Monday's high tide. Wednesday into Thursday looks wettest, with heavy rain over the Olympics and possible coastal flooding. Highs stay near 50, and high surf lingers into the weekend. Forecasters are confident in a wet, windy week but unsure how strong the midweek low will be and how widespread its gales get. Pass snow is uncertain, but big totals are not expected.",
+  "changes": "The 4:02 PM discussion warned that the Skokomish River could reach flood stage midweek and expected a brief break in the winds on Friday. The 8:09 PM update dropped the river flood mention and the Friday break, and added heavy rain over the Olympics and uncertainty about snow over the passes.",
+  "signature": "c471d5ef5629d2ca",
   "discussions": [
-    "AFDSEW_202611221823",
     "AFDSEW_202611230002",
     "AFDSEW_202611230409"
   ]
