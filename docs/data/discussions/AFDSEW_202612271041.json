@@ -1,0 +1,94 @@
+{
+  "id": "AFDSEW_202612271041",
+  "issued": "2026-12-27T10:41:00+00:00",
+  "headline": "Showers ease today; gusty winds and a cold front arrive Monday.",
+  "summary": "Forecasters see an active pattern. A large dip in the upper atmosphere over the Northeast Pacific keeps sending weather systems toward western Washington through midweek. That dip shifts inland south of the area late Friday, and a brief spell of drier air tries to build on Saturday, though forecasters expect it to be short-lived.\n\nShowers will taper today, giving the lowlands a break, while the mountains and Olympic Peninsula keep some light showers. Gusty east winds through the Cascade gaps begin tonight, and a cold front Monday brings lowland rain and light mountain snow. Another system arrives Tuesday with more gusts and snow for the passes. Coastal flooding continues around high tide, and temperatures stay seasonal, with highs mostly in the 40s and 50s.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers taper, giving the lowlands a break, while light showers linger in the mountains and on the Olympic Peninsula.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight into Monday",
+      "what": "Gusty east winds build through the Cascade gaps and foothills, then a cold front brings lowland rain and light mountain snow Monday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Another system brings more gusty winds in the gaps, lowland rain, and mountain snow, with coastal flooding continuing.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "Another round of showers moves through as the upper-level trough keeps the pattern wet.",
+      "source": "long_term"
+    },
+    {
+      "when": "Friday night into Saturday",
+      "what": "The trough moves inland south of the area, and a brief drier period on Saturday gives way to a possible wetter system.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the pattern stays active and wet through midweek, but they are less sure of details. Tuesday's gust chances are about even, and the Saturday drier spell is expected to be short-lived as guidance hints at another wetter system.",
+  "hazards": [
+    "Wind Advisory tonight through Monday morning for foothills and valleys in King, Pierce, and Snohomish counties, with gusts up to around 45 mph possible in the Cascade gaps.",
+    "Coastal flood advisories this morning for Seattle, Everett, Puget Sound and Hood Canal shorelines, with more coastal flooding expected Monday and Tuesday.",
+    "High Surf Warning on the Washington coast until 7 AM today, with more high surf possible later in the week.",
+    "Winter Weather Advisory for Cascade passes ends at 4 AM this morning as snow tapers.",
+    "Gale warnings over the coastal waters and the northern inland waters, including the Strait of Juan de Fuca and Admiralty Inlet, through Monday.",
+    "The Skokomish River is near minor flood stage and is expected to rise and fall with more rain this week."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the upper atmosphere where air pressure and temperatures are lower than around it. Troughs tend to bring unsettled, showery weather at the surface."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A rise in the upper atmosphere, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Cold front",
+      "definition": "The leading edge of a colder air mass pushing into warmer air. It often brings a band of rain and a shift in wind."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low spots and passes through the Cascade Mountains where strong east winds can funnel through and gust hard in nearby foothills and valleys."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The elevation above which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "High surf",
+      "definition": "Large, breaking ocean waves along the coast that can be dangerous to people near the shoreline."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The brief drier spell on Saturday is expected to be short-lived, with a wetter system likely to follow.",
+      "about": "Saturday",
+      "stance": "expected",
+      "quote": "expect this to be short- lived, as guidance hints at a wetter system to follow.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Tuesday's gusts near 45 mph in the Cascade gaps are roughly a coin flip.",
+      "about": "Tuesday",
+      "stance": "uncertain",
+      "quote": "latest probabilistic NBM guidance indicating roughly a 45-50% chance of gusts approaching 45 mph along the gaps in the Cascades.",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Large waves may bring another round of high surf to the coast on Tuesday.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "Another round of large waves may bring another round of high surf conditions to the coast.",
+      "source": "short_term",
+      "signer": "14"
+    }
+  ]
+}

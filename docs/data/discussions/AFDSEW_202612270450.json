@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612270450",
+  "issued": "2026-12-27T04:50:00+00:00",
+  "headline": "Windy foothills Sunday night, a cold front Monday, then more rain and cool weather midweek.",
+  "summary": "A large, cool upper-level trough sits over the eastern Pacific, with the jet stream staying well south of us. That keeps the weather systems weak and splitting apart as they arrive. A warm front and then a cold front cross the region through Monday, and more systems follow Tuesday and Wednesday nights. Late in the week the trough shifts east, leaving us on its northern edge, and a weak ridge of high pressure tries to build in by Saturday.\n\nTonight's showers and thunder are winding down. Sunday brings mostly cloudy skies, highs near 50, and rain mainly west of Puget Sound. Minor coastal flooding is possible at high tide. Sunday night, easterly winds funneled through the gaps in the Cascades will gust to 45 mph in the foothills. Monday's cold front brings rain west of the Sound and highs near 50, with light snow possible in the passes. More showers are possible Thursday and Friday, and Saturday may be drier.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers taper off and thunderstorms end a couple of hours after sunset.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A warm front brings cloudy skies, highs near 50, and rain mainly west of Puget Sound, with minor coastal flooding at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday night",
+      "what": "Strong easterly gap winds gust to 45 mph in the foothills.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cold front crosses, bringing rain west of the Sound and highs near 50, with a chance of minor coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night through Friday",
+      "what": "Two more weak systems may bring showers, and the weekend looks drier.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about this weekend's wind and coastal flooding setups, since they rest on pressure differences they can measure. They are less certain about the systems later in the week, because the models keep showing a series of weak, split systems whose timing and strength can shift.",
+  "hazards": [
+    "Winter weather advisory for the Cascade passes until 4 AM Sunday.",
+    "Wind advisory for the foothills and valleys from Sunday evening to Monday morning, with gusts to 45 mph.",
+    "Coastal flood advisories for Puget Sound, Seattle, Everett, Olympia, and surrounding shorelines Sunday morning.",
+    "High surf warning for the northern and Grays Harbor coasts until 7 AM Sunday.",
+    "Skokomish River expected to reach flood stage early Sunday, then slowly recede.",
+    "Gale warnings for most outer coastal waters from Sunday morning into Monday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds, where cooler air sits aloft and tends to make weather systems unsettled."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow current of wind high in the atmosphere that steers storm systems. When it sits to the south, storms tend to pass by weakly."
+    },
+    {
+      "term": "Pressure gradient",
+      "definition": "The difference in air pressure between two places. A bigger difference means stronger winds blowing between them."
+    },
+    {
+      "term": "Gap wind",
+      "definition": "Strong wind forced through a low spot or opening in mountains, such as the Cascade passes, that accelerates on the far side."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Strong easterly winds are expected to develop in the foothills Sunday night.",
+      "about": "Sunday night",
+      "stance": "expected",
+      "quote": "Another windy scenario for the foothills setting up Sunday night",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Minor coastal flooding is possible again during Monday's high tides.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "Another round of minor coastal flooding is possible near times of high tide.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Some showers may return late in the week in the cool, somewhat unstable air.",
+      "about": "Thursday through Friday",
+      "stance": "possible",
+      "quote": "Can't rule out showers in the cool and slightly unstable air mass over the area Thursday through Friday.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

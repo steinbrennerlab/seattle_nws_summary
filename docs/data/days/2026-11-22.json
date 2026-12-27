@@ -1,11 +1,10 @@
 {
   "date": "2026-11-22",
-  "headline": "Showers tonight, then a wet, windy week with coastal flooding Monday and heavy rain midweek.",
-  "summary": "An upper-level low, a cold low-pressure system high in the atmosphere, drifts offshore and merges into a broad Pacific dip in the winds on Monday, opening the door to a series of storms. Tonight brings light rain to the lowlands and snow showers to the mountains. Monday and Tuesday turn wetter and windier, with gusty southeast winds on the coast and possible coastal flooding at Monday morning's high tide in Grays Harbor County. Wednesday into Thursday looks wettest, with heavy rain over the Olympics. Highs stay near 50, and winds and high surf persist into the weekend. Forecasters are confident in a wet, windy week but unsure how strong the midweek low will be or how widespread its gales will get.",
-  "changes": "The main coastal flooding concern moved from midweek to Monday morning's high tide, and a coastal flood warning was issued for the Grays Harbor coast by the afternoon. Wind products for the outer coast were also upgraded from watches to warnings for Monday into Tuesday.",
-  "signature": "516fc1002e99ae0d",
+  "headline": "Wet, windy week ahead with a stormy Wednesday-Thursday and coastal flooding risk.",
+  "summary": "A cold upper-level low, a spinning low-pressure system aloft, sits offshore. On Monday it gets absorbed into a broad trough over the northeast Pacific, opening the door to a series of storms through late week. Tonight brings light rain to the lowlands and snow showers to the mountains. Monday and Tuesday turn wetter and windier, with gusty southeast winds on the coast and possible coastal flooding at Monday morning's high tide. Wednesday into Thursday looks wettest, with heavy rain over the Olympics. Highs stay near 50, and winds and high surf continue into the weekend. Forecasters are confident in a wet, windy week but unsure how strong the midweek low will be, since its path matters.",
+  "changes": "The 8 PM discussion now expects winds and high surf to persist into the weekend, replacing the earlier forecast of a brief Friday break, and it drops the Skokomish River flood concern. The Monday coastal flood risk for Grays Harbor was raised to a warning.",
+  "signature": "ae3b80b14215f969",
   "discussions": [
-    "AFDSEW_202611221102",
     "AFDSEW_202611221823",
     "AFDSEW_202611230002",
     "AFDSEW_202611230409"

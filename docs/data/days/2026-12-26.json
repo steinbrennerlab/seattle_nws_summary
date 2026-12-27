@@ -1,12 +1,13 @@
 {
   "date": "2026-12-26",
-  "headline": "Showers ease tonight, then windy, wet weather Sunday and Monday before a drier spell.",
-  "summary": "A large, cool dip in the high-altitude winds (an upper-level trough) sits offshore, with the jet stream running well south of Washington. That keeps weak weather systems coming in from the Pacific. Showers ease tonight, then Sunday is damp, with highs in the 40s and 50s. The most noticeable event is gusty east-southeast winds in the foothills from Sunday evening into Monday morning. Monday's cold front brings rain west of Puget Sound and possibly light snow in the passes, along with minor coastal flooding at high tides and gales on the water. More weak fronts follow Monday night through midweek. Late in the week the trough moves inland, and a weak ridge of high pressure may bring a drier spell Saturday. Thursday and Friday showers are less certain.",
-  "changes": "Sunday shifted from the morning's mostly dry, mild outlook to a damp day, with gusty winds returning Sunday evening into Monday. The later outlook now points to a drier spell late in the week, though forecasters are less sure about the details.",
-  "signature": "acd4194aadbc636e",
+  "headline": "Gusty winds Sunday night, a cold front Monday, then rain and cool weather midweek.",
+  "summary": "A large, cool dip in the high-altitude winds sits over the eastern Pacific, and the jet stream, the fast current that steers storms, runs well south of Washington. That keeps weather systems weak and breaking apart as they arrive. Tonight's showers and thunder are fading. Sunday is mostly cloudy with highs near 50 and rain mainly west of Puget Sound, and minor coastal flooding is possible at high tide. Sunday night, easterly winds squeezing through gaps in the Cascades will gust to around 45 mph in the foothills. A cold front crosses Monday, bringing rain west of the Sound and possible light snow in the passes. More showers are possible Thursday and Friday, and Saturday may turn drier. Later systems are less certain.",
+  "changes": "The morning's High Wind Warning and widespread coastal flood warnings for today were replaced by a milder wind advisory for Sunday night and minor coastal flood advisories. The later-week outlook also softened, from a steady, active pattern to a series of weak, split systems with less certain timing.",
+  "signature": "28018fa6eef47e67",
   "discussions": [
     "AFDSEW_202612261041",
     "AFDSEW_202612261636",
-    "AFDSEW_202612262242"
+    "AFDSEW_202612262242",
+    "AFDSEW_202612270450"
   ]
 }
