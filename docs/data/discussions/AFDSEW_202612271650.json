@@ -1,0 +1,66 @@
+{
+  "id": "AFDSEW_202612271650",
+  "issued": "2026-12-27T16:50:00+00:00",
+  "headline": "Showers ease today, then a cold front brings wind, rain, and coastal flooding Monday.",
+  "summary": "A large upper-level trough, a dip in the upper atmosphere, sits over the northeast Pacific and keeps sending weather systems toward western Washington. Today's showers are tapering off as a warm front passes, leaving the lowlands with a break and the mountains and Olympic Peninsula with light showers. Forecasters expect the trough to shift inland to the south late in the week, with a brief drier spell Saturday before a wetter system.\n\nFor most people, today is mostly cloudy with highs in the upper 40s to low 50s. East winds funneling through the Cascade gaps tonight into Monday could gust to 45 mph in the foothills. A cold front brings another round of lowland rain and mountain snow Monday, with coastal flooding along the shorelines. More systems arrive Tuesday and again midweek, with more gusty winds possible in the foothills.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Showers taper off across the lowlands, with light showers lingering in the mountains and on the Olympic Peninsula.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "East winds pick up through the Cascade gaps and foothills, with gusts up to 45 mph possible.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cold front brings lowland rain and light mountain snow, with the heaviest rain on the coast and Olympic Peninsula.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Another system brings gusty east winds to the foothills, lowland rain, and more mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night into Thursday",
+      "what": "Another round of showers moves in as the upper-level trough keeps spinning systems toward the region.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today and Monday, since the systems are already well defined. Confidence drops for Tuesday and later, where wind strength and snow amounts depend on details that could still shift, and the Saturday drier spell is short-lived because guidance points to a wetter system after it.",
+  "hazards": [
+    "Wind Advisory for the San Juan Islands through 4 PM Monday, with gusts to 45 mph",
+    "Wind Advisory for foothills and valleys in King, Pierce, and Snohomish counties from 7 PM tonight to 10 AM Monday",
+    "Coastal flood advisories for Puget Sound, Hood Canal, and northwest Washington shorelines, with flooding possible near high tide",
+    "High Surf Warning for the northern and Grays Harbor coasts until 11 AM today",
+    "Gale Warnings for coastal and inland waters through Monday",
+    "Small Craft Advisories for the Strait of Juan de Fuca and coastal waters through Monday",
+    "Skokomish River near minor flood stage, expected to rise again with more rain this week"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the upper atmosphere where air pressure is lower than normal. These dips steer storm systems at the surface, often bringing unsettled weather."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low passes and river valleys through the Cascade Mountains. When air pressure is higher east of the mountains, air rushes west through these gaps and can produce strong winds."
+    },
+    {
+      "term": "Warm front and cold front",
+      "definition": "A warm front is the leading edge of warmer air that pushes into colder air, usually bringing steady rain. A cold front is the leading edge of colder air that pushes under warmer air, often bringing a short burst of heavier rain and wind."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls. Above that height, precipitation falls as rain."
+    },
+    {
+      "term": "Gale Warning",
+      "definition": "A marine alert for sustained winds of about 35 to 47 knots, or gusts that are expected to reach gale force."
+    }
+  ],
+  "calls": []
+}
