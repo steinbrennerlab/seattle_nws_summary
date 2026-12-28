@@ -1,12 +1,13 @@
 {
   "date": "2026-12-27",
-  "headline": "Wind, rain, and coastal flooding expected through Tuesday, with a stronger front by the weekend.",
-  "summary": "A deep low-pressure system offshore is moving north toward British Columbia, while high pressure to the east pushes winds through the gaps in the Cascades. A cold front brings lowland rain Monday, and a second, deeper storm follows Tuesday. Weaker disturbances come midweek under a broad dip in the upper atmosphere over the West, which moves inland late in the week. The main concern is wind: gusty east winds in the foothills tonight and strong winds in the San Juans. Mountain snow and coastal flooding are expected Monday and Tuesday, though heavier snow now looks unlikely. Lowland temperatures should stay near average through midweek. Forecasters are most confident through Tuesday, and the weekend brings a stronger front and more active weather.",
-  "changes": "The afternoon update put wind, rain, and coastal flooding at the center of the forecast and dropped the earlier mention of a drier Saturday, now describing only a stronger front by the weekend. It also said heavier mountain snow now looks unlikely, with only light snow expected in the mountains.",
-  "signature": "92af41ff1be8dc56",
+  "headline": "Gusty east winds tonight, then a weak front and wet weather Monday.",
+  "summary": "A deep storm offshore is moving north toward British Columbia, while high pressure east of the Cascades squeezes strong east winds through the mountain gaps tonight. Foothill gusts could be strongest near sunrise Monday. A weaker front Monday brings mostly light rain, and passes such as Snoqualmie may get enough cold air for some snow. Tuesday adds more wet weather, high tides with minor coastal flooding, and high surf on the coast. Lowland temperatures should stay near average through the week. Forecasters are fairly sure of tonight and Monday, but they are less specific about later in the week, when a stronger system is possible by the weekend.",
+  "changes": "The 2:09 PM discussion expected Monday's front to bring rain and a few inches of snow to the mountains, but the 8:51 PM discussion now expects a weaker front with mostly light rain and only some snow at passes. Tuesday's system was also downgraded from a deeper low to a weaker front, though it still brings wet weather and coastal impacts.",
+  "signature": "af62d10247e61c93",
   "discussions": [
     "AFDSEW_202612271041",
     "AFDSEW_202612271650",
-    "AFDSEW_202612272209"
+    "AFDSEW_202612272209",
+    "AFDSEW_202612280451"
   ]
 }

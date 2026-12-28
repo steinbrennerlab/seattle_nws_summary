@@ -1,11 +1,10 @@
 {
   "date": "2026-11-23",
-  "headline": "Stormy week of wind, rain, and coastal flooding; a weekend break is uncertain.",
-  "summary": "A slow-moving low-pressure system offshore is steering a series of Pacific storm fronts into western Washington, and the pattern stays active. Southeast winds ahead of each front bring repeated rounds of rain to the lowlands and snow to the higher passes. The strongest wind and surf are on the coast and islands, and coastal flooding from high tides and surf peaks Tuesday, with concern continuing through Thursday. Another widespread rain system arrives Wednesday night into Thursday, and rivers will rise, with the Skokomish likely reaching flood stage midweek. Temperatures run above average, with highs in the 50s. Later, a ridge of high pressure aloft may bring a brief weekend break, but its strength and position are uncertain.",
-  "changes": "Coastal flooding now peaks Tuesday rather than Wednesday, and coastal flood watches cover Seattle and the Puget Sound lowlands from Tuesday night through Thursday. The possible break has moved from Friday to the weekend, and forecasters remain unsure about it.",
-  "signature": "245d486dda72a356",
+  "headline": "Stormy week of wind, rain, and coastal flooding, with a possible weekend break.",
+  "summary": "A string of Pacific storm systems keeps western Washington wet and breezy through Thursday, with one front after another moving inland from the ocean. Gusty southeast winds are strongest on the coast and the San Juans. The bigger worry is water: high tides and surf will bring coastal flooding, peaking Tuesday, and the Skokomish River may reach flood stage midweek. Temperatures run above average, with highs in the 50s, and snow stays mostly at higher Cascade passes. For the weekend, a ridge of high pressure aloft may build in and bring a brief break, but its strength and exact position remain uncertain.",
+  "changes": "Since the afternoon discussion, forecasters say the Skokomish could reach moderate flood stage, and flood watches now cover the Olympia area and southern Puget Sound from Wednesday through Sunday. The discussion also added another round of widespread rain for Wednesday night into Thursday.",
+  "signature": "a442be801a7f774e",
   "discussions": [
-    "AFDSEW_202611231101",
     "AFDSEW_202611231706",
     "AFDSEW_202611232221",
     "AFDSEW_202611240431"

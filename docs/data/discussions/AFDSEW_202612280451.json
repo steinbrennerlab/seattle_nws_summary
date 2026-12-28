@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202612280451",
+  "issued": "2026-12-28T04:51:00+00:00",
+  "headline": "Gusty east winds in foothills tonight, then a weak front and wet weather Monday.",
+  "summary": "A deep storm offshore is moving north, while high pressure sits east of the Cascades. That squeeze drives strong east winds through the mountain gaps tonight. Weaker fronts follow, one Monday night and another Tuesday night, with a stronger system over the weekend.\n\nFoothill gusts could reach about 45 mph, peaking near sunrise Monday. Monday's front will mostly bring light rain, though passes like Snoqualmie may stay cold enough for a few inches of snow. Tuesday adds more wet weather, plus high tides, minor coastal flooding, and high surf on the coast. Lowland temperatures should stay near average through the week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Strong east winds gust toward 45 mph in the foothills, peaking around sunrise Monday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cold front brings rain to the coast and a chance of light rain inland, with a few inches of snow possible in the passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "Another deeper storm brings more wet weather and elevated winds along the coast and north interior.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday into Thursday",
+      "what": "A chance of thunderstorms on the coast, with lower snow levels and no single period of heavy mountain snow.",
+      "source": "long_term"
+    },
+    {
+      "when": "Over the weekend",
+      "what": "The trough moves inland and a stronger front arrives Saturday night or Sunday, keeping the pattern active.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure of tonight's winds and Monday's front, which are on track, but expect the front to weaken and give light precipitation; details later in the week are less specific.",
+  "hazards": [
+    "Wind Advisory for the foothills of King, Pierce, and Snohomish counties until 10 AM Monday, with gusts up to 45 mph.",
+    "Wind Advisory for San Juan County until 4 PM Monday.",
+    "Coastal Flood Advisory from 7 to 11 AM Monday for Seattle, Everett, Tacoma-area lowlands, Kitsap, Island, and other Puget Sound shorelines.",
+    "High Surf Advisory from 1 AM to 1 PM Monday for the northern Washington coast and Grays Harbor coast.",
+    "Gale and small craft advisories for coastal and Strait of Juan de Fuca waters through Tuesday."
+  ],
+  "glossary": [
+    {
+      "term": "Pressure gradient",
+      "definition": "The change in air pressure over a distance. A tighter gradient means stronger winds blowing from high pressure toward low pressure."
+    },
+    {
+      "term": "East gap winds",
+      "definition": "Strong easterly winds that funnel through low gaps in the Cascade Mountains and spill into the foothills west of the range."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that brings cooler, unsettled weather to the region below it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "Unusually high tides caused by the alignment of the sun and moon, which raise the risk of coastal flooding when combined with storm winds."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Monday front will weaken as it moves inland, keeping precipitation light.",
+      "about": "Monday night",
+      "stance": "expected",
+      "quote": "with the front weakening as it moves inland precipitation amounts will be on the light side",
+      "source": "short_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Heavy mountain snow totals above about 4 to 6 inches look unlikely from Tuesday's system.",
+      "about": "Tuesday",
+      "stance": "doubtful",
+      "quote": "the probability of heavier amounts (more than 4 or 6 inches) looks low",
+      "source": "short_term",
+      "signer": "33"
+    },
+    {
+      "claim": "Thunderstorms are possible along the coast on Wednesday.",
+      "about": "Wednesday",
+      "stance": "possible",
+      "quote": "There is a chance of thunderstorms along the coast on Wednesday",
+      "source": "long_term",
+      "signer": "33"
+    }
+  ],
+  "_note": ""
+}

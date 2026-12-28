@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-20",
-  "end": "2026-12-26",
-  "headline": "A cold snap gave way to a stormy Christmas week, with wind and coastal flooding Saturday.",
-  "summary": "Forecasters began the week expecting a cold, showery spell to end, a brief dry break Tuesday, and then a string of Pacific storms from Wednesday on. That basic pattern held all week: a large dip in the upper-level winds over the northeast Pacific kept lining up storms toward Washington. The first big one, a strong cold front, was expected Wednesday night into Thursday with rain, heavy mountain snow, gusty winds and rising rivers. Forecasters were consistently unsure about the weekend, because computer models disagreed.\n\nThe weekend storm came into focus as the week went on. By Thursday a deep low far offshore was expected to pass north of the region on Saturday. Concern shifted toward strong east winds in the Cascade foothills and, by Friday, toward possibly record coastal flooding at high tides. Forecasters stayed less sure about exactly how strong the winds would be and how fast the front would move. Saturday's discussion expects winds to ease in the afternoon, a calmer, drier Sunday with highs near 50, then more rain and mountain snow Monday. They expect a wet pattern to continue next week, though the later systems may weaken and turn showery.",
+  "start": "2026-12-22",
+  "end": "2026-12-28",
+  "headline": "A stormy Christmas week peaked Saturday, then settled into weaker, wetter systems with a brief dry break",
+  "summary": "At the start of the week, forecasters expected a brief dry break under a ridge of high pressure, then a strong Pacific storm Wednesday night into Thursday. That storm meant heavy mountain snow, gusty coastal winds, and a risk of river flooding. Forecasts for it strengthened, with wind gusts raised and the Bogachiel River added to flood concerns. By Thursday and Friday, attention shifted to a deep low passing offshore on Saturday. Forecasters expected strong east winds in the foothills and possibly record coastal flooding. Their uncertainty centered on exactly how strong the winds would get and whether the front would slow down.\n\nBy Saturday the pattern looked weaker than expected. A big cool dip in the upper atmosphere sat over the Pacific, with the jet stream running well south of Washington. That left incoming systems weak and falling apart, so the earlier warnings were scaled back to advisories. Sunday's outlook for Monday's front and Tuesday's system was also trimmed. Forecasters now expect a wet, breezy week with temperatures near average and gusty east winds through the Cascade gaps. A brief dry break is possible Saturday under a ridge, followed by a wetter system Sunday. The timing and strength of Tuesday's winds and the Sunday system are still uncertain.",
   "turning_points": [
     {
-      "date": "Mon Dec 21",
-      "what": "Forecasters moved from a simple storm-return outlook to flagging a stronger Wednesday storm, coastal flooding concerns and an unclear weekend."
-    },
-    {
       "date": "Wed Dec 23",
-      "what": "Wind forecasts rose to gusts of 50 to 60 mph, a High Wind Warning replaced the advisory, and river flooding and Saturday foothill winds became new worries."
-    },
-    {
-      "date": "Thu Dec 24",
-      "what": "Attention shifted to a deep offshore low for Saturday, with the foothill wind threat narrowed to central King County and put at about even odds."
+      "what": "Wind forecasts for the Thursday storm were raised to gusts of 50 to 60 mph, with a High Wind Warning for the coast and north Sound. Flood concerns grew, and Saturday's foothill winds became a new worry."
     },
     {
       "date": "Fri Dec 25",
-      "what": "The Saturday storm became a major coastal flooding threat, possibly with record water levels, while foothill east winds were forecast to start overnight."
+      "what": "Saturday's storm became the main concern, with strong east foothill winds and possible record coastal flooding. Forecasters also noted the front might slow down."
+    },
+    {
+      "date": "Sat Dec 26",
+      "what": "The big wind and flood warnings were downgraded to a milder wind advisory and minor flood advisories. The rest of the week looked like a series of weak, splitting systems rather than a steady active pattern."
+    },
+    {
+      "date": "Sun Dec 27",
+      "what": "Monday's front was downgraded to mostly light rain, with less mountain snow. Tuesday's system was also weakened from a deeper low to a weaker front."
     }
   ],
-  "signature": "ab6c930ce54439a7",
-  "written": "2026-12-26"
+  "signature": "18224e89268227ce",
+  "written": "2026-12-28"
 }
