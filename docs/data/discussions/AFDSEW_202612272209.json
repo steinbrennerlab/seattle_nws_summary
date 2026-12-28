@@ -1,0 +1,66 @@
+{
+  "id": "AFDSEW_202612272209",
+  "issued": "2026-12-27T22:09:00+00:00",
+  "headline": "Gusty winds, wet weather, and coastal flooding through Tuesday.",
+  "summary": "A deep low-pressure system offshore is moving north toward British Columbia, while high pressure to the east squeezes winds through the Cascade gaps. A cold front arrives Monday, a second, deeper low follows Tuesday, and weaker disturbances come midweek under a broad upper-level trough over the West. That trough moves inland late this week, with stronger fronts due by the weekend.\n\nThe main concern is wind: gusty east winds in the foothills tonight and strong winds in the San Juans. Monday brings rain to the lowlands and a few inches of snow to the mountains, with coastal flooding and high surf expected Monday and Tuesday. Heavier mountain snow looks unlikely, and lowland temperatures should stay near average through midweek. Expect a wet, breezy few days, with more active weather returning by the weekend.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Gusty east winds blow through the eastside foothills, with gusts near 45 mph.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A cold front brings rain inland, snow in the higher passes, coastal flooding, and high surf on the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A deeper low brings more rain and elevated winds on the coast and north interior, with a few more inches of mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Weaker disturbances pass through western Washington, with a chance of coastal thunderstorms and near-average lowland temperatures.",
+      "source": "long_term"
+    },
+    {
+      "when": "Over the weekend",
+      "what": "A stronger front moves in Saturday night or Sunday, keeping the pattern active.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most confident about wind, rain, and coastal flooding through Tuesday, and they expect only light mountain snow. Their view of the later part of the week and the weekend is less detailed, with the weekend described only as a stronger front arriving.",
+  "hazards": [
+    "Wind Advisory for the eastside foothills and valleys from this evening until 10 AM Monday",
+    "Wind Advisory for San Juan County until 4 PM Monday",
+    "Coastal Flood Advisory for Puget Sound lowlands and islands, 7 to 11 AM Monday",
+    "Coastal Flood Advisory for the Grays Harbor coast until 5 PM today",
+    "High Surf Advisory for the northern and Grays Harbor coasts, 1 AM to 1 PM Monday",
+    "Small Craft Advisories and gale warnings for many coastal and Strait of Juan de Fuca waters through Monday and Tuesday",
+    "Skokomish River remaining in Action Stage, though slowly receding"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the upper atmosphere where the air pattern bends southward. Troughs often bring unsettled weather at the surface."
+    },
+    {
+      "term": "East gap winds",
+      "definition": "Strong east winds that squeeze through low spots in the Cascade Mountains when high pressure sits to the east. They are most noticeable in the foothills."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow is falling. Above it, precipitation falls as rain."
+    },
+    {
+      "term": "High astronomical tides",
+      "definition": "Unusually high tides caused by the alignment of the sun and moon. They can make coastal flooding worse when storms add to them."
+    },
+    {
+      "term": "Action Stage",
+      "definition": "A river level set by the National Weather Service below flood stage. At this level, officials begin monitoring the river and preparing for possible flooding."
+    }
+  ],
+  "calls": []
+}

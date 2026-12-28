@@ -1,11 +1,12 @@
 {
   "date": "2026-12-27",
-  "headline": "Showers ease today, then a cold front brings wind, rain, and coastal flooding Monday.",
-  "summary": "A large dip in the upper atmosphere over the northeast Pacific keeps sending weather systems toward western Washington. It shifts inland to the south late in the week, bringing a brief drier spell Saturday that forecasters expect to be short-lived. Today is mostly cloudy with highs in the upper 40s to low 50s; showers ease in the lowlands but linger in the mountains and on the Olympic Peninsula. East winds funneling through mountain gaps tonight into Monday could gust to 45 mph in the foothills. A cold front Monday brings lowland rain, mountain snow, and coastal flooding. More systems arrive Tuesday and midweek with gusty winds possible. Forecasters are fairly confident through Monday but less sure about Tuesday and later, when wind strength and snow amounts could shift.",
-  "changes": "The 8:50 AM discussion added a Wind Advisory for the San Juan Islands and set the foothill wind advisory timing to 7 PM tonight through 10 AM Monday. It also said confidence drops for Tuesday and later, where wind and snow details could still shift.",
-  "signature": "56cd6016debd0785",
+  "headline": "Wind, rain, and coastal flooding expected through Tuesday, with a stronger front by the weekend.",
+  "summary": "A deep low-pressure system offshore is moving north toward British Columbia, while high pressure to the east pushes winds through the gaps in the Cascades. A cold front brings lowland rain Monday, and a second, deeper storm follows Tuesday. Weaker disturbances come midweek under a broad dip in the upper atmosphere over the West, which moves inland late in the week. The main concern is wind: gusty east winds in the foothills tonight and strong winds in the San Juans. Mountain snow and coastal flooding are expected Monday and Tuesday, though heavier snow now looks unlikely. Lowland temperatures should stay near average through midweek. Forecasters are most confident through Tuesday, and the weekend brings a stronger front and more active weather.",
+  "changes": "The afternoon update put wind, rain, and coastal flooding at the center of the forecast and dropped the earlier mention of a drier Saturday, now describing only a stronger front by the weekend. It also said heavier mountain snow now looks unlikely, with only light snow expected in the mountains.",
+  "signature": "92af41ff1be8dc56",
   "discussions": [
     "AFDSEW_202612271041",
-    "AFDSEW_202612271650"
+    "AFDSEW_202612271650",
+    "AFDSEW_202612272209"
   ]
 }
