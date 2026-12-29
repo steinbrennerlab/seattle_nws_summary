@@ -1,0 +1,65 @@
+{
+  "id": "AFDSEW_202612292249",
+  "issued": "2026-12-29T22:49:00+00:00",
+  "headline": "Active wet, windy stretch continues through Thursday, brief break Friday–Saturday, then more Sunday.",
+  "summary": "A broad dip in the jet stream, called an upper-level trough, sits over the northeast Pacific and keeps sending wet weather toward Washington. The main feature this week is a compact low pressure system that is expected to move north along the coast on Wednesday, though its exact path is still uncertain. The trough moves inland Friday night into Saturday, bringing a brief dry spell, and another wetter system arrives Sunday. The pattern stays active into early next week.\n\nFor most people, that means rain in the lowlands, snow in the mountains, and gusty winds through Thursday. Wednesday is the main concern, with gusts that could reach 45 to 55 mph on the coast and some foothills, plus minor coastal flooding at high tides Wednesday and Thursday. Snow could build in the Olympics, and heavy showers could bring snow down to very low elevations near Lake Crescent. Friday and Saturday look quieter, but coastal flood risk returns early next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Gusty winds ease in some areas as rain thickens, and gale and storm warnings stay up over coastal waters.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A compact low moves north along the coast, bringing the strongest winds of the week and high-tide coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Showers linger, any snow that falls melts quickly, and minor coastal flooding is still possible at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday night into Saturday",
+      "what": "The trough moves inland with light lowland rain and mountain snow showers, followed by a brief dry break Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into next week",
+      "what": "A wetter system arrives Sunday, and the active pattern and coastal flood risk return early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the broad pattern but uncertain about Wednesday's low, because a small change in its track would shift where the strongest winds and heavy showers land, and the outlook for Sunday and next week is less detailed.",
+  "hazards": [
+    "Wind advisories tonight for parts of the Puget Sound foothills, San Juan and Island counties, and the outer coast, with another wind advisory on the coast Wednesday.",
+    "Coastal flood advisories Wednesday morning for many Puget Sound and coastal lowland areas.",
+    "Winter weather advisory from Wednesday evening to Thursday morning for the Lake Crescent area and US 101 in the Olympics.",
+    "Flood watch through late Wednesday for the Olympic foothills, Chehalis River valley, southern Puget Sound, and parts of the coast.",
+    "Flood watch for the Skokomish River in Mason County, which is near action stage and could reach minor flood stage with a little more rain.",
+    "Gale and storm warnings tonight for coastal and inland waters, a storm watch for coastal waters Wednesday, and small craft advisories for several waters."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds, usually in the jet stream, that tends to bring unsettled weather to the surface below."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A weather front that forms when a cold front catches up to a warm front, often producing steady rain and clouds."
+    },
+    {
+      "term": "Transient ridge",
+      "definition": "A short-lived area of high pressure aloft that brings a brief period of drier weather before the next system arrives."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which snow is falling, which can drop quickly during heavy precipitation."
+    },
+    {
+      "term": "Convective",
+      "definition": "Describes showers that form from rising air, often bursty and heavier than steady rain, and sometimes with thunder."
+    }
+  ],
+  "calls": []
+}

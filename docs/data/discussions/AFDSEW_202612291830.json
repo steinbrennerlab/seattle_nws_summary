@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202612291830",
+  "issued": "2026-12-29T18:30:00+00:00",
+  "headline": "Another wet, windy round today, then more rain Wednesday; a brief dry break Saturday.",
+  "summary": "A broad upper-level trough, a dip in the jet stream over the northeast Pacific, is steering a series of weather systems into western Washington. One system moves through today, another arrives Wednesday, and a weaker disturbance follows Thursday. The trough is expected to move inland Friday into Saturday, bringing a brief dry break under a short-lived ridge of high pressure. A wetter system is expected Sunday, and the pattern stays active into early next week.\n\nToday's system brings gusty southeast winds, rain spreading inland, mountain snow, and coastal flooding around high tide, with the strongest winds on the coast and the San Juan Islands. Wednesday brings more lowland rain and mountain snow, plus a chance of thunderstorms on the coast. Temperatures stay near average, with highs in the 40s to low 50s.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Rain spreads inland with gusty southeast winds, mountain snow, and coastal flooding around high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Another system brings lowland rain, mountain snow, and a chance of coastal thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A weaker disturbance brings showers mainly to the coast and Olympic Peninsula, with more clouds inland.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A short-lived ridge of high pressure brings a brief dry break.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A wetter system moves into the region and the active pattern continues into early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about today and Wednesday, since those systems are already well defined, but the Saturday break and the Sunday system are described with \"looks to\" language, which signals less certainty about timing and strength. The river flood risk on the Skokomish also depends on how much more rain falls, so it can shift quickly.",
+  "hazards": [
+    "Coastal flood warnings for much of the western Washington shoreline, including Seattle, Puget Sound, and Hood Canal, through midday or early afternoon today.",
+    "Wind advisories for San Juan and Island counties, the King and Pierce County foothills, and the Grays Harbor and northern Washington coasts, lasting until this evening.",
+    "Flood watch for Mason County and the Olympic Peninsula, Olympia area, and Chehalis valley through late Wednesday night.",
+    "Coastal flood advisories for Port Townsend, the eastern Strait of Juan de Fuca, and the northern and Grays Harbor coasts, with one for early Wednesday.",
+    "Gale and storm warnings for coastal and inland waters, plus small craft advisories for Puget Sound, through this evening."
+  ],
+  "glossary": [
+    {
+      "term": "upper-level trough",
+      "definition": "A dip in the high-altitude winds (the jet stream) that tends to bring unsettled, stormy weather at the surface beneath it."
+    },
+    {
+      "term": "transient ridge",
+      "definition": "A short-lived area of high pressure aloft that brings a brief period of calmer, drier weather before the pattern changes again."
+    },
+    {
+      "term": "snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "surge",
+      "definition": "Water pushed toward the shore by low air pressure and strong winds, which raises sea levels above the normal tide."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding should ease gradually as the weekend approaches.",
+      "about": "heading into the weekend",
+      "stance": "expected",
+      "quote": "coastal flooding impacts will gradually decrease heading into the weekend.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The highest Olympic peaks could pick up more than a foot of snow on Wednesday.",
+      "about": "Wednesday",
+      "stance": "possible",
+      "quote": "the higher peaks having roughly a 65-85% chance of seeing accumulations greater than 12 inches.",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The Sunday system could be wetter than the weekend's earlier disturbances, ending the Saturday dry spell.",
+      "about": "Sunday",
+      "stance": "possible",
+      "quote": "before a wetter system looks to move into the region on Sunday.",
+      "source": "long_term",
+      "signer": "14"
+    }
+  ]
+}

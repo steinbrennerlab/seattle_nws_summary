@@ -1,10 +1,12 @@
 {
   "date": "2026-12-29",
-  "headline": "Wet, windy system today, then more rain and mountain snow through Thursday.",
-  "summary": "A large dip in the high-altitude winds over the Pacific is steering a series of weather systems across western Washington. The pattern keeps them coming through Thursday, and the trough moves inland Friday night into Saturday. Today brings gusty southeast winds, strongest on the coast and islands, with rain spreading inland this afternoon and snow in the mountains. Coastal flooding is likely around the morning high tide. Winds ease tonight. Wednesday brings more rain, mountain snow, and a chance of thunderstorms on the coast. Thursday is quieter, with showers mostly along the coast. Highs stay in the 40s and 50s. Saturday may bring a dry break, and another system looks to arrive Sunday, with an active pattern into early next week.",
-  "changes": "",
-  "signature": "3d3ed0578e81ccb9",
+  "headline": "Wet, windy stretch through Thursday, with Wednesday's low the main concern; drier Friday-Saturday.",
+  "summary": "A broad dip in the jet stream over the northeast Pacific keeps steering wet weather into western Washington. Rain in the lowlands and snow in the mountains continue, with gusty winds through Thursday. The main concern is Wednesday, when a compact low pressure system is expected to move north along the coast, though its exact track is still uncertain; a small shift could change where the strongest winds and heaviest showers land. Gusts could reach 45 to 55 mph on the coast and some foothills, and minor coastal flooding is possible at Wednesday and Thursday high tides. Snow may build in the Olympics, and heavy showers could bring snow down near Lake Crescent. Friday and Saturday look quieter, then a wetter system arrives Sunday, and the pattern stays active into early next week.",
+  "changes": "The afternoon update put more focus on a compact low on Wednesday whose track is uncertain, with stronger gusts expected. It also added a winter weather advisory for the Lake Crescent area and a flood watch for the Skokomish River.",
+  "signature": "00c8f55f2079f2a0",
   "discussions": [
-    "AFDSEW_202612291100"
+    "AFDSEW_202612291100",
+    "AFDSEW_202612291830",
+    "AFDSEW_202612292249"
   ]
 }

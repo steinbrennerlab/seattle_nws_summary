@@ -1,0 +1,221 @@
+FXUS66 KSEW 292249
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+249 PM PST Tue Dec 29 2026
+
+.SYNOPSIS...
+An active weather pattern will continue to result in lowland rain, 
+mountain snow, coastal flooding, and gusty winds through Thursday. 
+A brief break is expected Friday and Saturday before the active 
+pattern returns Sunday in to next week, bringing more of the
+same. 
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH THURSDAY/...
+The evolution over the next 36-48 hours will be very interesting
+to watch. 
+
+For the rest of today: The wind threat for the Cascade 
+foothills has decreased compared to previous guidance. There 
+remains a very high chance of gusts over 35 mph but the 
+potential for gusts at or above 45 mph has fallen and now 
+appears isolated mainly to the immediate foothill areas such at 
+North Bend, Eatonville, and Enumclaw. For today, the coastal 
+flood threat has ended.
+
+Beyond for Wednesday and Thursday, here is what we're 
+tracking...
+
+Wind: A compact but potentially vigorous low pressure system
+will move north along the WA coast mid-day Wednesday through
+Wednesday evening. There is still considerable uncertainty in
+the exact track/timing of the low's progression which will
+ultimately determine the placement/timing of the surface winds.
+High-res guidance ranges from fairly nominal gusts in the 30-40
+mph range all the way to 60-70+ mph with most guidance
+suggesting gusts into the 45-55 mph range. With high-resolution
+guidance putting the potential of 60+ mph gusts at only 10-15%,
+we have issued a Wind Advisory for the immediate WA coast 
+areas.
+
+Coastal Flooding: Minor coastal flooding will remain possible
+during high tides both Wednesday and Thursday. Peak tides on
+Wednesday will lower slightly each day. 
+
+Snow: With the low making a closer approach to the coast,
+increased snowfall is expected across the Olympics, most likely
+in the 6-9 inch range at Hurricane Ridge. However, as
+precipitation becomes more showery/convective in nature
+Wednesday evening through Thursday morning, intermittent heavy
+precipitation could temporarily drive snow levels down to 
+500-1000 feet or even slightly lower across the Olympic
+Peninsula and southwest Washington. At this time, the
+probability of accumulating snow in this elevation range appears
+highest near Lake Crescent where a Winter Weather Advisory has 
+been issued. However isolated impacts cannot be ruled out in 
+areas such as the Willapa Hills, Black Hills, and elevated areas
+along the Hood Canal (e.g. Lake Cushman). Any snow accumulation
+is likely to melt quickly Thursday. 
+
+&&
+
+.LONG TERM /THURSDAY NIGHT THROUGH TUESDAY/...
+The broad upper level trough situated over the NE Pacific will
+finally push inland Friday night into Saturday. Outside of some
+light lowland rain and mountain snow showers, no significant 
+weather impacts are expected across western Washington as this 
+system moves inland. A brief transient ridge then looks to move
+overhead on Saturday for a quick dry break in the weather, before
+a wetter system looks to move into the region on Sunday. The 
+pattern looks to stay active heading into early next week. The
+coastal flood risk will reach a relative minimum Friday-Sunday.
+However, a return to more active weather and elevated tides will
+bring a return to the coastal flood risk early next week.
+
+&&
+
+.AVIATION...
+South to southwest flow aloft will increase across the area this 
+evening as an occluded front drags onshore. VFR ceilings will 
+gradually deteriorate to MVFR this evening in increasing rain. 
+MVFR ceilings in areas of light rain from this evening into the 
+overnight hours will lift back to VFR for much of Western Washington 
+by 15Z. Areas of MVFR in rain will redevelop along the coast toward 
+00Z Thursday as the next system approaches the area. 
+
+Gusty easterly surface winds near gaps in terrain and along the 
+coast will ease overnight. Gusty easterly surface winds will 
+increase once again along the coast after 15Z Wednesday with gusts 
+of 30 to 40 knots expected Wednesday afternoon.
+
+KSEA...VFR ceilings in light rain will gradually lower to MVFR after 
+03Z tonight. Precipitation will diminish Wednesday morning with 
+ceilings lifting back to VFR toward 15Z. Rain will increase once 
+again with ceilings falling back to MVFR thresholds near or after 
+00Z Thursday. Surface winds easterly 12 gusting 20 knots easing 
+southeasterly 7 to 11 knots this evening. Winds will back E/NE for a 
+period Wednesday morning before veering southerly and becoming gusty 
+at times Wednesday afternoon. 
+
+&&
+
+.MARINE...
+Gale to storm force gusts continue over the coastal waters this 
+afternoon with the passing frontal system. Winds will ease a bit 
+early Wednesday morning before again increasing ahead of the next 
+low moving toward the waters. Confidence remains low with respect to 
+the position of the low, which will have a big influence on how 
+strong and where the strongest winds will be. The most likely 
+scenario will be widespread gales with a few hours of storm force 
+gusts wrapping around the low. For this reason, have issued the 
+storm watch for all of the coastal waters to allow for another few 
+hours of monitoring the development and motion of this next weather 
+feature. Seas remain steep as a result, building in response to 
+stronger winds and also a long period swell. Expect overall wave 
+heights to build 12-15 ft over the inner coastal waters and closer 
+to 20 ft over the outer waters. Seas then remain elevated through 
+Friday, briefly subside Saturday to around 10 ft, but again build 
+this weekend through early next week as additional disturbances 
+move through the region. 
+
+&&
+
+.HYDROLOGY...
+The only river flood concern remains the Skokomish River in 
+Mason County over the next 5-7 days. At this time, the forecast 
+favors the river remaining in Action stage for the foreseeable 
+future due to a combination of intermittent rain and snowmelt. 
+However, it will not take much additional precipitation to push 
+the river back over Minor flood stage and for that reason the 
+Flood Watch remains in effect.
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Wind Advisory until 10 PM PST this evening for Island County-
+     San Juan County.
+
+     Coastal Flood Advisory from 7 AM to 1 PM PST Wednesday for 
+     City of Seattle-Downtown Everett / Marysville Area-
+     Eastern Kitsap County-Eastern Strait of Juan de Fuca-
+     Island County-Lowlands of Pierce and Southern King 
+     Counties-Lowlands of Western Skagit and Northwestern 
+     Snohomish Counties-Lowlands of Western Whatcom County-
+     Northern Hood Canal-Olympia and Southern Puget Sound-Port 
+     Townsend Area-San Juan County-Shoreline / Lynnwood / 
+     South Everett Area-Southern Hood Canal.
+
+     Wind Advisory until 8 PM PST this evening for Foothills and 
+     Valleys of Central King County-Foothills and Valleys of 
+     Pierce and Southern King Counties.
+
+     Flood Watch through late Wednesday night for Foothills of the 
+     Western and Southern Olympic Peninsula-Middle Chehalis 
+     River Valley-Olympia and Southern Puget Sound-Olympics-
+     Southern Hood Canal-Willapa and Black Hills.
+
+     Winter Weather Advisory from 7 PM Wednesday to 10 AM PST 
+     Thursday for Lake Crescent Area Including US 101-Olympics.
+
+     Wind Advisory until 6 PM PST this evening for Grays Harbor 
+     County Coast-Northern Washington Coast.
+
+     Wind Advisory from 10 AM to 10 PM PST Wednesday for Grays 
+     Harbor County Coast-Northern Washington Coast.
+
+     Coastal Flood Advisory from 3 AM to 7 AM PST Wednesday for 
+     Grays Harbor County Coast-Northern Washington Coast.
+
+PZ...Small Craft Advisory until 10 AM PST Wednesday for Grays 
+     Harbor Bar.
+
+     Gale Warning until 6 PM PST this evening for Coastal Waters 
+     From Cape Flattery To James Island Out 10 Nm-Coastal 
+     Waters From James Island To Point Grenville Out 10 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 
+     Out 10 Nm-West Entrance U.S. Waters Strait Of Juan De 
+     Fuca.
+
+     Gale Warning until 7 PM PST this evening for Central U.S. 
+     Waters Strait Of Juan De Fuca-East Entrance U.S. Waters 
+     Strait Of Juan De Fuca.
+
+     Gale Warning until 10 PM PST this evening for Northern Inland 
+     Waters Including The San Juan Islands.
+
+     Small Craft Advisory until 10 PM PST this evening for 
+     Admiralty Inlet.
+
+     Small Craft Advisory until midnight PST tonight for Puget 
+     Sound and Hood Canal.
+
+     Small Craft Advisory from 6 PM this evening to 10 AM PST 
+     Wednesday for Coastal Waters From Cape Flattery To James 
+     Island 10 To 60 Nm-Coastal Waters From Cape Flattery To 
+     James Island Out 10 Nm-Coastal Waters From James Island 
+     To Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+     Storm Watch from Wednesday morning through Wednesday evening 
+     for Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From Cape Flattery To James 
+     Island Out 10 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm.
+
+     Storm Warning until 6 PM PST this evening for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville 10 To 60 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm.
+
+&&
+
+$$

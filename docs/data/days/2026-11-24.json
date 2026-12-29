@@ -1,12 +1,10 @@
 {
   "date": "2026-11-24",
   "headline": "Wet, windy stretch through Thursday, with coastal flooding and mountain snow.",
-  "summary": "A busy stream of Pacific storms is moving across western Washington, and forecasters expect the wet, breezy pattern to last through Friday. The main event comes late Wednesday into Thursday, with wind advisories and widespread coastal flooding likely as some of the year's highest tides arrive. Rain will fall at most elevations because snow levels are high, with snow in the North Cascades passes. Strong winds could make holiday travel harder along I-5. Coastal flooding eases a bit Friday, and Saturday brings a brief break. More low-pressure systems are expected to return from offshore starting Sunday, though confidence drops for the weekend and next week because it relies on longer-range model guidance.",
-  "changes": "The afternoon discussion singled out Thursday as the peak, with strong winds, heavy rain bands, and high tides arriving together. The evening update added that high snow levels mean most elevations will see rain rather than snow.",
-  "signature": "c99376e6bbaba9e6",
+  "summary": "A busy Pacific storm track is sending a series of disturbances across western Washington, and forecasters expect this wet pattern to last through the end of the week. The main system arrives late Wednesday into Thursday, bringing gusty winds, rain at most elevations, and snow in the North Cascades passes. Snow levels, the elevation where precipitation turns to snow, stay high. High tides add to the risk of coastal flooding, and Thursday's strong winds could make holiday travel harder on I-5. Coastal flooding eases Friday, a brief break is expected Saturday, and more systems return from offshore Sunday. Forecasters are fairly confident about Wednesday night into Thursday, but less so about the weekend and next week.",
+  "changes": "",
+  "signature": "280a234bb2d1b603",
   "discussions": [
-    "AFDSEW_202611241702",
-    "AFDSEW_202611242225",
     "AFDSEW_202611250400"
   ]
 }
