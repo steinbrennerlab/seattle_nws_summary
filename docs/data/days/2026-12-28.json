@@ -1,12 +1,13 @@
 {
   "date": "2026-12-28",
-  "headline": "Repeated rain and mountain snow through midweek, possible Saturday break, Sunday system.",
-  "summary": "A large dip in the upper atmosphere, an upper-level trough, sits over the northeast Pacific and keeps steering weather systems toward Washington. A weakening front brings light rain tonight, another arrives Tuesday, and a second low passes offshore Tuesday night into Wednesday. Expect repeated rain in the lowlands and snow in the mountains, with the Olympics getting the most Wednesday. Coastal flooding is likely around Tuesday's high tide along Puget Sound, and the Skokomish River is near flood stage. Gale warnings cover the Strait and outer coast Tuesday. The trough moves inland late week, and a brief break may come Saturday before a system arrives Sunday. Forecasters are fairly confident about midweek but less sure about the weekend.",
-  "changes": "Tuesday's gale watch for the Strait and coast has been upgraded to gale warnings, and coastal flooding for Tuesday morning is now a warning along many Puget Sound shorelines instead of an advisory. Forecasters now favor stronger systems for the weekend and describe the Friday-into-Saturday disturbance as weak.",
-  "signature": "b7f2322cda80c6b0",
+  "headline": "Wet, breezy week of systems continues; coastal flooding Tuesday, a brief break Saturday.",
+  "summary": "A dip in the jet stream over the northeast Pacific, called an upper-level trough, keeps steering weather systems toward Washington this week. A weakening cold front moves east tonight, and the next systems arrive late Tuesday night and again Wednesday into Thursday. Expect light rain tonight, with a little snow possible in the passes, and a wet, breezy Tuesday with coastal flooding. Wednesday brings more lowland rain and mountain snow, with the heaviest snow in the Olympics. The trough moves inland late in the week, and Saturday may bring a brief break before another system arrives Sunday. Forecasters are confident about Tuesday's coastal flooding but less sure about the weekend and about Cascade gap gusts, which are now trending less likely.",
+  "changes": "Winds through the Cascade gaps are now trending less likely than earlier in the day. Coastal flood warnings for Tuesday are now in place, and the weekend outlook is less certain, with stronger systems described as favored rather than settled.",
+  "signature": "661aac604b22fea6",
   "discussions": [
     "AFDSEW_202612281039",
     "AFDSEW_202612281923",
-    "AFDSEW_202612290007"
+    "AFDSEW_202612290007",
+    "AFDSEW_202612290440"
   ]
 }

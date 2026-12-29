@@ -1,11 +1,10 @@
 {
   "date": "2026-11-24",
-  "headline": "Wet, windy stretch peaks Thursday, with coastal flooding and mountain snow expected.",
-  "summary": "Busy Pacific storms are heading for western Washington, steered by a fast jet stream high overhead. Each storm's center stays offshore, but its fronts bring rain and wind. The main event hits late Wednesday into Thursday, with strong winds, heavy rain, and wind advisories. Some of the year's highest tides coincide with the storms, keeping coastal flooding a serious risk, with major flooding possible at a few sites Thursday. Rain falls at most elevations because the snow line stays high, but the North Cascades passes could get up to 15 inches. Saturday may bring a brief break, and more systems return Sunday. Forecasters are fairly confident about the next two days, but less so about the weekend and beyond, when coastal flooding could return.",
-  "changes": "Later updates moved the peak to Thursday and added a Winter Storm Watch for the North Cascades, including Washington Pass. The Skokomish River was also now expected to reach moderate flood stage midweek.",
-  "signature": "63f4de38953b7ebb",
+  "headline": "Wet, windy stretch through Thursday, with coastal flooding and mountain snow.",
+  "summary": "A busy stream of Pacific storms is moving across western Washington, and forecasters expect the wet, breezy pattern to last through Friday. The main event comes late Wednesday into Thursday, with wind advisories and widespread coastal flooding likely as some of the year's highest tides arrive. Rain will fall at most elevations because snow levels are high, with snow in the North Cascades passes. Strong winds could make holiday travel harder along I-5. Coastal flooding eases a bit Friday, and Saturday brings a brief break. More low-pressure systems are expected to return from offshore starting Sunday, though confidence drops for the weekend and next week because it relies on longer-range model guidance.",
+  "changes": "The afternoon discussion singled out Thursday as the peak, with strong winds, heavy rain bands, and high tides arriving together. The evening update added that high snow levels mean most elevations will see rain rather than snow.",
+  "signature": "c99376e6bbaba9e6",
   "discussions": [
-    "AFDSEW_202611240936",
     "AFDSEW_202611241702",
     "AFDSEW_202611242225",
     "AFDSEW_202611250400"

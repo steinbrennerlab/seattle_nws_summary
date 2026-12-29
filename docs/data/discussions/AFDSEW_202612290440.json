@@ -1,0 +1,77 @@
+{
+  "id": "AFDSEW_202612290440",
+  "issued": "2026-12-29T04:40:00+00:00",
+  "headline": "Wet, breezy stretch continues with more systems through Thursday; coastal flooding Tuesday.",
+  "summary": "A cold front moving through this evening is weakening as it heads east, and by Tuesday morning it should be east of the Cascades. Behind it, a dip in the jet stream over the northeast Pacific, called an upper-level trough, keeps sending weather systems toward western Washington. The jet stream is aimed toward Northern California, so the next system arrives late Tuesday night into Wednesday, and another follows Wednesday into Thursday. The trough moves inland late in the week.\n\nTonight brings light rain, and the passes may pick up about an inch of snow. Tuesday is wet and breezy, and high tides combined with lower air pressure and King tides mean coastal flooding, worst over the Northern Inland Waters. Wednesday brings more lowland rain and mountain snow, with the Olympics getting the most. Saturday may bring a brief break, and then another system arrives Sunday.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Light rain from the weakening front, with the passes possibly getting about an inch of snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A wet, breezy day with coastal flooding around high tide and gale warnings on the water.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "Another system brings more lowland rain and mountain snow, plus renewed coastal flooding in Puget Sound.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A brief break in the weather is possible.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "Another system brings showers and gusty winds, with snow in the mountains.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident in the coastal flooding and warnings for Tuesday, since those are already in place and the forecast is on track. They are less certain about how strong the gusts will be, since winds through the Cascade gaps are trending less likely than earlier. Their weekend outlook is less certain still, because the stronger systems are described as favored rather than settled.",
+  "hazards": [
+    "Coastal flood warnings for Tuesday morning across Puget Sound, Whidbey and San Juan islands, Hood Canal, and parts of Skagit, Whatcom, and Snohomish counties",
+    "Coastal flood advisories for Tuesday at Port Townsend and the Grays Harbor County coast",
+    "Flood watch through late Wednesday night for the Olympics, Olympic foothills, Middle Chehalis River valley, Olympia and southern Puget Sound, Hood Canal, and Willapa and Black Hills",
+    "Skokomish River near flood stage, with a flood watch for Mason County",
+    "Gale warnings and small craft advisories for the Strait of Juan de Fuca, coastal waters, and inland waters through Tuesday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the jet stream high in the atmosphere. Troughs often steer storms toward the coast and can bring a series of weather systems."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast river of wind high in the atmosphere that steers weather systems. Its position largely determines where storms track."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow. When it is high, snow falls only in the mountains."
+    },
+    {
+      "term": "King tides",
+      "definition": "The highest tides of the year, which occur when the Moon is closest to Earth. They raise the risk of coastal flooding, especially when storms add to them."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Coastal flooding is expected again in Puget Sound with the Wednesday system.",
+      "about": "Wednesday",
+      "stance": "expected",
+      "quote": "Coastal flooding is again expected in Puget Sound.",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Strong gusts through the Cascade gaps are looking less likely than earlier forecasts suggested.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "overall probabilities aren't trending quite as a high for 45 mph winds through the Cascade gaps",
+      "source": "short_term",
+      "signer": "Felton"
+    }
+  ]
+}

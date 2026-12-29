@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612291100",
+  "issued": "2026-12-29T11:00:00+00:00",
+  "headline": "Wet, windy system today, then more rain and mountain snow through Thursday.",
+  "summary": "A broad upper-level trough, a large dip in the high-altitude winds over the northeast Pacific, keeps sending weather systems across western Washington through Thursday. It finally moves inland Friday night into Saturday. A brief ridge of high pressure aloft may bring a dry break on Saturday, and then another system arrives Sunday. Forecasters expect the pattern to stay active into early next week.\n\nToday's system brings gusty southeast winds, strongest on the coast and in the San Juans, with rain spreading inland during the afternoon and snow in the mountains. Coastal flooding is likely around the morning high tide. Winds ease tonight. Wednesday brings more lowland rain and mountain snow, lower snow levels, and a chance of thunderstorms on the coast. Thursday is quieter, with more clouds and showers mainly along the coast and Olympics. Temperatures stay close to average, with highs in the 40s and 50s.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Gusty southeast winds, spreading rain, mountain snow, and coastal flooding around the morning high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "Winds ease, though showers linger as the front moves inland.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "Another system brings lowland rain, mountain snow, and a chance of coastal thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "A weaker disturbance keeps showers going along the coast and Olympics, with little impact inland.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday night into Saturday",
+      "what": "The trough moves inland with light showers, then Saturday brings a brief dry break before a wetter system on Sunday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are most confident about today's and Wednesday's systems, while the weekend and early next week are less certain, as shown by hedged wording like 'looks to' for the Sunday system and the pattern beyond it.",
+  "hazards": [
+    "Coastal flood warnings for much of the western Washington shoreline this morning into early afternoon, including Seattle, Everett, Puget Sound, and Hood Canal.",
+    "Wind advisory for Island and San Juan counties until midnight tonight.",
+    "Wind advisories for the Grays Harbor and northern Washington coasts this morning into this evening.",
+    "Flood watch through late Wednesday for parts of the Olympics, Middle Chehalis River Valley, Olympia and southern Puget Sound, and Mason County.",
+    "Gale and storm warnings for coastal and inland waters today, with large seas up to 20 to 22 feet offshore."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds (the jet stream) that tends to bring unsettled, stormy weather at the surface beneath it."
+    },
+    {
+      "term": "Transient ridge",
+      "definition": "A short-lived ridge of high pressure aloft that brings a temporary break from storms."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Storm surge",
+      "definition": "Water pushed toward shore by strong winds and low air pressure, which raises water levels above normal tide height and adds to coastal flooding."
+    },
+    {
+      "term": "Gale warning",
+      "definition": "A marine alert for sustained winds of about 34 to 47 knots (roughly 39 to 54 mph) over water."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The weather pattern is expected to stay active into early next week.",
+      "about": "Heading into early next week",
+      "stance": "expected",
+      "quote": "The pattern looks to stay active heading into early next week.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Coastal flooding is expected to ease gradually as the weekend approaches.",
+      "about": "Through the weekend",
+      "stance": "expected",
+      "quote": "coastal flooding impacts will gradually decrease heading into the weekend.",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Thunderstorms are possible along the coast Wednesday as the air becomes more unstable.",
+      "about": "Wednesday",
+      "stance": "possible",
+      "quote": "a chance of thunderstorms along the coast Wednesday afternoon and evening",
+      "source": "short_term",
+      "signer": "14"
+    }
+  ]
+}
