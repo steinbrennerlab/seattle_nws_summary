@@ -1,10 +1,12 @@
 {
   "date": "2026-12-28",
-  "headline": "Wind and rain today, a wet week ahead, a brief dry break Saturday.",
-  "summary": "A stalled front offshore, with the jet stream running alongside it, keeps sending weak systems toward western Washington through midweek. Today brings gusty east winds through the Cascade gaps, light rain, mountain snow, and possible coastal flooding around the morning high tide. Tuesday and Wednesday look wetter and breezy, with more mountain snow and temperatures near average. A brief break may come Saturday under a ridge of high pressure, before a wetter system arrives Sunday. Forecasters are fairly confident in the wet, breezy pattern through midweek, but the strength and timing of the strong winds expected Tuesday and the Sunday system could still change.",
-  "changes": "",
-  "signature": "611b0fb2113f11b4",
+  "headline": "Repeated rain and mountain snow through midweek, possible Saturday break, Sunday system.",
+  "summary": "A large dip in the upper atmosphere, an upper-level trough, sits over the northeast Pacific and keeps steering weather systems toward Washington. A weakening front brings light rain tonight, another arrives Tuesday, and a second low passes offshore Tuesday night into Wednesday. Expect repeated rain in the lowlands and snow in the mountains, with the Olympics getting the most Wednesday. Coastal flooding is likely around Tuesday's high tide along Puget Sound, and the Skokomish River is near flood stage. Gale warnings cover the Strait and outer coast Tuesday. The trough moves inland late week, and a brief break may come Saturday before a system arrives Sunday. Forecasters are fairly confident about midweek but less sure about the weekend.",
+  "changes": "Tuesday's gale watch for the Strait and coast has been upgraded to gale warnings, and coastal flooding for Tuesday morning is now a warning along many Puget Sound shorelines instead of an advisory. Forecasters now favor stronger systems for the weekend and describe the Friday-into-Saturday disturbance as weak.",
+  "signature": "b7f2322cda80c6b0",
   "discussions": [
-    "AFDSEW_202612281039"
+    "AFDSEW_202612281039",
+    "AFDSEW_202612281923",
+    "AFDSEW_202612290007"
   ]
 }

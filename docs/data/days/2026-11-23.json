@@ -1,12 +1,10 @@
 {
   "date": "2026-11-23",
-  "headline": "Stormy week of wind, rain, and coastal flooding, with a possible weekend break.",
-  "summary": "A string of Pacific storm systems keeps western Washington wet and breezy through Thursday, with one front after another moving inland from the ocean. Gusty southeast winds are strongest on the coast and the San Juans. The bigger worry is water: high tides and surf will bring coastal flooding, peaking Tuesday, and the Skokomish River may reach flood stage midweek. Temperatures run above average, with highs in the 50s, and snow stays mostly at higher Cascade passes. For the weekend, a ridge of high pressure aloft may build in and bring a brief break, but its strength and exact position remain uncertain.",
-  "changes": "Since the afternoon discussion, forecasters say the Skokomish could reach moderate flood stage, and flood watches now cover the Olympia area and southern Puget Sound from Wednesday through Sunday. The discussion also added another round of widespread rain for Wednesday night into Thursday.",
-  "signature": "a442be801a7f774e",
+  "headline": "Stormy week of wind, rain, and coastal flooding; possible weekend break.",
+  "summary": "A series of storm systems is moving across western Washington one after another this week, keeping the region wet and unsettled. Behind them, forecasters expect a ridge of high pressure aloft, a high-pressure zone in the upper atmosphere, to build over the weekend, which could bring a brief break. How strong it gets and exactly where it sits are still uncertain, and that will shape how much it helps. For now, rain spreads inland overnight, with gusty southeast winds strongest on the coast and islands. Coastal flooding and high surf, combined with high tides, peak Tuesday and remain a concern through Thursday. Another round of widespread rain arrives Wednesday night into Thursday. Temperatures stay above average, in the 50s. Rivers will rise, and the Skokomish is likely to reach flood stage midweek.",
+  "changes": "",
+  "signature": "dd6b1b59d6ef772b",
   "discussions": [
-    "AFDSEW_202611231706",
-    "AFDSEW_202611232221",
     "AFDSEW_202611240431"
   ]
 }

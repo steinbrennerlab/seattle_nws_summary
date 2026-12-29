@@ -1,0 +1,88 @@
+{
+  "id": "AFDSEW_202612281923",
+  "issued": "2026-12-28T19:23:00+00:00",
+  "headline": "A wet, breezy week with a possible brief dry spell Saturday.",
+  "summary": "A large dip in the upper atmosphere, called an upper-level trough, sits over the Northeast Pacific and is steering a series of weather systems toward Washington this week. A front stalled offshore is finally moving in today and breaking apart as it crosses the region. A stronger low near Haida Gwaii brings another system Tuesday, and a third passes offshore midweek. The trough pushes inland late week, and a short-lived area of high pressure may give a brief break Saturday before a wetter system arrives Sunday.\n\nFor most people, this means a stretch of mostly wet, breezy weather with highs in the 40s and 50s. Today brings gusty easterly winds through the Cascade gaps and foothills and only light rain. Tuesday and again midweek bring more wind, rain, and mountain snow, with the strongest gusts along the coast and near Admiralty Inlet. Coastal flooding and high surf are also likely. Temperatures stay near average.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Gusty easterly winds in the Cascade gaps and foothills, then light rain and a little snow as a weak front moves in.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday",
+      "what": "A stronger system brings gusty southeast winds, more lowland rain, and mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "Another quick round of lowland rain and mountain snow, with the Olympics getting the most, and a chance of coastal thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Additional disturbances bring more showers to the area.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday into Sunday",
+      "what": "A possible brief break Saturday, followed by a wetter system Sunday.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure a series of systems will arrive through midweek, but they are less sure how strong the winds get and how much snow falls, and they describe Saturday's break as only possible.",
+  "hazards": [
+    "Wind Advisory for the foothills and valleys of King, Pierce, and Snohomish counties until 1 PM today, and for San Juan County until 4 PM today.",
+    "High Surf Advisory for the Grays Harbor and northern Washington coast until 1 PM today.",
+    "Flood Watch through late Wednesday night for parts of the Olympics, southern Puget Sound, and southwest Washington, mainly because the Skokomish River is near flood stage.",
+    "Gale Watch Tuesday morning through Tuesday evening for coastal waters and the eastern and central Strait of Juan de Fuca."
+  ],
+  "glossary": [
+    {
+      "term": "upper-level trough",
+      "definition": "A long dip in the upper atmosphere where air flow bends southward, often bringing unsettled weather at the surface."
+    },
+    {
+      "term": "transient ridge",
+      "definition": "A short-lived area of high pressure aloft that brings a temporary calm, drier spell."
+    },
+    {
+      "term": "snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low spots in the Cascade Range, such as passes and river valleys, that funnel strong east winds into the lowlands."
+    },
+    {
+      "term": "Gale Watch",
+      "definition": "A alert that gale-force winds are possible on the water within the next day or two."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Thursday will bring more showers as additional disturbances pass through.",
+      "about": "Thursday",
+      "stance": "expected",
+      "quote": "likely bringing some additional shower activity to the area",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "A wetter system is expected to follow the brief Saturday break.",
+      "about": "Saturday night into Sunday",
+      "stance": "expected",
+      "quote": "A wetter system then looks to move into the region Saturday night into Sunday",
+      "source": "long_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Gales on the coastal waters and Strait Tuesday are not certain, so forecasters will keep reviewing the outlook.",
+      "about": "Tuesday",
+      "stance": "uncertain",
+      "quote": "However, potential exists for gales there, and conditions will continue to be evaluated as this system draws closer.",
+      "source": "marine",
+      "signer": "15"
+    }
+  ]
+}

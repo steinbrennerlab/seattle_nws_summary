@@ -1,0 +1,65 @@
+{
+  "id": "AFDSEW_202612290007",
+  "issued": "2026-12-29T00:07:00+00:00",
+  "headline": "Wet, breezy stretch of systems through midweek, brief break Saturday, another system Sunday.",
+  "summary": "A persistent upper-level trough over the northeast Pacific keeps sending weather systems toward western Washington. A weakening front brings light rain tonight, another front arrives Tuesday, and a second low passes offshore Tuesday night into Wednesday. The trough moves inland late in the week, a brief ridge may pause things Saturday, and another system follows Sunday.\n\nFor most people, that means repeated rain in the lowlands and snow in the mountains, with the Olympics getting the heaviest snow Wednesday. Passes should see only a few inches, which limits impacts. Coastal flooding is likely around Tuesday's high tide along Puget Sound, and the Skokomish River is near flood stage.",
+  "timeline": [
+    {
+      "when": "Tonight through Tuesday",
+      "what": "A weakening front brings mostly light rain, then another front arrives Tuesday with gusty winds possible in favored spots.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday night into Wednesday",
+      "what": "Another low passes offshore, bringing more lowland rain, mountain snow, and a chance of coastal thunderstorms.",
+      "source": "short_term"
+    },
+    {
+      "when": "Late week",
+      "what": "The upper trough moves inland, with reinforcing clouds and some showers, and seas stay high.",
+      "source": "long_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A brief stretch of high pressure aloft offers a temporary pause in the weather.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "A stronger system returns mountain snow, lowland rain, and gusty winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the active pattern continues through midweek, since the systems are well defined. They are less certain about the weekend, where stronger systems are only favored, and the Friday-into-Saturday disturbance is described as weak.",
+  "hazards": [
+    "Coastal flood warnings for Tuesday morning along many Puget Sound and northern shorelines, and the San Juan Islands",
+    "Coastal flood advisories for Port Townsend and the Grays Harbor County coast",
+    "Flood watch through late Wednesday for the Olympics, Olympia and southern Puget Sound, the middle Chehalis Valley, southern Hood Canal, and parts of the southwest",
+    "Flood watch for Mason County because the Skokomish River is near flood stage",
+    "Gale warnings Tuesday for the Strait of Juan de Fuca and outer coastal waters",
+    "Small craft advisories for Puget Sound and coastal waters"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds, usually bringing unsettled weather and clouds to the region beneath it."
+    },
+    {
+      "term": "Ridge",
+      "definition": "A stretch of higher pressure in the upper atmosphere, usually bringing drier weather. A transient ridge is one that passes quickly."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Cascade gaps",
+      "definition": "Low points and passes in the Cascade Mountains where winds can funnel and speed up."
+    },
+    {
+      "term": "Occlusion",
+      "definition": "The point where a cold front catches up with a warm front, often bringing a change in winds and weather over the coastal waters."
+    }
+  ],
+  "calls": []
+}

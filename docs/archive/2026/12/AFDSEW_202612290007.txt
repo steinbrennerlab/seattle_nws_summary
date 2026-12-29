@@ -1,0 +1,175 @@
+FXUS66 KSEW 290007
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+407 PM PST Mon Dec 28 2026
+
+.SYNOPSIS...
+An upper level trough over the NE Pacific will bring additional
+systems to western Washington Tuesday night into Wednesday and 
+again Wednesday into Thursday. The trough will move inland late
+week. A transient ridge may bring a brief break to the weather
+pattern on Saturday, before another system follows on its heels
+on Sunday.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH WEDNESDAY NIGHT/...
+The advancing front continues to push eastward this afternoon,
+but progress has been slow this evening. With the system
+encountering drier air and falling apart as it continues, expect
+rain amounts to be relatively light. When the moisture finally
+makes it to the Cascades, expect maybe an inch of snow at the
+passes which should limit weather impacts. Another frontal
+system crosses the region tomorrow as a deeper low moves north
+offshore toward Haida Gwaii. While some gusty winds are expected
+in some of the favored locations, overall probabilities aren't 
+trending quite as a high for 45 mph winds through the Cascade 
+gaps with chances trending closer to 40% today. 
+
+Snow levels will be hovering primarily between 2500-3500 ft 
+will bring another quick shot of snow to the mountains. At this 
+time, the passes only look to get 1-3 inches of new snow, with 
+higher amounts expected for the taller peaks of the Olympics and
+Cascades. Another round of coastal flooding is likely across 
+the Northern Interior and Puget Sound shorelines around
+tomorrow's high tide. Seas will again build closer to high surf
+criteria, especially with the longer period component, and minor
+coastal flooding along the Grays Harbor County coast may develop
+for another day with the larger contribution from lower pressure
+and larger seas.
+
+The pattern remains active into midweek as another low pressure
+system swings by offshore. This system will bring yet another 
+quick shot of lowland rain and mountain snow to western
+Washington on Wednesday, in addition to a chance of 
+thunderstorms along the coast as the airmass becomes 
+increasingly unstable. Snow levels will be lower, between 
+2000-3500 ft, for about 1-3 inches of new snow at the passes. 
+The Olympics look to pick up the most snow with this system, 
+with the higher peaks looking to get between 8-10 inches of new 
+snow. Coastal flooding is again expected in Puget Sound.
+
+&&
+
+.LONG TERM /THURSDAY THROUGH MONDAY/...
+An upper trough likely remains across the northeastern Pacific
+this weekend, with yet another disturbance swinging across the
+region. This one doesn't look particularly strong, so
+reinforcing cloud over and some showers will be the primary
+impacts to sensible weather. A brief bit of high pressure aloft
+will give a little pause to welcome in the new year, but this is
+only temporary. A series of stronger weather systems are favored
+to return mountain snow, lowland rain, and gusty winds to the
+region by the weekend.
+
+&&
+
+.AVIATION...
+As the next frontal system approaches, showers are finally
+spreading into the interior. With the dry low levels of the
+atmosphere, ceilings have been rather slow to lower with VFR 
+conditions continuing to prevail. Showers will linger into the 
+evening, with widespread MVFR favored to settle in across the 
+region around this evening and through the overnight period., 
+continuing to lower into the evening. Ceilings likely lift with
+a return to VFR conditions around 18z Tuesday.
+
+KSEA...Southerly surface winds have eased a bit. Showers 
+continue to advance too, but lower levels remain rather dry so 
+ceilings have been slow to lower. Expect ceilings to lower this
+evening with MVFR ceilings likely overnight through around
+16-18z, with a return to VFR after.
+
+&&
+
+.MARINE...
+A 970 millibar surface low around 600 nautical miles west of 
+Newport, Oregon late this evening will continue to deepen as it 
+lifts northeastward toward Haida Gwaii on Tuesday. An associated 
+occlusion will reach the coastal waters Tuesday evening. This system 
+is expected to generate another round of gales across the coastal 
+waters and in the Strait of Juan de Fuca. Small craft advisory level 
+winds are expected for portions of the inland waters. A secondary 
+surface low and front will reach the coastal waters on Wednesday 
+with additional headlines likely. A weak trough will remain over the 
+waters late this week before another vigorous front arrives over the 
+weekend. 
+
+Seas will remain well above 10 feet through Friday. They may briefly 
+subside below 10 feet on Saturday only to build back into double 
+digits once again as another front arrives this weekend.
+
+27
+
+
+&&
+
+.HYDROLOGY...
+Additional disturbance will continue to bring rain to the region
+early this week. The Skokomish River is expected to hover 
+within half a foot of flood stage over the next few days, and
+the flood watch for Mason County remains in effect as a result.
+Elsewhere, river flooding is not expected through the next seven
+days.
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Warning from 7 AM to 1 PM PST Tuesday for Island 
+     County-Lowlands of Western Skagit and Northwestern 
+     Snohomish Counties-Lowlands of Western Whatcom County-San 
+     Juan County.
+
+     Coastal Flood Warning from 6 AM to noon PST Tuesday for City 
+     of Seattle-Downtown Everett / Marysville Area-Eastern 
+     Kitsap County-Lowlands of Pierce and Southern King 
+     Counties-Northern Hood Canal-Olympia and Southern Puget 
+     Sound-Shoreline / Lynnwood / South Everett Area-Southern 
+     Hood Canal.
+
+     Flood Watch through late Wednesday night for Foothills of the 
+     Western and Southern Olympic Peninsula-Middle Chehalis 
+     River Valley-Olympia and Southern Puget Sound-Olympics-
+     Southern Hood Canal-Willapa and Black Hills.
+
+     Coastal Flood Advisory from 6 AM to noon PST Tuesday for Port 
+     Townsend Area.
+
+     Coastal Flood Advisory from 3 AM to 9 AM PST Tuesday for Grays 
+     Harbor County Coast.
+
+PZ...Small Craft Advisory until 10 PM PST Tuesday for Admiralty 
+     Inlet-Grays Harbor Bar-Northern Inland Waters Including 
+     The San Juan Islands.
+
+     Small Craft Advisory until 4 PM PST this afternoon for West 
+     Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 10 AM to 6 PM PST Tuesday for West Entrance 
+     U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 7 AM to 7 PM PST Tuesday for Central U.S. 
+     Waters Strait Of Juan De Fuca-Coastal Waters From Cape 
+     Flattery To James Island 10 To 60 Nm-Coastal Waters From 
+     Cape Flattery To James Island Out 10 Nm-Coastal Waters 
+     From James Island To Point Grenville 10 To 60 Nm-Coastal 
+     Waters From James Island To Point Grenville Out 10 Nm-
+     Coastal Waters From Point Grenville To Cape Shoalwater 10 
+     To 60 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater Out 10 Nm-East Entrance U.S. Waters Strait Of 
+     Juan De Fuca.
+
+     Small Craft Advisory until 7 AM PST Tuesday for Coastal Waters 
+     From Cape Flattery To James Island 10 To 60 Nm-Coastal 
+     Waters From Cape Flattery To James Island Out 10 Nm-
+     Coastal Waters From James Island To Point Grenville 10 To 
+     60 Nm-Coastal Waters From James Island To Point Grenville 
+     Out 10 Nm-Coastal Waters From Point Grenville To Cape 
+     Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$
