@@ -1,11 +1,10 @@
 {
   "date": "2026-11-25",
   "headline": "Strong storm brings wind, rain, and coastal flooding through Thursday; brief weekend break.",
-  "summary": "A busy Pacific storm track keeps sending systems into western Washington. A strong cold front, the boundary where warm, moist air meets colder air, brings widespread rain and wind tonight, moving through by Thursday. Gusts could reach about 60 mph on the outer coast, with strong winds across the Puget Sound lowlands too. High tides, storm surge, and big waves threaten coastal flooding, mostly around Thursday morning. A weaker system brings lighter showers Friday. A weak ridge of high pressure, an area of high pressure high in the atmosphere, builds over the Northwest this weekend for a brief, mostly dry break. The pattern turns active again next week, with less certainty about the details. The Skokomish River may reach moderate flood stage, the Northern Cascades could see significant snow, and heavy rain could trigger landslides on the Bear Gulch burn scar on the Olympic Peninsula.",
-  "changes": "Compared with the morning, forecasters now expect stronger coastal gusts, up to about 60 mph, a higher Skokomish River flood risk, and more confidence in the weekend break. The evening discussion said the forecast was on track with no updates needed.",
-  "signature": "ad23f8a5516d7a61",
+  "summary": "A strong cold front, the leading edge of a Pacific storm, is moving through western Washington tonight and into Thursday, bringing widespread rain and wind. The strongest winds and heaviest rain hit the coast and Olympic Peninsula, where gusts could be very strong. High tides, storm surge, and big waves make coastal flooding the main concern, mostly around Thursday. Winds are also strong across the Puget Sound lowlands, and snow piles up in the Northern Cascades. A weaker system brings lighter showers Friday. Then a weak upper-level ridge, an area of high pressure high in the atmosphere, builds over the Northwest for a mostly dry weekend. Forecasters are confident about the storm and the weekend break, but less sure about next week's systems, which look active again.",
+  "changes": "The 7:40 PM discussion kept the storm timing and coastal flood concerns the same, but added that the Skokomish River is expected to reach moderate flood stage and that the weekend looks mostly dry.",
+  "signature": "0a4d2919cc162ed2",
   "discussions": [
-    "AFDSEW_202611251804",
     "AFDSEW_202611252324",
     "AFDSEW_202611260340"
   ]

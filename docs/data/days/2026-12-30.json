@@ -1,10 +1,11 @@
 {
   "date": "2026-12-30",
-  "headline": "Wet, windy Wednesday and Thursday; brief Friday-Saturday break, then rain returns Sunday.",
-  "summary": "A storm system developing offshore will track north along the coast, pulling a weather front across western Washington. Upper-level winds dip inland Thursday night, steering the system through. Expect gusty wind, steady lowland rain, and mountain snow, especially in the Olympics, today and Thursday. Coastal flooding is possible at high tides both days, and the Skokomish River will hover near flood stage. Forecasters are fairly sure of the wind and rain but not exactly where this afternoon's low tracks, which decides where the strongest winds hit. Friday and Saturday offer a short break, with high pressure keeping Saturday mostly dry. A wetter system arrives late Saturday into Sunday, and more follow Monday into Tuesday, so the active pattern keeps returning.",
-  "changes": "",
-  "signature": "366da3e5614475cb",
+  "headline": "Wet, windy storm through Thursday; brief Friday-Saturday break, then rain returns Sunday.",
+  "summary": "A low pressure system is moving north along the coast, pulling a frontal system across western Washington. It is one of a run of Pacific storms keeping the region active. Through Thursday, expect gusty wind, steady lowland rain, and snow in the mountains. The strongest gusts, around 45 mph, are expected along the coast and in northern Puget Sound. Forecasters are less sure where the low will track, and that could bring stronger coastal gusts. Snow may briefly reach low elevations near Lake Crescent early Thursday. A ridge of high pressure, a temporary area of higher air pressure, brings drier weather Friday and a mostly dry Saturday. A wetter system arrives late Saturday into Sunday, with rain and wind returning, and the active pattern continues into early next week. Coastal flooding may return at high tide.",
+  "changes": "The late-morning discussion added specific numbers: gusts near 45 mph, possibly over 60 mph if the low's track shifts, and a foot or two of snow on the Olympic peaks. It also dropped the earlier mention of the Skokomish River hovering near flood stage.",
+  "signature": "0aadfc894cf1902c",
   "discussions": [
-    "AFDSEW_202612301100"
+    "AFDSEW_202612301100",
+    "AFDSEW_202612301905"
   ]
 }

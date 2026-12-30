@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202612301905",
+  "issued": "2026-12-30T19:05:00+00:00",
+  "headline": "Wet, windy storm today into Thursday; brief break Friday, then rain returns Sunday.",
+  "summary": "A low pressure system is moving north along the coast today and pushing a frontal system across western Washington. This is one of a run of Pacific storms that has kept the region active. Forecasters expect gusty winds, lowland rain, mountain snow, and coastal flooding to continue into Thursday. A ridge of high pressure, a temporary area of higher air pressure, brings a mostly dry day Saturday. A wetter system follows late Saturday into Sunday, and the active pattern continues into early next week.\n\nThe biggest concern today is wind, strongest along the coast and in the northern Sound, where gusts could reach about 45 mph. Rain falls in the lowlands and snow in the mountains, with the Olympic peaks picking up a foot or two. Snow could briefly reach low elevations near Lake Crescent early Thursday. Friday and Saturday should be drier, then rain and wind return Sunday and early next week. Coastal flooding may return at high tide by then.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "Strong low pressure brings the strongest winds of the storm, plus lowland rain, mountain snow, and coastal flooding.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight into Thursday",
+      "what": "Winds ease tonight, but showers stay active Thursday, with a chance of brief lowland snow near Lake Crescent early Thursday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "A brief break in the weather, with mostly dry conditions Saturday as a temporary ridge passes.",
+      "source": "long_term"
+    },
+    {
+      "when": "Late Saturday into Sunday",
+      "what": "A wetter system moves in and the active weather returns.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday into Tuesday",
+      "what": "More systems arrive, and coastal flood risk returns with high tides.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure about the overall storm pattern, but less sure about the exact track of this afternoon's low, which controls where the strongest coastal winds hit and could bring gusts over 60 mph.",
+  "hazards": [
+    "Gale warnings for coastal waters, the Strait of Juan de Fuca, Admiralty Inlet, and northern inland waters through tonight",
+    "Wind advisory for the Grays Harbor and northern Washington coasts until 10 PM tonight",
+    "Coastal flood advisory for much of the Puget Sound lowlands and Hood Canal until 1 PM today",
+    "Winter weather advisory for the Lake Crescent area along US 101 and the Olympics from 7 PM tonight until 10 AM Thursday",
+    "Small craft advisories for Puget Sound, Hood Canal, and the Grays Harbor bar until 10 PM tonight"
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls. Heavier showers can push it lower temporarily."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of higher air pressure that usually brings drier, calmer weather while it passes."
+    },
+    {
+      "term": "Frontal system",
+      "definition": "A zone where air masses of different temperatures meet, often bringing a band of clouds and rain as it moves through."
+    },
+    {
+      "term": "REFS",
+      "definition": "The Rapid Ensemble Forecast System, a set of model runs that shows the range of possible outcomes and how likely each one is."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The exact track of this afternoon's low is still uncertain, so the strongest coastal winds could shift.",
+      "about": "Today",
+      "stance": "uncertain",
+      "quote": "Latest guidance does still show some uncertainty in regards to the exact track of the system this afternoon and evening",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "Brief lowland snow is possible near Lake Crescent early Thursday, along US-101.",
+      "about": "Thursday",
+      "stance": "possible",
+      "quote": "This may result in some light lowland snow accumulations along US-101 early Thursday, most notably near Lake Crescent.",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The active weather pattern is expected to continue into early next week, with more systems arriving Monday and Tuesday.",
+      "about": "Monday into Tuesday",
+      "stance": "expected",
+      "quote": "The pattern will remain active heading into early next week, with additional systems expected to move into western Washington Monday into Tuesday.",
+      "source": "long_term",
+      "signer": "14"
+    }
+  ]
+}
