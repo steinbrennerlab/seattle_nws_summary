@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612301100",
+  "issued": "2026-12-30T11:00:00+00:00",
+  "headline": "Wet, windy Wednesday with mountain snow; a brief Friday–Saturday break before more rain Sunday.",
+  "summary": "A low-pressure system is developing offshore and tracking north along the coast today, pulling another frontal system across western Washington. Behind it, a dip in the upper-level winds moves inland Thursday night, and a brief ridge of high pressure brings a mostly dry Saturday. A wetter system follows late Saturday into Sunday, and more systems arrive Monday into Tuesday, so the active pattern keeps returning.\n\nFor most people, today and Thursday mean gusty wind, steady lowland rain, and snow in the mountains, especially the Olympics and Hurricane Ridge. Coastal flooding is possible at high tides both days, and the Skokomish River will hover near flood stage. Friday and Saturday offer a short break, then rain and flood risk return early next week.",
+  "timeline": [
+    {
+      "when": "Today",
+      "what": "A strong low-pressure system brings gusty winds, lowland rain, mountain snow, coastal flooding, and a few thunderstorms along the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Showers continue and become more showery, with snow levels dropping and possible light snow near Lake Crescent on US 101.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday into Saturday",
+      "what": "A brief break brings mostly dry weather, with Saturday the driest day.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into Tuesday",
+      "what": "Wetter systems return, with more rain, elevated tides, and a renewed coastal flood risk early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly sure about the wind and rain today and Thursday, but they are uncertain about the exact track of this afternoon's low, which will decide where the strongest winds hit.",
+  "hazards": [
+    "Winter Weather Advisory for the Lake Crescent area and US 101 in the Olympics, through Thursday morning, for possible light snow at low elevations.",
+    "Coastal flood advisories for Puget Sound lowlands, Hood Canal, the Strait, and the coast, for high tides today.",
+    "Wind advisory for the Grays Harbor and northern Washington coasts, this morning through this evening.",
+    "Gale warnings for the coastal waters, the Strait, and northern inland waters, through this evening.",
+    "Small craft advisories for Puget Sound, Hood Canal, the Grays Harbor bar, and coastal waters."
+  ],
+  "glossary": [
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow. It can drop during heavy showers."
+    },
+    {
+      "term": "Frontal system",
+      "definition": "A storm with a boundary between warm and cold air. It usually brings a band or series of rain and wind."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An area of high pressure, usually bringing drier and calmer weather for a time. A transient or brief ridge lasts only a short while."
+    },
+    {
+      "term": "REFS",
+      "definition": "A set of computer forecast models run several times with small changes. Forecasters use it to estimate how likely an outcome is."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The track of this afternoon's low is still uncertain, so the strongest winds could land in different places.",
+      "about": "Today",
+      "stance": "uncertain",
+      "quote": "Latest guidance does still show some uncertainty in regards to the exact track of the system this afternoon and evening",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "There is a meaningful chance of very strong gusts along the coast this afternoon and evening.",
+      "about": "this afternoon and evening",
+      "stance": "possible",
+      "quote": "the latest REFS guidance indicates a 35-45% chance of gusts exceeding 60 mph across portions of the coast and coastal waters this afternoon and evening",
+      "source": "short_term",
+      "signer": "14"
+    },
+    {
+      "claim": "The active weather pattern is expected to continue into early next week, with more systems arriving Monday into Tuesday.",
+      "about": "Monday into Tuesday",
+      "stance": "expected",
+      "quote": "The pattern will remain active heading into early next week, with additional systems expected to move into western Washington Monday into Tuesday.",
+      "source": "long_term",
+      "signer": "14"
+    }
+  ]
+}

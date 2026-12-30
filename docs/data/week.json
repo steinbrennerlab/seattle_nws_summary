@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-22",
-  "end": "2026-12-28",
-  "headline": "A stormy Christmas week peaked Saturday, then settled into weaker, wetter systems with a brief dry break",
-  "summary": "At the start of the week, forecasters expected a brief dry break under a ridge of high pressure, then a strong Pacific storm Wednesday night into Thursday. That storm meant heavy mountain snow, gusty coastal winds, and a risk of river flooding. Forecasts for it strengthened, with wind gusts raised and the Bogachiel River added to flood concerns. By Thursday and Friday, attention shifted to a deep low passing offshore on Saturday. Forecasters expected strong east winds in the foothills and possibly record coastal flooding. Their uncertainty centered on exactly how strong the winds would get and whether the front would slow down.\n\nBy Saturday the pattern looked weaker than expected. A big cool dip in the upper atmosphere sat over the Pacific, with the jet stream running well south of Washington. That left incoming systems weak and falling apart, so the earlier warnings were scaled back to advisories. Sunday's outlook for Monday's front and Tuesday's system was also trimmed. Forecasters now expect a wet, breezy week with temperatures near average and gusty east winds through the Cascade gaps. A brief dry break is possible Saturday under a ridge, followed by a wetter system Sunday. The timing and strength of Tuesday's winds and the Sunday system are still uncertain.",
+  "start": "2026-12-24",
+  "end": "2026-12-30",
+  "headline": "A stormy Christmas weekend faded into a milder, wetter week, with a brief break expected Saturday.",
+  "summary": "A big dip in the jet stream over the Pacific kept storms lined up toward Washington all week. On Christmas Eve and Christmas Day, forecasters expected the worst from a deep offshore low on Saturday: strong winds, high surf, and possibly record coastal flooding. By Saturday itself, the picture had softened. The jet stream was running well south of Washington, so incoming systems were weak and falling apart. The big warnings were replaced by milder advisories, and the main concern became gusty east winds through the Cascade foothills on Sunday night.\n\nThe rest of the week stayed wet and unsettled with no single big storm. Forecasters downgraded Monday's front to mostly light rain and trimmed Tuesday's system. They stayed confident about minor coastal flooding at high tides. By Tuesday and Wednesday, attention turned to a compact low tracking north along the coast, with gusty wind, lowland rain, and heavy Olympic snow. Its exact path was still uncertain, and that decides where the strongest winds hit. Friday and Saturday look like a short, mostly dry break, with a wetter system due Sunday and more rain after that.",
   "turning_points": [
     {
-      "date": "Wed Dec 23",
-      "what": "Wind forecasts for the Thursday storm were raised to gusts of 50 to 60 mph, with a High Wind Warning for the coast and north Sound. Flood concerns grew, and Saturday's foothill winds became a new worry."
-    },
-    {
       "date": "Fri Dec 25",
-      "what": "Saturday's storm became the main concern, with strong east foothill winds and possible record coastal flooding. Forecasters also noted the front might slow down."
+      "what": "Forecasters focused on strong east winds in the foothills and possible record coastal flooding Saturday, while noting the front might slow down."
     },
     {
       "date": "Sat Dec 26",
-      "what": "The big wind and flood warnings were downgraded to a milder wind advisory and minor flood advisories. The rest of the week looked like a series of weak, splitting systems rather than a steady active pattern."
+      "what": "The big storm threat faded: warnings were replaced by milder advisories, and the later-week outlook shifted to a series of weak, uncertain systems."
     },
     {
       "date": "Sun Dec 27",
-      "what": "Monday's front was downgraded to mostly light rain, with less mountain snow. Tuesday's system was also weakened from a deeper low to a weaker front."
+      "what": "Monday's front and Tuesday's system were both downgraded, bringing lighter rain and less mountain snow than first expected."
+    },
+    {
+      "date": "Tue Dec 29",
+      "what": "A compact coastal low became the main event for Wednesday, but the storm watch for coastal waters was dropped and its exact path stayed uncertain."
     }
   ],
-  "signature": "18224e89268227ce",
-  "written": "2026-12-28"
+  "signature": "c9da83469e55fb45",
+  "written": "2026-12-30"
 }

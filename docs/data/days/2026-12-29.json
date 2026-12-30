@@ -1,12 +1,14 @@
 {
   "date": "2026-12-29",
-  "headline": "Wet, windy stretch through Thursday, with Wednesday's low the main concern; drier Friday-Saturday.",
-  "summary": "A broad dip in the jet stream over the northeast Pacific keeps steering wet weather into western Washington. Rain in the lowlands and snow in the mountains continue, with gusty winds through Thursday. The main concern is Wednesday, when a compact low pressure system is expected to move north along the coast, though its exact track is still uncertain; a small shift could change where the strongest winds and heaviest showers land. Gusts could reach 45 to 55 mph on the coast and some foothills, and minor coastal flooding is possible at Wednesday and Thursday high tides. Snow may build in the Olympics, and heavy showers could bring snow down near Lake Crescent. Friday and Saturday look quieter, then a wetter system arrives Sunday, and the pattern stays active into early next week.",
-  "changes": "The afternoon update put more focus on a compact low on Wednesday whose track is uncertain, with stronger gusts expected. It also added a winter weather advisory for the Lake Crescent area and a flood watch for the Skokomish River.",
-  "signature": "00c8f55f2079f2a0",
+  "headline": "Wet, windy week continues; coastal windstorm Wednesday, brief Friday–Saturday break, wetter Sunday.",
+  "summary": "A large dip in high-altitude winds over the northeast Pacific, called an upper-level trough, keeps storms coming into western Washington, and it moves inland Friday night into Saturday. The main event is a compact but strong low-pressure system tracking north along the coast Wednesday. Its exact path is still uncertain, which will decide where the strongest winds land; gusts on the coast could reach 45 to 55 mph. Lowlands see rain and breezy conditions through Thursday, with heavy snow likely in the Olympics and possibly reaching low elevations near Lake Crescent. Minor coastal flooding at high tides continues through Thursday. Friday and Saturday look quieter, then a wetter system is expected Sunday, and the active pattern continues into early next week.",
+  "changes": "Compared with the afternoon discussion, the evening update dropped the storm watch for coastal waters and mentioned only a low chance of the strongest gusts, while still leaving Wednesday's track uncertain. The outlook for the Sunday system and early next week was largely unchanged.",
+  "signature": "1937387e87a75599",
   "discussions": [
     "AFDSEW_202612291100",
     "AFDSEW_202612291830",
-    "AFDSEW_202612292249"
+    "AFDSEW_202612292249",
+    "AFDSEW_202612300403",
+    "AFDSEW_202612300403_v2"
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "id": "AFDSEW_202612300403_v2",
+  "issued": "2026-12-30T04:03:00+00:00",
+  "headline": "Windy coast and Wednesday storm; brief Friday-Saturday break, then wetter weather Sunday.",
+  "summary": "A persistent pattern of Pacific storms is keeping western Washington wet and windy. The main concern this week is a compact low pressure system that moves north along the coast Wednesday. Forecasters are still unsure exactly how close it will track, and that will decide where the strongest winds and snow land. A broad upper-level trough, a large dip in the high-altitude winds, pushes inland Friday night into Saturday, bringing a brief break. Another wetter system arrives Sunday, and the active pattern continues into next week.\n\nFor most people, that means a wet, breezy stretch with rain in the lowlands. The windiest weather is on the coast Wednesday, with gusts possibly reaching 45 to 55 mph. Heavy snow is likely in the Olympics. Snow may briefly fall to low elevations on the Olympic Peninsula and in southwest Washington Wednesday night. High tides bring minor coastal flooding through Thursday, and that risk returns early next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Wind advisories have ended, but rain thickens as the next storm forms offshore.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "The storm moves up the coast, bringing the strongest coastal winds, minor coastal flooding at high tide, and heavy mountain snow.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday night through Thursday",
+      "what": "Showers become more intermittent and heavy, and snow may drop to low elevations on the Olympic Peninsula before melting quickly Thursday.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday night into Saturday",
+      "what": "A broad trough moves inland, with only light rain and mountain snow showers, followed by a brief dry spell Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into early next week",
+      "what": "A wetter system arrives Sunday, the active pattern continues, and coastal flood risk returns early next week.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the wet, active pattern will continue, but they are uncertain about the exact track and timing of Wednesday's storm, which controls where the strongest winds and snow fall, and gust estimates range from modest to 60 to 70 mph or more, with a low chance of the strongest gusts. Details for Sunday and next week are less certain, as the models still look to bring a wetter system in.",
+  "hazards": [
+    "Wind advisory for the northern and Grays Harbor coasts Wednesday morning through evening.",
+    "Coastal flood advisories for Puget Sound lowlands and the outer coast Wednesday morning, with minor flooding possible at high tides through Thursday.",
+    "Winter weather advisory for the Lake Crescent area on the Olympic Peninsula Wednesday evening through Thursday morning.",
+    "Flood watches for Olympic foothills, the Chehalis River valley, Olympia and southern Puget Sound, the Olympics, southern Hood Canal, and the Willapa and Black Hills through late Wednesday night.",
+    "River flood watch for the Skokomish River in Mason County, where the river is near action stage.",
+    "Gale warnings for coastal and inland waters Wednesday, with a brief storm-force gust possible on the coast.",
+    "Small craft advisories for coastal waters, the Strait, and Puget Sound."
+  ],
+  "glossary": [
+    {
+      "term": "Sting jet",
+      "definition": "A narrow, fast band of very strong wind that can form near the core of a storm, sometimes producing brief bursts of damaging gusts."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front that forms when a cold front catches up with a warm front, typically bringing steady rain and shifting winds to a storm system."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where snow falls. A lower snow level means snow can reach areas that normally only get rain."
+    },
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds, usually associated with unsettled weather at the surface as it moves through."
+    },
+    {
+      "term": "High-resolution guidance",
+      "definition": "Computer model output run on a finer grid, so it can show local details like terrain-driven gusts, though it is less reliable beyond a day or two."
+    }
+  ],
+  "calls": []
+}

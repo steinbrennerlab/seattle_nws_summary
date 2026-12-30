@@ -1,5 +1,5 @@
 {
-  "judged_through": "2026-12-20",
+  "judged_through": "2026-12-27",
   "credits": [
     {
       "category": "early",
@@ -336,6 +336,76 @@
       "id": "clear:AFDSEW_202612191208:3e50507a",
       "week": "2026-12-14",
       "awarded": "2026-12-23"
+    },
+    {
+      "category": "early",
+      "signer": "Felton",
+      "discussion": "AFDSEW_202612211117",
+      "issued": "2026-12-21T11:17:00+00:00",
+      "quote": "Snow levels will be below the passes making for another round of significant snow in the Cascades",
+      "claim": "Another round of significant snow is expected in the Cascades, with hard driving in the passes.",
+      "why": "Three days ahead, forecasters called for another round of significant Cascade snow Wednesday night into Thursday, and later discussions confirmed a storm with heavy mountain snow in the Cascades and Olympics.",
+      "id": "early:AFDSEW_202612211117:e9fa9dca",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
+    },
+    {
+      "category": "early",
+      "signer": "DM",
+      "discussion": "AFDSEW_202612231134",
+      "issued": "2026-12-23T11:34:00+00:00",
+      "quote": "This system looks to become negatively tilted as it approaches the area and deepen as models have a sub 960 mb low center developing offshore.",
+      "claim": "A Saturday system is expected to strengthen sharply offshore, which could bring strong gap winds in the Cascades and foothills early Saturday morning.",
+      "why": "Three days ahead, forecasters expected the Saturday system to deepen sharply into a very strong offshore low, and later discussions confirmed a deep low strengthening rapidly offshore and bringing strong winds and major coastal flooding Saturday.",
+      "id": "early:AFDSEW_202612231134:241c40fa",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
+    },
+    {
+      "category": "uncertainty",
+      "signer": "14",
+      "discussion": "AFDSEW_202612271041",
+      "issued": "2026-12-27T10:41:00+00:00",
+      "quote": "latest probabilistic NBM guidance indicating roughly a 45-50% chance of gusts approaching 45 mph along the gaps in the Cascades.",
+      "claim": "Tuesday's gusts near 45 mph in the Cascade gaps are roughly a coin flip.",
+      "why": "Forecasters called Tuesday's Cascade gap gusts near 45 mph roughly a coin flip, and the Dec 28 discussion said those gusts were trending less likely.",
+      "id": "uncertainty:AFDSEW_202612271041:03819ffb",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
+    },
+    {
+      "category": "uncertainty",
+      "signer": "JD",
+      "discussion": "AFDSEW_202612240439",
+      "issued": "2026-12-24T04:39:00+00:00",
+      "quote": "Ensembles show upper ridging building over the interior Pacific Northwest late Sunday into Monday, potentially bringing a brief period of drier conditions.",
+      "claim": "A ridge building over the interior may bring a brief drier period, though this is not certain.",
+      "why": "Forecasters doubted the brief drier spell from a ridge late Sunday into Monday, and later discussions showed Sunday cloudy with rain west of Puget Sound and a cold front bringing rain on Monday.",
+      "id": "uncertainty:AFDSEW_202612240439:4f4efaa3",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
+    },
+    {
+      "category": "clear",
+      "signer": "Felton",
+      "discussion": "AFDSEW_202612262242",
+      "issued": "2026-12-26T22:42:00+00:00",
+      "quote": "Surface low offshore much weaker this time, around 990 mb versus around 955 mb early Saturday morning, but the surface pressure is higher in Eastern Washington.",
+      "why": "It explains why the foothills get windy again even though the offshore storm is much weaker: higher pressure east of the Cascades still pushes air through the gaps.",
+      "id": "clear:AFDSEW_202612262242:8fba6b34",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
+    },
+    {
+      "category": "clear",
+      "signer": "DM",
+      "discussion": "AFDSEW_202612261041",
+      "issued": "2026-12-26T10:41:00+00:00",
+      "quote": "A broad upper-level trough over the NE PAC continues to hurl system after system at the US west coast including the PNW.",
+      "why": "It names the large-scale pattern behind the whole stormy week in one plain sentence.",
+      "id": "clear:AFDSEW_202612261041:a97cfee8",
+      "week": "2026-12-21",
+      "awarded": "2026-12-30"
     }
   ]
 }

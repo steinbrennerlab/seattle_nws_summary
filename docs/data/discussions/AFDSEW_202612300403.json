@@ -1,0 +1,65 @@
+{
+  "id": "AFDSEW_202612300403",
+  "issued": "2026-12-30T04:03:00+00:00",
+  "headline": "Wet, windy weather continues, with a coastal windstorm Wednesday and a brief break Friday and Saturday.",
+  "summary": "A large dip in the high-altitude winds, called an upper-level trough, sits over the northeast Pacific and is finally moving inland. Keeping the pattern active, a compact but strong low-pressure system tracks north along the Washington coast on Wednesday, bringing a focused burst of wind. Forecasters expect a brief lull Friday and Saturday, then a wetter system on Sunday and an active pattern into early next week.\n\nFor most people, this means rain and breezy conditions in the lowlands, with the strongest wind on the coast. Wind eased in the Cascade foothills this evening. Snow is likely in the Olympics and could briefly reach low elevations near Lake Crescent. Minor coastal flooding is possible at high tides through Thursday, and that risk returns early next week.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Rain thickens and wind eases after the earlier gusts, with a new system taking shape offshore.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday",
+      "what": "A low-pressure system tracks north along the coast, bringing strong gusts and minor coastal flooding at high tide.",
+      "source": "short_term"
+    },
+    {
+      "when": "Wednesday evening through Thursday",
+      "what": "Showery, heavy rain may push snow levels down to near sea level in the Olympics and southwest Washington, then snow melts quickly.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday and Saturday",
+      "what": "Mostly quiet, with some light rain in the lowlands and light snow showers in the mountains, and a dry break Saturday.",
+      "source": "long_term"
+    },
+    {
+      "when": "Sunday into early next week",
+      "what": "A wetter system returns, the active pattern resumes, and the coastal flood risk comes back.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are confident that the wind and rain will arrive and that the pattern will stay active, but they are unsure of Wednesday's exact track and timing, which controls where the strongest gusts land and how strong they get.",
+  "hazards": [
+    "Wind Advisory Wednesday morning through evening for the Grays Harbor and northern Washington coasts.",
+    "Coastal Flood Advisory early Wednesday for Puget Sound, Seattle, and Everett areas, and a separate one early Wednesday for the Grays Harbor and northern coast.",
+    "Flood Watch through late Wednesday night for the Olympics, Chehalis Valley, Southern Puget Sound, and Hood Canal areas.",
+    "Winter Weather Advisory Wednesday evening through Thursday morning for the Lake Crescent area on US 101.",
+    "Flood Watch for the Skokomish River in Mason County, which is near minor flood stage and could rise with more rain.",
+    "Gale warnings and small craft advisories for the coastal, Strait, and Puget Sound waters through Wednesday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds that steers weather systems and often brings unsettled weather at the surface below."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front formed when a cold front catches up with a warm front, usually at the center of a mature low-pressure system."
+    },
+    {
+      "term": "Sting jet",
+      "definition": "A narrow, fast band of very strong wind that can form near the center of an intense low-pressure system and cause brief bursts of storm-force gusts."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure aloft, usually bringing drier and calmer weather."
+    }
+  ],
+  "calls": []
+}

@@ -1,11 +1,10 @@
 {
   "date": "2026-11-25",
   "headline": "Strong storm brings wind, rain, and coastal flooding through Thursday; brief weekend break.",
-  "summary": "A strong storm system is moving in from the Pacific tonight, with a front bringing widespread rain and wind to western Washington through Thursday. A weaker system follows Friday, then a weak area of high pressure aloft brings a brief break this weekend, with mostly dry weather expected. The active pattern returns next week, though forecasters are less sure of the details. For most people, that means a wet, windy night and Thursday. The strongest gusts, up to around 60 mph, are likely on the outer coast, with strong winds in the Puget Sound lowlands too. Coastal flooding is the main concern as high tides, storm surge, and big waves combine, mostly around Thursday morning. The northern Cascades could see significant snow.",
-  "changes": "Later updates raised the expected peak gusts on the outer coast to around 60 mph, from 50 to 55 mph earlier. Models also came to agree well on the weekend break, which forecasters had described as less certain in the morning.",
-  "signature": "44875acea892a0a2",
+  "summary": "A busy Pacific storm track keeps sending systems into western Washington. A strong cold front, the boundary where warm, moist air meets colder air, brings widespread rain and wind tonight, moving through by Thursday. Gusts could reach about 60 mph on the outer coast, with strong winds across the Puget Sound lowlands too. High tides, storm surge, and big waves threaten coastal flooding, mostly around Thursday morning. A weaker system brings lighter showers Friday. A weak ridge of high pressure, an area of high pressure high in the atmosphere, builds over the Northwest this weekend for a brief, mostly dry break. The pattern turns active again next week, with less certainty about the details. The Skokomish River may reach moderate flood stage, the Northern Cascades could see significant snow, and heavy rain could trigger landslides on the Bear Gulch burn scar on the Olympic Peninsula.",
+  "changes": "Compared with the morning, forecasters now expect stronger coastal gusts, up to about 60 mph, a higher Skokomish River flood risk, and more confidence in the weekend break. The evening discussion said the forecast was on track with no updates needed.",
+  "signature": "ad23f8a5516d7a61",
   "discussions": [
-    "AFDSEW_202611251003",
     "AFDSEW_202611251804",
     "AFDSEW_202611252324",
     "AFDSEW_202611260340"

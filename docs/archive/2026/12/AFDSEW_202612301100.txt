@@ -1,0 +1,242 @@
+FXUS66 KSEW 301100
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+300 AM PST Wed Dec 30 2026
+
+.SYNOPSIS...
+Active weather continues across western Washington today as
+a low pressure system swings by western Washington and pushes
+another frontal system through the region. Gusty winds, lowland
+rain, mountain snow, and coastal flooding impacts will continue
+across the area into Thursday. A brief break in the weather is 
+expected Friday into Saturday, before the active weather pattern
+returns on Sunday and persists into early next week. 
+
+&&
+
+.SHORT TERM /TODAY THROUGH FRIDAY/...
+Active weather will continue across western Washington today
+into Thursday as the attention now turns to a compact low 
+pressure system developing offshore. A 975 mb low will track 
+northward along the coast this afternoon and evening and will 
+swing another frontal system across western Washington. Latest 
+guidance does still show some uncertainty in regards to the 
+exact track of the system this afternoon and evening, so will 
+need to closely monitor the wind forecast, particularly along 
+the Pacific coast and across the coastal waters. In addition to 
+wind, expect another round of lowland rain and mountain snow 
+across the area today, in addition to another round of coastal 
+flooding. Isolated thunderstorms will be possible this afternoon
+and evening, primarily along the coast. With showers persisting
+into Thursday and becoming more convective in nature, any 
+heavier shower activity could temporarily drive snow levels down
+between 500-1000 ft or lower. This may result in some light 
+lowland snow accumulations along US-101 early Thursday, most 
+notably near Lake Crescent. 
+
+For simplicity, the main hazards expected across the area 
+through Thursday have been highlighted below:
+
+Wind: While there is still some uncertainty with the track of 
+the system this afternoon and evening, expect southeasterly 
+winds to start to pick up along the coast this morning. At this
+time, the most likely scenario highlights sustained winds between
+20-30 mph along the coast (and 30-40 mph over the waters), with
+gusts to 55 mph. Winds will also pick up across the interior 
+this afternoon, with sustained winds expected to be between 
+15-25 mph, with gusts to 35 mph for areas along Puget Sound. 
+Winds will be stronger for areas north of Admiralty Inlet, where
+winds will pick up to 20-30 mph, with gusts to 45 mph possible.
+Winds will peak this afternoon before gradually easing tonight.
+Will need to monitor the winds closely through the day as this 
+system evolves, however, as the latest REFS guidance indicates a
+35-45% chance of gusts exceeding 60 mph across portions of the 
+coast and coastal waters this afternoon and evening. 
+
+Thunderstorms: Isolated thunderstorms will be possible along the
+coast, primarily this afternoon and evening as the airmass becomes
+increasingly unstable. The main hazards with any storms that do
+develop will be lightning, small hail, gusty winds, and brief 
+heavy downpours. Convective shower activity will continue into 
+Thursday. 
+
+Snow: Snow levels across western Washington will primarily 
+remain between 2000-3000 feet today, before falling to 
+1000-2000 feet overnight into Thursday morning. The bulk of the
+moisture with this incoming system remains focused on the 
+Olympics, with Hurricane Ridge likely to see snowfall totals 
+between the 6-9 inch range. Higher snowfall amounts between 1-2
+feet will be possible across the tallest peaks of the Olympics 
+through Thursday afternoon. Lighter snowfall accumulations are 
+expected for the Cascades, with the passes primarily expecting 
+to see 1-3 inches of snow with this system. Areas around Mt 
+Baker and Mt Rainier will see some higher totals, though 
+generally expect the higher peaks to see between 6-10 inches of
+new snow.
+
+Precipitation will become more showery and convective in nature
+later today and could persist into Thursday. May see some of 
+the heavier activity temporarily drive snow levels down to 
+500-1000 feet (or even slightly lower) across the Olympic 
+Peninsula and southwest Washington. At this time, the probability
+of accumulating snow in this elevation range still appears to 
+be the highest near Lake Crescent, with the REFS highlighting a 
+30-40% chance of seeing 1 inch of snowfall. A Winter Weather 
+Advisory remains in effect for this area through Thursday
+morning. Isolated impacts cannot be ruled out in areas such as 
+the Willapa Hills, Black Hills, and elevated areas along the 
+Hood Canal (e.g. Lake Cushman). Any snow accumulations are 
+likely to melt quickly on Thursday. 
+
+Coastal Flooding: Additional rounds of minor coastal flooding 
+will remain possible for the majority of the Washington coastlines
+during high tides both today and on Thursday. Even though the 
+peak of the astronomical tides has passed, expect lower pressure
+in the area and surge to hold water levels higher. 
+
+Shower activity along the Olympic Peninsula will gradually 
+decrease in coverage Thursday night into Friday, bringing a
+brief break in the active weather pattern to western Washington.
+The upper trough that was situated over the NE Pacific will 
+gradually push inland along the west coast, but will not bring
+any sensible weather impacts to western Washington. 
+
+&&
+
+.LONG TERM /FRIDAY NIGHT THROUGH TUESDAY/...
+A brief transient ridge will move across the area on Saturday,
+allowing for most of the day to remain dry. A wetter system will
+quickly follow on its heels and looks to move into the area by
+late Saturday into Sunday. The pattern will remain active heading
+into early next week, with additional systems expected to move
+into western Washington Monday into Tuesday. The coastal flood 
+risk will reach a relative minimum Friday through Sunday,
+however a return to more active weather and elevated tides will
+bring a return to the coastal flood risk by early next week.
+
+14
+
+&&
+
+.AVIATION...
+South to southwest flow aloft throughout the upcoming TAF period. A 
+mix of VFR/MVFR has been observed so far this morning. This trend 
+will persist before conditions trend more widespread VFR by midday. 
+Areas of MVFR in rain will redevelop along the coast toward 00Z 
+Thursday as the next system approaches the area. Low-end VFR is 
+favored overnight into Thursday morning. Can'r rule out MVFR 
+conditions under showers. Gusty easterly surface winds will increase 
+once again along the coast after 15Z Wednesday with gusts of 30 to 
+40 knots expected Wednesday afternoon. Gusts to 20-30 kt expected 
+elsewhere. 
+
+KSEA...MVFR cigs with ongoing shower activity. Precipitation will 
+diminish Wednesday as the morning progress with ceilings lifting 
+back to VFR toward 15Z. Rain will increase once again with ceilings 
+falling back to near low-end VFR to MVFR thresholds at times near 
+00Z Thursday. Surface winds south-southeasterly 5 to 10 kt. Winds 
+will back E/NE for a period Wednesday morning before veering 
+southerly and becoming gusty to 20-25 kt at times Wednesday 
+afternoon then diminishing after 02-03z. More sustained MVFR 
+expected overnight into Thursday morning. 
+
+41
+
+&&
+
+.MARINE...
+A deepening surface low is expected to brush the Washington coastal 
+waters Wednesday afternoon and evening as the associated occlusion 
+sweeps northward across the area. This will produce solid gale 
+conditions across the coastal waters, the strait, and northern 
+portions of the interior waters. Bent-back occlusion or a "sting 
+jet" associated with the core of this system may generate storm 
+force wind for a short period over the coastal waters early 
+Wednesday evening. Broad weak troughing will remain over the area 
+Thursday into Friday for a likely continuation of headlines over the 
+coastal waters. Weak high pressure will produce briefly quieter 
+conditions Friday night into early Saturday before another vigorous 
+frontal system sweeps across the waters over the weekend. 
+
+Seas will remain well above 10 feet into Friday, topping out around 
+18-22 ft this afternoon before falling to 12-16 overnight. They may 
+briefly subside early in the weekend before building again as active 
+weather resumes by Sunday.
+
+41
+
+&&
+
+.HYDROLOGY...
+Additional rainfall over the south slopes of the Olympics has 
+pushed the Skokomish River back into Minor flood stage overnight.
+While the river may crest and recede back below flood stage 
+later today, expect the river to hover within the vicinity of 
+flood stage through Thursday due to the combination of intermittent
+rain and snowmelt. Drier conditions Friday and Saturday will
+allow for the river to briefly recede, before additional systems
+arriving next week are forecast to bring the river back into 
+flood stage.
+
+Elsewhere, river flooding is not expected over the next 7 days. 
+
+14
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory from 7 AM this morning to 1 PM PST this 
+     afternoon for City of Seattle-Downtown Everett / 
+     Marysville Area-Eastern Kitsap County-Eastern Strait of 
+     Juan de Fuca-Island County-Lowlands of Pierce and 
+     Southern King Counties-Lowlands of Western Skagit and 
+     Northwestern Snohomish Counties-Lowlands of Western 
+     Whatcom County-Northern Hood Canal-Olympia and Southern 
+     Puget Sound-Port Townsend Area-San Juan County-Shoreline 
+     / Lynnwood / South Everett Area-Southern Hood Canal.
+
+     Winter Weather Advisory from 7 PM this evening to 10 AM PST 
+     Thursday for Lake Crescent Area Including US 101-Olympics.
+
+     Coastal Flood Advisory until 7 AM PST this morning for Grays 
+     Harbor County Coast-Northern Washington Coast.
+
+     Wind Advisory from 10 AM this morning to 10 PM PST this 
+     evening for Grays Harbor County Coast-Northern Washington 
+     Coast.
+
+PZ...Small Craft Advisory until 10 PM PST this evening for Grays 
+     Harbor Bar.
+
+     Gale Warning from 7 AM this morning to 10 PM PST this evening 
+     for Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From Cape Flattery To James 
+     Island Out 10 Nm-Coastal Waters From James Island To 
+     Point Grenville 10 To 60 Nm-Coastal Waters From James 
+     Island To Point Grenville Out 10 Nm-Coastal Waters From 
+     Point Grenville To Cape Shoalwater 10 To 60 Nm-Coastal 
+     Waters From Point Grenville To Cape Shoalwater Out 10 Nm-
+     West Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Warning from 10 AM this morning to 10 PM PST this evening 
+     for Admiralty Inlet-Central U.S. Waters Strait Of Juan De 
+     Fuca-East Entrance U.S. Waters Strait Of Juan De Fuca-
+     Northern Inland Waters Including The San Juan Islands.
+
+     Small Craft Advisory from 10 AM this morning to 10 PM PST this 
+     evening for Puget Sound and Hood Canal.
+
+     Small Craft Advisory until 7 AM PST this morning for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm.
+
+&&
+
+$$
