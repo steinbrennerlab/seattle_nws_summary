@@ -1,0 +1,89 @@
+{
+  "id": "AFDSEW_202612302314",
+  "issued": "2026-12-30T23:14:00+00:00",
+  "headline": "Showers and coastal wind fade by Friday; a busy stretch of systems returns next week.",
+  "summary": "A deep low-pressure system far off the coast is moving north, pulling a front called an occluded front across western Washington. It sits beneath a large pocket of cold air high in the atmosphere, which keeps showers and mountain snow going. After a brief high-pressure ridge brings drier weather Saturday, the forecast shows a series of weather systems moving in from the Pacific starting Saturday night and continuing into next week.\n\nTonight brings showers, a slight chance of thunder on the coast, and snow in the Olympics and North Cascades. Strong winds on the coast and flooding along the shorelines and rivers continue into Thursday. The lowlands should be mostly cloudy through the end of the week, with mid-40s highs and cold nights, and the mountains will stay near or below freezing. The most notable system looks to be Tuesday and Wednesday, which could bring widespread gusty winds and heavy mountain snow.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers and mountain snow continue, with strong winds on the coast and snow down to low-hill levels in the Olympics.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Showers taper off, but coastal flooding and river flooding continue and coastal winds linger.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Mostly cloudy and mostly dry, with a chance for a few peeks of sun, and the coldest night of the stretch.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A brief ridge of high pressure brings a drier start to the weekend before new systems arrive Saturday night.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "The strongest of the coming systems could bring widespread gusty winds and heavy mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about tonight through Friday, but less sure about the details of the systems next week, since the models still differ on the exact timing and strength of each one.",
+  "hazards": [
+    "Wind advisory for the Pacific coast of Grays Harbor County and the northern coast until 10 PM tonight, with gusts of 45 to 50 mph.",
+    "Winter weather advisory for the Olympics, including Lake Crescent and US 101, from 7 PM tonight to 10 AM Thursday, with 3 to 4 inches of snow possible.",
+    "Coastal flood advisory for Puget Sound, the Strait of Juan de Fuca, and low-lying shorelines through Thursday, with water 2 to 3 feet above ground in some spots.",
+    "The Skokomish River is running near flood stage and is expected to stay there through Thursday.",
+    "Gale warnings on many coastal and inland marine waters tonight, and small craft advisories for Puget Sound and Hood Canal."
+  ],
+  "glossary": [
+    {
+      "term": "Occluded front",
+      "definition": "A front that has merged with another front in a storm, usually a sign that the storm is aging. It often brings steady rain and clouds."
+    },
+    {
+      "term": "Upper-level low",
+      "definition": "A cold, low-pressure area high in the atmosphere that helps keep storms active near the ground below it."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure in the upper atmosphere, usually linked to drier, calmer weather at the surface."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere, usually linked to unsettled weather and storms at the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. It can drop quickly when cold air moves in behind a front."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A series of weather systems is expected to move through the region starting Saturday night and continuing into next week.",
+      "about": "Saturday night through next week",
+      "stance": "expected",
+      "quote": "The pattern becomes active again, beginning Saturday night and continuing into next week as a series of troughs will move through the region.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Tuesday and Wednesday system appears to be the most impactful, with possible widespread gusty winds and heavy mountain snow.",
+      "about": "Tuesday and Wednesday",
+      "stance": "possible",
+      "quote": "The most impactful of these systems at this time appears to be the Tuesday and Wednesday system, where there is potential for widespread gusty winds and impactful mountain snow.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Models expect little or no snow in the lowlands, though there is a small chance of up to an inch in a few spots such as Forks and Hoodsport.",
+      "about": "Tonight through Thursday",
+      "stance": "doubtful",
+      "quote": "However, the models keep the expected snow amounts to a trace or near 0.",
+      "source": "short_term",
+      "signer": "HPR"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 {
   "date": "2026-12-30",
-  "headline": "Wet, windy storm through Thursday; brief Friday-Saturday break, then rain returns Sunday.",
-  "summary": "A low pressure system is moving north along the coast, pulling a frontal system across western Washington. It is one of a run of Pacific storms keeping the region active. Through Thursday, expect gusty wind, steady lowland rain, and snow in the mountains. The strongest gusts, around 45 mph, are expected along the coast and in northern Puget Sound. Forecasters are less sure where the low will track, and that could bring stronger coastal gusts. Snow may briefly reach low elevations near Lake Crescent early Thursday. A ridge of high pressure, a temporary area of higher air pressure, brings drier weather Friday and a mostly dry Saturday. A wetter system arrives late Saturday into Sunday, with rain and wind returning, and the active pattern continues into early next week. Coastal flooding may return at high tide.",
-  "changes": "The late-morning discussion added specific numbers: gusts near 45 mph, possibly over 60 mph if the low's track shifts, and a foot or two of snow on the Olympic peaks. It also dropped the earlier mention of the Skokomish River hovering near flood stage.",
-  "signature": "0aadfc894cf1902c",
+  "headline": "Showers and coastal wind fade by Friday; a busy stretch of systems returns next week.",
+  "summary": "A deep low far offshore is moving north, pulling an occluded front across western Washington. That front sits under a pocket of cold air high in the atmosphere, which keeps showers and mountain snow going. Strong coastal winds and shoreline and river flooding continue into Thursday. A brief ridge of high pressure, an area of higher air pressure that usually means drier weather, brings a mostly dry Saturday. A series of Pacific systems follows from Saturday night, with the most notable expected Tuesday and Wednesday, possibly bringing widespread gusty winds and heavy mountain snow. Models still disagree on timing and strength, so details next week are uncertain. Lowlands stay mostly cloudy with mid-40s highs through Friday.",
+  "changes": "The afternoon update put more emphasis on a notable Tuesday and Wednesday system with possible heavy mountain snow, rather than the Sunday rain the morning updates highlighted. It also noted that the models disagree on the details of next week's systems.",
+  "signature": "2b2e561417c0a41d",
   "discussions": [
     "AFDSEW_202612301100",
-    "AFDSEW_202612301905"
+    "AFDSEW_202612301905",
+    "AFDSEW_202612302314"
   ]
 }
