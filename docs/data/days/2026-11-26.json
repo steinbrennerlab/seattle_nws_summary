@@ -1,11 +1,10 @@
 {
   "date": "2026-11-26",
-  "headline": "Light rain Friday, a mostly dry Saturday, then rain returns Sunday and next week.",
-  "summary": "The strong storm that brought heavy rain to the coast is winding down. A weaker system arrives Friday, bringing light rain to the lowlands and light snow to the mountains, with a few inches possible over the passes. A ridge of high pressure, a stretch of air that usually means dry weather, builds in for the weekend, bringing a mostly dry Saturday. Rain returns Sunday and Monday as the ridge breaks down and storms move in from the Pacific. Winds ease, but high tides keep coastal flooding a concern through the weekend and into next week. Forecasters are fairly confident through Saturday, but uncertain about next week, especially where Monday's low will track, since computer models disagree.",
-  "changes": "Earlier discussions flagged a possible strong offshore storm Sunday night that could affect holiday travel, but later ones no longer mention it. They instead describe next week's systems as not expected to be strong.",
-  "signature": "e77151115b108781",
+  "headline": "Light rain Friday, a dry Saturday, then wetter weather returns Sunday and into next week.",
+  "summary": "A strong storm that brought heavy rain to the coast and raised rivers is winding down. A ridge of high pressure, a stretch of air that tends to bring dry weather, builds in for the weekend, giving western Washington a short break. Friday still brings light rain to the lowlands and light snow in the mountains, with a few inches possible over the passes, and the northern Cascades could get a bit more snow overnight. Saturday should be mostly dry. Rain returns by Sunday and Monday as the ridge breaks down and a series of weather systems moves in from the Pacific. Forecasters are fairly confident about Friday and the weekend, but less sure about next week, because the European and GFS computer models disagree on the path of Monday's storm. Winds ease, but high tides keep coastal flooding a concern through the weekend and into next week.",
+  "changes": "The later discussion adds a coastal flood advisory for much of the Seattle area and Puget Sound lowlands Friday morning, and it no longer mentions the earlier possible brief break on Wednesday. It also gives a clearer timing for the return of rain, saying it arrives by Sunday.",
+  "signature": "eab617146eed4bda",
   "discussions": [
-    "AFDSEW_202611261648",
     "AFDSEW_202611270018",
     "AFDSEW_202611270331"
   ]

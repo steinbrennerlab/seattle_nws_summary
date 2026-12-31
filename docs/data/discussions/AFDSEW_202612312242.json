@@ -1,0 +1,87 @@
+{
+  "id": "AFDSEW_202612312242",
+  "issued": "2026-12-31T22:42:00+00:00",
+  "headline": "Quiet Friday and Saturday, then a wet, windy stretch from Sunday into next week.",
+  "summary": "Forecasters are watching a storm trough over the Pacific that is moving north into Canada, which brings lingering showers through Friday. A ridge of high pressure then gives a brief, dry, cool break on Saturday. Behind it, a pattern resembling an atmospheric river, a narrow band of moist air streaming in from the Pacific, takes shape Sunday and stays active into next week, with several systems following one another.\n\nFriday will be cloudy with showers tapering off. Saturday morning will be the coldest, with lowland temperatures near freezing and possibly fog or frost. From Sunday on, expect steady rain on the coast, mountain snow in the Olympics and Cascades, gusty winds, and the wettest system arriving Tuesday into Wednesday. Coastal flooding is likely to build with the highest tides on Thursday, and the Skokomish River is expected to flood again early next week.",
+  "timeline": [
+    {
+      "when": "Friday",
+      "what": "Showers taper off through the day, but skies stay overcast as the trough passes.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "The driest and coolest morning, with lowland temperatures near freezing and possible fog or frost.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "The first system brings breezy winds, steady coastal rain, and the most snow to the Olympics.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Another system brings more rain inland, heaviest in the Olympics, and a slight chance of thunder on the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday into Wednesday",
+      "what": "The wettest system of the week, with rising rivers, more mountain snow, and widespread gusty winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident an active, wet pattern sets in from Sunday, but the tracks and strength of the systems still differ between models, so the details are uncertain until the models agree more.",
+  "hazards": [
+    "Small craft advisories for coastal and Strait waters, most ending tonight through Friday evening.",
+    "Coastal flooding expected to pick up starting Sunday, with the highest tides on Thursday.",
+    "The Skokomish River is expected to rise well above moderate flood stage around midweek."
+  ],
+  "glossary": [
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure in the upper atmosphere, often bringing clouds and showers as it passes."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure, usually bringing drier and calmer weather as it passes."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A narrow, long band of concentrated moisture moving from the subtropical Pacific toward the coast, often producing heavy rain and mountain snow."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensembles",
+      "definition": "Many runs of a computer forecast model with slightly different starting conditions, used to gauge how confident forecasters can be."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "An atmospheric river-like pattern is expected to set up from Sunday into next week, keeping the weather active.",
+      "about": "Sunday into next week",
+      "stance": "expected",
+      "quote": "An atmospheric river-like pattern is expected to take shape with the jet undercutting an upper level low centered over the north Pacific.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Tuesday into Wednesday system looks like the wettest of the week and could push area rivers higher.",
+      "about": "Tuesday into Wednesday",
+      "stance": "possible",
+      "quote": "The Tuesday into Wednesday system will be the wettest of the systems next week, with potential for rises on area rivers",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Details of the systems next week are not settled, and the forecast may change as models converge.",
+      "about": "Sunday into next week",
+      "stance": "uncertain",
+      "quote": "Stay tuned to the forecast as more details will be known as models come to more of an agreement.",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}
