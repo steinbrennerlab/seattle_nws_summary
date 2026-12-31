@@ -1,0 +1,92 @@
+{
+  "id": "AFDSEW_202612310412",
+  "issued": "2026-12-31T04:12:00+00:00",
+  "headline": "Showers and mountain snow ease Thursday and Friday; an active pattern returns next week.",
+  "summary": "Low pressure far offshore is lifting north, while a trough pushes an occluded front across western Washington. That system is moving away, and a brief ridge should dry things out Saturday. After that, a series of troughs keeps the pattern active into next week.\n\nFor most people, this means breezy, showery weather easing through Thursday, with coastal flooding continuing into Thursday and snow in the Olympics and North Cascades. Friday should be the best day for some sun and the coldest night. Lowland highs run in the mid 40s. The Tuesday and Wednesday system could bring gusty winds and mountain snow.",
+  "timeline": [
+    {
+      "when": "Tonight",
+      "what": "Showers continue and winds ease, with snow in the Olympics and North Cascades and coastal flooding ongoing.",
+      "source": "short_term"
+    },
+    {
+      "when": "Thursday",
+      "what": "Showers shift mostly to the coast and Olympic Peninsula, and coastal flooding continues through the morning.",
+      "source": "short_term"
+    },
+    {
+      "when": "Friday",
+      "what": "Precipitation winds down, leaving the best chance of sun this week and a cold night ahead.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A brief ridge brings a drier start to the weekend before the pattern turns active again.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "The most impactful system of the period could bring widespread gusty winds and mountain snow.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident about the dry spell around Friday and Saturday and the active pattern that follows. They are less certain about the Tuesday and Wednesday system, which is described as appearing most impactful at this time, and about snow in the lowlands, where amounts are expected to be a trace to near zero.",
+  "hazards": [
+    "Coastal flood advisory through 1 PM Thursday for Seattle, Puget Sound, and Strait of Juan de Fuca shorelines, with 2 to 3 feet of water over low-lying areas.",
+    "Winter weather advisory for the Lake Crescent area on the Olympic Peninsula until 10 AM Thursday, with 3 to 4 inches of snow possible.",
+    "Wind advisory on the Pacific Coast for gusts of 45 to 50 mph.",
+    "Gale warning for coastal waters until 10 PM tonight, and small craft advisories for Puget Sound, the Strait, and coastal waters through Thursday."
+  ],
+  "glossary": [
+    {
+      "term": "Occluded front",
+      "definition": "A weather front that forms when a cold front catches up to a warm front, often bringing showers and changing winds as it passes."
+    },
+    {
+      "term": "Upper-level low",
+      "definition": "A low-pressure area high in the atmosphere that helps drive storms and cooler air at the surface."
+    },
+    {
+      "term": "Trough",
+      "definition": "An elongated area of low pressure, often bringing unsettled weather as it moves through."
+    },
+    {
+      "term": "Ridge",
+      "definition": "An elongated area of high pressure that usually brings drier, calmer weather."
+    },
+    {
+      "term": "Ensemble models",
+      "definition": "Groups of weather model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    },
+    {
+      "term": "Flood stage",
+      "definition": "The river level at which flooding begins to affect the surrounding area."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "A series of weather systems will move through the region starting Saturday night and continuing into next week.",
+      "about": "Saturday night through next week",
+      "stance": "expected",
+      "quote": "The pattern becomes active again, beginning Saturday night and continuing into next week as a series of troughs will move through the region.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Tuesday and Wednesday system may be the most impactful of the coming systems, with gusty winds and mountain snow.",
+      "about": "Tuesday and Wednesday",
+      "stance": "possible",
+      "quote": "The most impactful of these systems at this time appears to be the Tuesday and Wednesday system, where there is potential for widespread gusty winds and impactful mountain snow.",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Skokomish River is expected to climb back above flood stage as new systems arrive.",
+      "about": "Tuesday and beyond",
+      "stance": "expected",
+      "quote": "additional disturbances arriving next week are expected to bring another climb well into flood stage Tuesday and beyond.",
+      "source": "long_term",
+      "signer": "18"
+    }
+  ]
+}

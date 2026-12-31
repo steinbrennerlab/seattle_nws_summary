@@ -1,12 +1,13 @@
 {
   "date": "2026-12-30",
-  "headline": "Showers and coastal wind fade by Friday; a busy stretch of systems returns next week.",
-  "summary": "A deep low far offshore is moving north, pulling an occluded front across western Washington. That front sits under a pocket of cold air high in the atmosphere, which keeps showers and mountain snow going. Strong coastal winds and shoreline and river flooding continue into Thursday. A brief ridge of high pressure, an area of higher air pressure that usually means drier weather, brings a mostly dry Saturday. A series of Pacific systems follows from Saturday night, with the most notable expected Tuesday and Wednesday, possibly bringing widespread gusty winds and heavy mountain snow. Models still disagree on timing and strength, so details next week are uncertain. Lowlands stay mostly cloudy with mid-40s highs through Friday.",
-  "changes": "The afternoon update put more emphasis on a notable Tuesday and Wednesday system with possible heavy mountain snow, rather than the Sunday rain the morning updates highlighted. It also noted that the models disagree on the details of next week's systems.",
-  "signature": "2b2e561417c0a41d",
+  "headline": "Showers ease Thursday; drier Friday and Saturday, then an active pattern next week.",
+  "summary": "A low-pressure system far offshore is lifting north and pulling an occluded front across western Washington, bringing showers and mountain snow. Breezy winds and coastal flooding at high tide linger into Thursday. Friday should be the best day, with some sun, mid-40s lowland highs, and the coldest night. A brief ridge of high pressure, an area of higher air pressure, keeps Saturday mostly dry. A series of Pacific systems follows, with Tuesday and Wednesday looking most notable for gusty winds and heavy mountain snow. Forecasters are fairly confident in the dry spell but less sure about next week's details, since computer models still differ on timing and strength.",
+  "changes": "The 11 AM discussion raised the possibility of coastal gusts over 60 mph, but later discussions described advisory-level gusts of 45 to 50 mph. The evening discussion also singled out Tuesday and Wednesday as the most notable system next week.",
+  "signature": "18bab6ef6688db32",
   "discussions": [
     "AFDSEW_202612301100",
     "AFDSEW_202612301905",
-    "AFDSEW_202612302314"
+    "AFDSEW_202612302314",
+    "AFDSEW_202612310412"
   ]
 }

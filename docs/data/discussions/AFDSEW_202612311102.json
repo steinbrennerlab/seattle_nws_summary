@@ -1,0 +1,80 @@
+{
+  "id": "AFDSEW_202612311102",
+  "issued": "2026-12-31T11:02:00+00:00",
+  "headline": "Quiet, cloudy Friday, then a wet, breezy stretch from Sunday through next week.",
+  "summary": "Forecasters are watching a large, cold dip in the upper atmosphere, called an upper-level trough, sitting offshore with the jet stream aimed at California. That trough moves inland Friday night, giving us a brief break under a weak ridge of high pressure on Saturday. Then a series of storm systems from the Pacific arrives starting Saturday night and keeps coming through early next week.\n\nThrough Friday, expect gray skies, highs in the 40s, and a few showers mostly west of Puget Sound. Saturday night brings a well-organized system with rain and snow in the mountains, and a chance of mixed precipitation near Hood Canal. Sunday and Monday bring more rain and mountain snow, with some windy spells possible. January starts wet, and highs climb into the 50s by Tuesday and Wednesday.",
+  "timeline": [
+    {
+      "when": "Today through Friday",
+      "what": "Mostly cloudy with a few showers, mostly west of Puget Sound, and highs in the 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A brief break as a weak ridge of high pressure passes, with clouds increasing through the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night into Monday",
+      "what": "A well-organized system brings rain and mountain snow, followed by a trailing front with more rain and possibly windy conditions.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday and Wednesday",
+      "what": "More fronts bring rain and snow levels above the passes, with highs warming into the 50s.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the overall pattern of repeated systems arriving from the Pacific, but they are less sure of details like how low snow levels drop Saturday night near Hood Canal and how strong the winds get Sunday night into Monday.",
+  "hazards": [
+    "Coastal flood advisory for inland waters, ending this afternoon, with flooding likely easing Friday",
+    "Winter weather advisory for the Lake Crescent area in the Olympics, until 10 AM today",
+    "Small craft advisories for coastal and Strait of Juan de Fuca waters, mostly ending by Friday morning or afternoon",
+    "Possible wind advisory for the Northwest Interior around Monday afternoon and evening",
+    "Skokomish River expected to rise well above flood stage Tuesday through Wednesday"
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the upper atmosphere where air pressure is low and the air is typically cooler. Troughs often help create clouds, showers, and storms at the surface."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow river of wind high in the atmosphere. Storm systems tend to follow it, so its position guides where weather goes."
+    },
+    {
+      "term": "Ridge of high pressure",
+      "definition": "An area where the upper atmosphere bulges upward, usually bringing drier and calmer weather to the surface."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain. When it sits below the mountain passes, snow is expected there."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Saturday night's system could bring a mix of rain and snow near Hood Canal if cool air gets trapped there.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "Will have to keep an eye out for a shallow layer of cool air trapped near the Hood Canal",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Strong winds in the foothills on Sunday night into Monday look less likely than breezy conditions at this point.",
+      "about": "Sunday night into Monday morning",
+      "stance": "doubtful",
+      "quote": "Right now cross Cascades gradient ahead of the front does not look low enough for anything more than breezy easterly winds in the foothills.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Snow levels are expected to rise above the mountain passes on Tuesday night and stay high on Wednesday.",
+      "about": "Tuesday into Wednesday",
+      "stance": "expected",
+      "quote": "Snow levels rising above the passes Tuesday into Tuesday night will remain well above pass level Wednesday.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}
