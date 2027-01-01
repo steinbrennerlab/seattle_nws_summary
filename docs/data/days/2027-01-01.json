@@ -1,10 +1,12 @@
 {
   "date": "2027-01-01",
-  "headline": "Cool, showery Friday; wet, active pattern from Saturday night through next week.",
-  "summary": "A dip in the jet stream, the high-altitude current that steers storms, moves inland tonight, bringing a brief break Saturday. After that, forecasters expect a string of Pacific storms and a wet, active pattern through the end of next week. Today is cool, with showers mainly west of Puget Sound. Rain returns Saturday night, with a small chance of light snow near Hood Canal. Tuesday brings a strong atmospheric river, a narrow band of concentrated moisture, with more rain, a snow level rising to 5,000 to 6,000 feet, and temperatures in the 50s through Thursday. The Skokomish River may approach major flooding Wednesday, and coastal flooding is possible from Monday. Forecasters are fairly confident in the wet pattern, but the timing and amounts of the Tuesday-through-Thursday systems could shift.",
-  "changes": "",
-  "signature": "c25356d20542da0e",
+  "headline": "Quiet weekend; a wet, windy, active pattern returns Sunday and runs into next week.",
+  "summary": "A steady stream of Pacific storms is lining up, steered by a low off British Columbia and Alaska. Forecasters describe this as an atmospheric river, a long band of moisture pulled in from the Pacific. For now, the coast sees a few showers while most of the area stays dry. The weekend is mostly quiet, with patchy morning fog Saturday and highs in the mid 40s. Sunday's system brings rain to the coast, light snow to the Olympics, and breezy coastal winds. Monday and Tuesday look wetter, with heavy rain, mountain snow, gusty winds, and some rivers rising. Forecasters are fairly confident the wet pattern holds, but computer model runs disagree on how later systems will track.",
+  "changes": "The 2 PM discussion no longer mentions the earlier Tuesday-through-Thursday warm-up or the specific Skokomish River flood outlook, and it now flags disagreement among the models about later systems. It also adds a gale watch for coastal waters and the eastern Strait from Saturday afternoon into Sunday morning.",
+  "signature": "ef5db0f85b26e043",
   "discussions": [
-    "AFDSEW_202701011135"
+    "AFDSEW_202701011135",
+    "AFDSEW_202701011640",
+    "AFDSEW_202701012206"
   ]
 }

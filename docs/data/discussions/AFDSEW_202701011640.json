@@ -1,0 +1,82 @@
+{
+  "id": "AFDSEW_202701011640",
+  "issued": "2027-01-01T16:40:00+00:00",
+  "headline": "Cool, quiet start to the weekend; a wet, active pattern builds next week.",
+  "summary": "A large, cold upper-level trough (a dip in the high-altitude winds) sits offshore today, with the jet stream aimed well south at Southern California. That leaves western Washington in a cool, mostly cloudy air mass. A brief break comes Saturday, then the first of several Pacific systems arrives Saturday night into Sunday, and forecasters expect an active pattern to continue through next week.\n\nFor most people, that means cool, gray days with highs in the 40s this weekend, light rain, and a few inches of snow in the Cascades. Next week turns wetter and windier. An atmospheric river, a long plume of moisture from the subtropics, brings heavy rain Tuesday and pushes snow levels high. Temperatures warm into the 50s from Tuesday through Thursday, and coastal and river flooding become possible.",
+  "timeline": [
+    {
+      "when": "Today (Friday)",
+      "what": "Cloudy and cool, with showers west of Puget Sound and highs in the mid to upper 40s.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night into Sunday",
+      "what": "A weak system brings rain, a chance of light snow along Hood Canal, and a few inches of snow in the Cascades.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday",
+      "what": "Lower pressure, wind, and higher seas could bring coastal flooding back.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday through Thursday",
+      "what": "An atmospheric river brings heavy rain and warmer air, and the Skokomish River may flood again.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in a wet, active pattern next week because the longer-range models agree well. Details such as snow levels, rain amounts, and river flooding depend on exact system timing, and the Hood Canal snow chance is still uncertain.",
+  "hazards": [
+    "Coastal flood advisory for the eastern Strait of Juan de Fuca near Port Angeles until 1 PM today, with possible flooding of 2 to 2.5 feet.",
+    "Small craft advisories for the coastal waters, Grays Harbor Bar, and parts of the Strait, with seas around 10 to 15 feet.",
+    "Hydrologic outlook for Mason County: the Skokomish River is expected to flood starting Tuesday and may approach major flood stage Wednesday."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A dip in the high-altitude winds that tends to bring cooler, unsettled weather at the surface."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow river of wind high in the atmosphere that steers storms. Its position strongly controls where storms track."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow plume of concentrated moisture moving from the subtropics toward the coast, often bringing heavy rain and snowmelt."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Hydrologic outlook",
+      "definition": "A National Weather Service product warning that rivers may rise to flood levels in the coming days, without a formal flood warning yet."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Some shallow cold air may get trapped along Hood Canal, possibly bringing a little snow there.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "There is a chance some shallow cold air could get trapped along the Hood Canal overnight",
+      "source": "short_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Coastal flooding is likely to return as a result of low pressure, strong winds, and higher seas.",
+      "about": "Monday",
+      "stance": "possible",
+      "quote": "The combination of lower pressure, winds and higher seas could bring back a return of more coastal flooding issues beginning Monday.",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "The Skokomish River is expected to flood again as a series of systems and warmer air arrive.",
+      "about": "Tuesday through the end of the week",
+      "stance": "expected",
+      "quote": "A series of weather systems combined with a warmer air mass will bring another round of flooding on the Skokomish beginning Tuesday and continuing through the end of the week.",
+      "source": "long_term",
+      "signer": "Felton"
+    }
+  ]
+}

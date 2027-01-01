@@ -1,0 +1,90 @@
+{
+  "id": "AFDSEW_202701012206",
+  "issued": "2027-01-01T22:06:00+00:00",
+  "headline": "Quiet weekend, then a wet, windy, active pattern arrives Sunday and lasts into next week.",
+  "summary": "A steady stream of Pacific storms is setting up for the Northwest. For now, a weather trough offshore is giving the coast a few showers while most of the area starts the year dry. A low-pressure system parked off British Columbia and Alaska is steering the jet stream south, sending a series of systems toward us in a pattern called an atmospheric river. Forecasters expect this active pattern to hold through next week.\n\nThe weekend is mostly quiet, with patchy morning fog Saturday that may briefly freeze in some spots and highs in the mid 40s. Sunday's system brings rain to the coast, light snow to the Olympics, and breezy winds along the coast. Monday and Tuesday look wetter, with heavy rain, mountain snow, and gusty winds, and some rivers may rise.",
+  "timeline": [
+    {
+      "when": "Friday",
+      "what": "Mostly dry inland with a mix of clouds and sun, and a few showers left along the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "Patchy morning fog, possibly freezing in spots, then mostly dry with clouds building through the day.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "The first system brings rain to the coast, light mountain snow in the Olympics, and breezy coastal winds.",
+      "source": "short_term"
+    },
+    {
+      "when": "Monday through Tuesday",
+      "what": "The strongest system brings heavy rain, mountain snow, gusty winds, and possible river rises.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Friday",
+      "what": "The wet pattern continues as snow levels rise above the passes, with coastal flooding possible from high tides.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident the active, wet pattern will continue, but they are unsure how the later systems will move, since the computer model ensembles disagree, and river flooding beyond the Skokomish is hard to predict.",
+  "hazards": [
+    "Small Craft Advisory for the coastal waters and Grays Harbor Bar until 8 AM Saturday.",
+    "Gale Watch for the coastal waters and the east entrance of the Strait of Juan de Fuca from Saturday afternoon into Sunday morning."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture in the atmosphere that streams from the subtropical Pacific and often brings heavy rain and mountain snow to the Northwest."
+    },
+    {
+      "term": "Upper-level low",
+      "definition": "A low-pressure area high in the atmosphere that can steer storms at the surface and keep weather unsettled for days."
+    },
+    {
+      "term": "Occluded front",
+      "definition": "A front formed when a cold front catches up to a warm front, usually with steady rain and clouds as the storm matures."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecasts",
+      "definition": "A set of many computer model runs with slightly different starting conditions, used to show how confident forecasters can be."
+    },
+    {
+      "term": "Freezing fog",
+      "definition": "Fog made of tiny water droplets that freeze on contact with surfaces, leaving a thin layer of ice on roads and plants."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The wet pattern likely continues through the second half of the week, but how the systems move is uncertain.",
+      "about": "the second half of the week",
+      "stance": "uncertain",
+      "quote": "The ensembles keep the wet pattern going through the second half of the week, but there remains some disagreements into how the trough and low will progress",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Monday and Tuesday are expected to bring several impacts, including heavy rain, mountain snow, and gusty winds.",
+      "about": "Monday and Tuesday",
+      "stance": "expected",
+      "quote": "This will likely lead to several impacts across the region",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "The Skokomish River may reach moderate flood stage by Tuesday, though that is still uncertain.",
+      "about": "Tuesday",
+      "stance": "possible",
+      "quote": "the river may rise up into moderate flood stage by Tuesday",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}
