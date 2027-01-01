@@ -1,0 +1,85 @@
+{
+  "id": "AFDSEW_202701011135",
+  "issued": "2027-01-01T11:35:00+00:00",
+  "headline": "Cool, showery Friday; wet, active pattern from Saturday night through next week.",
+  "summary": "An upper-level trough, a dip in the jet stream, is sitting offshore and moves inland tonight. A brief ridge brings Saturday a short break. After that, a string of Pacific storms is expected, and forecasters see an active, wet pattern lasting through the end of next week.\n\nToday is cool and cloudy, with showers mainly west of Puget Sound. Rain returns Saturday night, with a small chance of light snow near Hood Canal. A strong atmospheric river on Tuesday brings more rain, lifts snow levels to 5,000 to 6,000 feet, and warms temperatures into the 50s through Thursday. Rivers will rise, and the Skokomish may approach major flood stage Wednesday.",
+  "timeline": [
+    {
+      "when": "Today (Friday)",
+      "what": "Cool and mostly cloudy, with showers west of Puget Sound and little rain farther east.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tonight",
+      "what": "The trough moves inland with lows in the 30s and a few evening showers, mainly on the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday night into Sunday",
+      "what": "The first of several systems brings rain, a small chance of light snow near Hood Canal, and gusty winds on the coast.",
+      "source": "short_term"
+    },
+    {
+      "when": "Tuesday into Tuesday night",
+      "what": "An atmospheric river brings more rain and raises snow levels to 5,000 to 6,000 feet, with milder air arriving.",
+      "source": "long_term"
+    },
+    {
+      "when": "Wednesday through Thursday",
+      "what": "Another front arrives, temperatures stay in the 50s, and rivers such as the Skokomish may flood.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the overall wet, active pattern because the extended models agree well, but the timing and amounts of the later systems, especially Tuesday through Thursday, are less certain and could shift. The Hood Canal snow chance depends on whether shallow cold air gets trapped there.",
+  "hazards": [
+    "Small craft advisory for the Strait of Juan de Fuca east entrance this morning, due to southeast gusts.",
+    "Small craft advisory for coastal waters and Grays Harbor bar, with seas around 15 feet.",
+    "Possible gales on coastal waters Saturday evening, with a good chance of strong gusts.",
+    "Hydrologic outlook for Mason County; the Skokomish River is expected to flood from Tuesday through the end of the week.",
+    "Coastal flooding is possible beginning Monday, due to low pressure, strong winds, and high seas."
+  ],
+  "glossary": [
+    {
+      "term": "Upper-level trough",
+      "definition": "A long dip in the high-altitude winds that brings cooler air and unsettled weather as it passes."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A high-altitude area of higher pressure that usually brings drier, calmer weather."
+    },
+    {
+      "term": "Jet stream",
+      "definition": "A fast, narrow river of wind high in the atmosphere that steers storms and marks the boundary between different air masses."
+    },
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of moisture-rich air that can deliver heavy rain and snowmelt when it reaches land."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation where precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A warning from the National Weather Service that winds or seas may be hazardous for smaller boats."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "Flooding on the Skokomish River is expected to return from Tuesday through the end of the week.",
+      "about": "Tuesday through Friday of next week",
+      "stance": "expected",
+      "quote": "will bring another round of flooding on the Skokomish beginning Tuesday and continuing through the end of the week",
+      "source": "long_term",
+      "signer": "Felton"
+    },
+    {
+      "claim": "Light snow near Hood Canal is possible Saturday night if shallow cold air gets trapped there.",
+      "about": "Saturday night",
+      "stance": "possible",
+      "quote": "There is a chance some shallow cold air could get trapped along the Hood Canal overnight lowering snow levels below 1000 feet.",
+      "source": "short_term",
+      "signer": "Felton"
+    }
+  ]
+}

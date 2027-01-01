@@ -1,11 +1,12 @@
 {
   "date": "2026-12-31",
-  "headline": "Quiet Friday and Saturday, then a wet, windy stretch from Sunday into next week.",
-  "summary": "A storm trough over the Pacific is moving into Canada, bringing lingering showers and cloud Friday. A ridge of high pressure brings a dry, cool break Saturday, with lowland temperatures near freezing. From Sunday on, a pattern resembling an atmospheric river, a narrow band of moist Pacific air, brings several systems in a row. Expect steady coastal rain, mountain snow, and gusty winds, with the wettest system Tuesday into Wednesday. Coastal flooding builds toward the highest tides Thursday, and the Skokomish River is expected to rise well above flood stage midweek. Forecasters are fairly confident in the wet pattern, but system tracks and strength still differ between models.",
-  "changes": "The morning discussion had a Pacific trough moving inland Friday night and a series of systems starting Saturday night, while the afternoon version has the trough heading north into Canada, a colder Saturday with possible frost, and the wettest system pushed to Tuesday into Wednesday.",
-  "signature": "0815de522cdd68ee",
+  "headline": "Quiet New Year's weekend, then a wet, windy, snowy stretch starting Sunday.",
+  "summary": "A broad dip in the jet stream moving into Canada brings a brief lull after Friday's fading showers. Saturday morning is the coldest, with lowland temperatures near freezing and possible fog or frost. Then a pattern resembling an atmospheric river, a narrow band of moist Pacific air, sets up Sunday and stays active into next week with several storms. Expect repeated rain, gusty winds, and mountain snow, mostly in the Olympics. Coastal flooding builds with strengthening tides, and the Skokomish River is forecast to flood well above moderate stage midweek. Temperatures warm into the mid-50s by Wednesday. Forecasters are fairly confident in the drier lull and the wet pattern, but the exact tracks and strength of the storms remain uncertain.",
+  "changes": "Later discussions narrowed the mountain snow to mostly the Olympics and dropped the specific timing of the wettest system. The evening discussion also added that temperatures warm into the mid-50s by Wednesday.",
+  "signature": "8b7bfda65cf33bfd",
   "discussions": [
     "AFDSEW_202612311102",
-    "AFDSEW_202612312242"
+    "AFDSEW_202612312242",
+    "AFDSEW_202701010424"
   ]
 }

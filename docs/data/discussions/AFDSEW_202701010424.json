@@ -1,0 +1,79 @@
+{
+  "id": "AFDSEW_202701010424",
+  "issued": "2027-01-01T04:24:00+00:00",
+  "headline": "Quiet New Year's weekend, then a wet, windy, snowy stretch starting Sunday.",
+  "summary": "Offshore, a broad trough (a dip in the jet stream aloft) is moving north into Canada, bringing a brief lull in the wet pattern. Then a pattern resembling an atmospheric river, a long band of Pacific moisture, sets up from Sunday into next week, bringing a series of storms. Models still disagree on the exact tracks and strength.\n\nFriday brings fading showers and overcast skies. Saturday morning is the coldest and driest, with lowland temperatures near freezing and possible patchy fog or frost. From Sunday on, expect repeated rain, mountain snow (most in the Olympics), and gusty winds, plus coastal flooding as high tides strengthen. The Skokomish River is forecast to climb well above moderate flood stage midweek. Temperatures warm into the mid 50s by Wednesday.",
+  "timeline": [
+    {
+      "when": "Tonight through Friday",
+      "what": "Showers taper off along the coast and Olympics while skies stay mostly cloudy.",
+      "source": "short_term"
+    },
+    {
+      "when": "Saturday",
+      "what": "A ridge brings the driest, coolest morning, with lowland temperatures near freezing and possible patchy fog or frost.",
+      "source": "short_term"
+    },
+    {
+      "when": "Sunday",
+      "what": "The first storm arrives with steady rain, the most snow in the Olympics, and breezy southeast gusts.",
+      "source": "long_term"
+    },
+    {
+      "when": "Monday",
+      "what": "A second system brings more rain inland, with a chance of thunder along the coast.",
+      "source": "long_term"
+    },
+    {
+      "when": "Tuesday into Wednesday",
+      "what": "The wettest system of the week arrives, raising river levels and adding mountain snow and gusty winds.",
+      "source": "long_term"
+    }
+  ],
+  "confidence": "Forecasters are fairly confident in the drier lull through Saturday, but the tracks and strength of the storms next week are still uncertain and will become clearer as the models agree more.",
+  "hazards": [
+    "Small craft advisories for coastal waters, the eastern Strait of Juan de Fuca, and the Grays Harbor bar, mostly ending Friday.",
+    "Coastal flooding is expected to pick up as early as Sunday as tides strengthen through the week.",
+    "The Skokomish River is forecast to reach well above moderate flood stage around midweek."
+  ],
+  "glossary": [
+    {
+      "term": "Atmospheric river",
+      "definition": "A long, narrow band of concentrated moisture moving from the Pacific toward land, often bringing heavy rain and mountain snow."
+    },
+    {
+      "term": "Upper-level ridge",
+      "definition": "A stretch of high pressure aloft that usually brings drier, calmer weather to the area beneath it."
+    },
+    {
+      "term": "Snow level",
+      "definition": "The lowest elevation at which precipitation falls as snow rather than rain."
+    },
+    {
+      "term": "Ensemble forecast",
+      "definition": "A set of model runs with slightly different starting conditions, used to gauge how confident forecasters can be."
+    },
+    {
+      "term": "Small craft advisory",
+      "definition": "A marine warning for strong winds or rough seas that can be hazardous to smaller boats."
+    }
+  ],
+  "calls": [
+    {
+      "claim": "The Tuesday into Wednesday storm is expected to be the wettest of next week's systems.",
+      "about": "Tuesday into Wednesday",
+      "stance": "expected",
+      "quote": "The Tuesday into Wednesday system will be the wettest of the systems next week",
+      "source": "long_term",
+      "signer": "HPR"
+    },
+    {
+      "claim": "Models still disagree on the tracks and strength of the storms in next week's pattern.",
+      "about": "Sunday into next week",
+      "stance": "uncertain",
+      "quote": "There remains some differences in tracks and magnitudes of the trough and perturbations passing over the region with this pattern",
+      "source": "long_term",
+      "signer": "HPR"
+    }
+  ]
+}

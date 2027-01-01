@@ -1,26 +1,26 @@
 {
-  "start": "2026-12-24",
-  "end": "2026-12-30",
-  "headline": "A stormy Christmas weekend faded into a milder, wetter week, with a brief break expected Saturday.",
-  "summary": "A big dip in the jet stream over the Pacific kept storms lined up toward Washington all week. On Christmas Eve and Christmas Day, forecasters expected the worst from a deep offshore low on Saturday: strong winds, high surf, and possibly record coastal flooding. By Saturday itself, the picture had softened. The jet stream was running well south of Washington, so incoming systems were weak and falling apart. The big warnings were replaced by milder advisories, and the main concern became gusty east winds through the Cascade foothills on Sunday night.\n\nThe rest of the week stayed wet and unsettled with no single big storm. Forecasters downgraded Monday's front to mostly light rain and trimmed Tuesday's system. They stayed confident about minor coastal flooding at high tides. By Tuesday and Wednesday, attention turned to a compact low tracking north along the coast, with gusty wind, lowland rain, and heavy Olympic snow. Its exact path was still uncertain, and that decides where the strongest winds hit. Friday and Saturday look like a short, mostly dry break, with a wetter system due Sunday and more rain after that.",
+  "start": "2026-12-26",
+  "end": "2027-01-01",
+  "headline": "A wet, stormy week gave way to a brief lull, then a stronger atmospheric river.",
+  "summary": "Forecasters began the week expecting weak, crumbling storms. A large dip in the jet stream (the fast current of air that steers storms) sat over the eastern Pacific, with the jet running well south of Washington. Early calls for a High Wind Warning and coastal flood warnings were scaled back to advisories. Monday's and Tuesday's fronts were also downgraded to mostly light rain with limited mountain snow. The same dip in the jet stream kept steering systems toward the state all week, and the main event became a compact, fairly strong low near the coast on Wednesday. Its path stayed uncertain. Forecasters briefly raised the chance of coastal gusts over 60 mph, then settled on gusts of 45 to 50 mph. The storm watch for coastal waters was dropped along the way.\n\nThe forecast for a dry spell held steady: the showers fade, Friday and Saturday are quieter, and Saturday morning is the coldest, with a chance of fog or frost. Forecasters kept their confidence in what follows, a wet, active pattern starting late Saturday or Sunday. By Friday that outlook had sharpened into a strong atmospheric river (a narrow band of moist Pacific air) on Tuesday. It would bring warmer temperatures in the 50s, a rising snow level, and coastal flooding possible from Monday. The Skokomish River could approach major flooding midweek. Forecasters remain less sure of the exact timing and amounts of the storms from Tuesday through Thursday.",
   "turning_points": [
     {
-      "date": "Fri Dec 25",
-      "what": "Forecasters focused on strong east winds in the foothills and possible record coastal flooding Saturday, while noting the front might slow down."
-    },
-    {
       "date": "Sat Dec 26",
-      "what": "The big storm threat faded: warnings were replaced by milder advisories, and the later-week outlook shifted to a series of weak, uncertain systems."
-    },
-    {
-      "date": "Sun Dec 27",
-      "what": "Monday's front and Tuesday's system were both downgraded, bringing lighter rain and less mountain snow than first expected."
+      "what": "Forecasters replaced the High Wind Warning and coastal flood warnings with milder advisories. They also softened the later-week outlook to weak, split systems."
     },
     {
       "date": "Tue Dec 29",
-      "what": "A compact coastal low became the main event for Wednesday, but the storm watch for coastal waters was dropped and its exact path stayed uncertain."
+      "what": "Wednesday's coastal low became the main event, though its path was uncertain. The storm watch for coastal waters was dropped, with only a low chance of the strongest gusts."
+    },
+    {
+      "date": "Wed Dec 30",
+      "what": "Forecasters briefly raised the possibility of coastal gusts over 60 mph, then settled on 45 to 50 mph. They also pointed to Tuesday and Wednesday of next week as the most notable stretch."
+    },
+    {
+      "date": "Fri Jan 1",
+      "what": "The wet pattern for next week sharpened into a strong atmospheric river on Tuesday, with major flooding possible on the Skokomish River."
     }
   ],
-  "signature": "c9da83469e55fb45",
-  "written": "2026-12-30"
+  "signature": "2005e6f304046de9",
+  "written": "2027-01-01"
 }

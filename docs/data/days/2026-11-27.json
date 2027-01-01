@@ -1,11 +1,10 @@
 {
   "date": "2026-11-27",
-  "headline": "Showers tonight, a dry Saturday, then a windy, wet storm around Monday.",
-  "summary": "Several weak systems are crossing western Washington, with a brief dry break Saturday between them. The bigger question is a low forming offshore for Sunday and Monday. Models disagree on its track: one weakens it into British Columbia, while another brings a deep storm toward western Washington. That difference decides whether the strongest winds stay on the coast or reach inland. Tonight brings light rain and mountain snow, then gray but dry skies Saturday with morning valley fog. Rain returns Sunday, and wind may pick up Sunday night. Monday carries the most risk for strong winds and coastal flooding at high tide. Midweek looks calmer, though the pattern stays active.",
-  "changes": "The evening update added light rain and mountain snow tonight, a Saturday morning coastal flood advisory for the Seattle and Puget Sound area, and a description of one model's storm as deep. Otherwise the overall picture stayed the same: a dry Saturday, rain Sunday, and the main risk Monday.",
-  "signature": "bf8d553bec700562",
+  "headline": "Dry Saturday, rain returns Sunday, then a possibly windy, wet storm around Monday.",
+  "summary": "An active weather pattern continues, with weak systems crossing Western Washington between brief breaks. Tonight brings light rain and mountain snow. Saturday should be a dry but gray day, with fog possible in valleys in the morning. Rain returns Sunday, and wind could pick up Sunday night. The main concern is Monday, when a low forming offshore could bring strong winds and high tides that may cause coastal flooding. Forecasters are unsure of the low's path. One model weakens it as it moves into British Columbia, while another brings a deep storm toward Western Washington. That difference decides whether the strongest winds stay near the coast or reach inland. Midweek should be calmer as a ridge of high pressure builds, though the pattern stays active.",
+  "changes": "Later discussions added a Saturday morning coastal flood advisory for Seattle, Everett, and the Puget Sound shoreline, plus a Sunday morning coastal flood watch for San Juan County. The track of Monday's low remained unresolved, with the models still split.",
+  "signature": "9f7deac82b6a7950",
   "discussions": [
-    "AFDSEW_202611270951",
     "AFDSEW_202611271810",
     "AFDSEW_202611272346",
     "AFDSEW_202611280456"
