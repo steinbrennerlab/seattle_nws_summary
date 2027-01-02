@@ -1,0 +1,182 @@
+FXUS66 KSEW 020558
+AFDSEW
+
+Area Forecast Discussion
+National Weather Service Seattle WA
+958 PM PST Fri Jan 1 2027
+
+.SYNOPSIS...
+A surface trough offshore will continue to produce a few areas
+of showers on Friday. The remainder of the interior will start
+the New Year dry, with a mix of clouds and sun Friday afternoon
+into Saturday. Some patchy fog is possible Saturday morning,
+some of which may be freezing as temperatures cool to the
+freezing mark. The first full week of 2027 will be active as
+several systems pass through the region. Heavy rain and mountain
+snow, gusty winds, coastal flooding and river rises are all
+expected.
+
+&&
+
+.SHORT TERM /TONIGHT THROUGH SUNDAY NIGHT/...
+The first day of 2027 starts off with a trough offshore (both at
+the upper levels and at the surface. The radar has shower
+activity continuing along the coast and offshore with this
+trough over the waters. The air aloft is
+unstable (as the mid levels cool), but the threat of thunder for
+the coastal showers remains less than 5%. A few showers in the 
+north interior have exited into British Columbia this afternoon.
+Elsewhere across western Washington, it has dried out with a mix
+of clouds and some limited sun going into the afternoon. The
+trough will exit the region tonight and will invite a brief
+transient ridge to move into the region. With the partial
+clearing tonight and light winds, this will allow for
+temperatures to drop into the low 30s. The close dew point
+spreads will potentially lead to the formation of fog (some of
+which may be freezing) in a couple of spots. The area that looks
+most prone for fog development Saturday morning is the south
+interior, but can't rule out development elsewhere briefly in
+the morning. Saturday will be generally dry with clouds
+increasing through the day. High temperatures should still 
+reach the mid 40s.
+
+The pattern begins to get active again on Sunday (and much of
+the week will be active as atmospheric river conditions return).
+The upper level jet will dig southward ahead of a trough and low
+off the Alaska/British Columbia border on Sunday. Several jet
+streaks embedded within the jet stream will make their way
+inland down in Oregon next week. The first system will this
+pattern change will traverse the region with an occluded front
+on Sunday. The majority of the precipitation with this first
+system will be confined to the Olympics and the Pacific Coast,
+with lesser amounts (a tenth or two of an inch of precipitation)
+in the interior, and most of the Cascades (except the peaks
+where precipitation will be marginally heavier). Rain amounts
+along the coast will approach a half an inch with the first
+system Sunday. There is a 15% chance of thunderstorms along the
+coast, which if any do develop, may enhance precipitation
+amounts. The Olympics will get a round of snow on Sunday, with
+Hurricane Ridge most likely only seeing 3-5 inches of new snow.
+Higher elevations will see heavier amounts of snow. The snow
+levels will be around 2000 feet Sunday. Temperatures Sunday
+morning will still drop into the mid 30s. This may result in
+some snow mixing down at lower elevations of the Olympics
+(particularly Lake Crescent).
+
+Lastly, winds will become breezy along the Pacific Coast, and
+the Cascade Foothills on Sunday, with winds out of the
+southeast. Maximum gusts along the coast are expected to peak
+around 35 to 45 mph, with the Cascade Foothills seeing gusts
+peak around 25 to 35 mph. The interior will likely be shielded
+from wind with this first system passing through.
+
+&&
+
+.LONG TERM /MONDAY THROUGH FRIDAY/...
+The atmospheric river pattern will continue to progress through
+the week, as the upper level low remains parked off the British
+Columbia and Alaska coast through the week. A couple of
+shortwave troughs will spin inland with this low (the most
+significant of which will pass through Monday into Tuesday).
+Down at the surface, a warm front will slowly work through the
+region the first part of the week, with the trailing cold front
+remaining offshore until the parent trough pushes inland and the
+frontal system begins to occlude.
+
+Moisture will begin to ramp up as PWAT values and anomalies
+increase going into midweek. This will open up a couple rounds
+of moderate to heavy precipitation into the region, starting
+with Monday and also an additional one Tuesday into Wednesday.
+This will likely lead to several impacts across the region,
+including impactful mountain snow (as snow levels do not climb 
+above the passes until Wednesday), heavy rain (which may lead to
+rises across area rivers - see hydrology discussion below), and
+additional rounds of more widespread gusty winds. There will 
+again be a slight chance of thunderstorms for the Pacific Coast 
+on Monday and Tuesday. Lastly, some coastal impacts from coastal
+flooding will likely return by midweek due to increasing tides,
+as well as possible beach erosion Monday and Tuesday due to 
+high surf conditions. 
+
+The ensembles keep the wet pattern going through the second half
+of the week, but there remains some disagreements into how the
+trough and low will progress (or collapse coming inland).
+
+HPR
+
+&&
+
+.AVIATION...
+Southwest flow aloft with low level south/southeasterly winds  
+4 to 8 kts. Localized IFR/LIFR conditions have developed south 
+of the Puget Sound and will likely persist through the night. A
+brief period of MVFR conditions between roughly 12z-17z may 
+also develop elsewhere along the Sound, though confidence is 
+low. Conditions are expected to return to VFR Saturday 
+afternoon, with a frontal system bringing locally breezy winds 
+to some terminals Saturday evening.
+
+KSEA...VFR conditions this evening, with fog formation near the
+terminal 13z-16z. NE winds 4 to 8 kt veering to the SE, then
+backing to the E Saturday evening as a frontal system moves
+onshore.
+
+15/Cook
+
+&&
+
+.MARINE...
+A weak low pressure system will move over area waters into tonight, 
+with weak high pressure building on Saturday. While winds will stay 
+relatively benign into Saturday, Small Craft Advisories remain in 
+effect for the coastal waters and Grays Harbor Bar, where seas 
+remain around 10 to 15 feet. Seas will briefly ease to around 7 to 9 
+feet on Saturday.
+
+A vigorous frontal system will then cross the waters Saturday 
+afternoon into Sunday. Issued a Gale Watch across the outer coastal 
+waters and East Strait of Juan de Fuca, where confidence was highest 
+in wind gusts reaching 40 kt (50% to 60% chance) as the frontal 
+system pushes through. Additional Small Craft headlines are also 
+likely with this system. Seas will surpass 10 feet once again by 
+Saturday evening, with seas building to around 11 to 16 feet by 
+Sunday. 
+
+Several additional weather systems will move into the region next 
+week, one after the other through at least next Friday. This series 
+of stronger systems will bring several rounds of Gales and elevated 
+seas for the coastal waters, with seas as high as 20 feet Monday and 
+Tuesday with seas above 10 feet likely remaining through the week. 
+Several rounds of Gales are also possible through the far Central 
+and Eastern Strait of Juan de Fuca, with potential for Small Craft 
+headlines elsewhere over the inner waters for much of the week.
+
+15
+
+&&
+
+.SEW WATCHES/WARNINGS/ADVISORIES...
+WA...Coastal Flood Advisory from 7 AM to 1 PM PST Saturday for 
+     Eastern Strait of Juan de Fuca.
+
+PZ...Small Craft Advisory until 8 AM PST Saturday for Coastal 
+     Waters From Cape Flattery To James Island 10 To 60 Nm-
+     Coastal Waters From Cape Flattery To James Island Out 10 
+     Nm-Coastal Waters From James Island To Point Grenville 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville Out 10 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm-Coastal Waters From Point 
+     Grenville To Cape Shoalwater Out 10 Nm-Grays Harbor Bar.
+
+     Gale Watch from Saturday afternoon through Sunday morning for 
+     East Entrance U.S. Waters Strait Of Juan De Fuca.
+
+     Gale Watch from Saturday afternoon through late Saturday night 
+     for Coastal Waters From Cape Flattery To James Island 10 
+     To 60 Nm-Coastal Waters From James Island To Point 
+     Grenville 10 To 60 Nm-Coastal Waters From Point Grenville 
+     To Cape Shoalwater 10 To 60 Nm.
+
+&&
+
+$$

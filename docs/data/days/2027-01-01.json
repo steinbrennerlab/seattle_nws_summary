@@ -1,12 +1,13 @@
 {
   "date": "2027-01-01",
-  "headline": "Quiet weekend; a wet, windy, active pattern returns Sunday and runs into next week.",
-  "summary": "A steady stream of Pacific storms is lining up, steered by a low off British Columbia and Alaska. Forecasters describe this as an atmospheric river, a long band of moisture pulled in from the Pacific. For now, the coast sees a few showers while most of the area stays dry. The weekend is mostly quiet, with patchy morning fog Saturday and highs in the mid 40s. Sunday's system brings rain to the coast, light snow to the Olympics, and breezy coastal winds. Monday and Tuesday look wetter, with heavy rain, mountain snow, gusty winds, and some rivers rising. Forecasters are fairly confident the wet pattern holds, but computer model runs disagree on how later systems will track.",
-  "changes": "The 2 PM discussion no longer mentions the earlier Tuesday-through-Thursday warm-up or the specific Skokomish River flood outlook, and it now flags disagreement among the models about later systems. It also adds a gale watch for coastal waters and the eastern Strait from Saturday afternoon into Sunday morning.",
-  "signature": "ef5db0f85b26e043",
+  "headline": "Cool, mostly dry Saturday, then a wet, windy week with mountain snow.",
+  "summary": "A large low-pressure system offshore is moving away, and a brief ridge of high pressure brings a cool, mostly dry stretch through Saturday. Then the jet stream dips south from near Alaska and British Columbia, steering a series of Pacific storms, some carrying atmospheric rivers, into the region. Saturday morning may bring patchy fog, some of it freezing. Sunday's system brings mostly rain to the coast and Olympics, lighter amounts inland, some Olympic mountain snow, and gusty southeast winds on the coast. Monday and Tuesday look like the bigger test, with heavy rain, mountain snow, gusty winds, and rising rivers. Coastal flooding and high surf return midweek, and the second half of the week stays wet but less certain, since computer models disagree.",
+  "changes": "Earlier discussions focused on a strong atmospheric river on Tuesday and a likely Skokomish River flood, while later ones describe a wetter Monday and Tuesday and no longer single out the Skokomish. The later discussions also added details about Saturday fog and Sunday's system.",
+  "signature": "5c8c00260016a1fe",
   "discussions": [
     "AFDSEW_202701011135",
     "AFDSEW_202701011640",
-    "AFDSEW_202701012206"
+    "AFDSEW_202701012206",
+    "AFDSEW_202701020558"
   ]
 }

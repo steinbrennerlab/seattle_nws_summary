@@ -1,11 +1,10 @@
 {
   "date": "2026-11-28",
-  "headline": "Brief break today, then a wet, windy storm peaks Monday; drier later in the week.",
-  "summary": "A weak ridge of high pressure brings western Washington a brief break from rain today. Behind it, Pacific storms are lining up. The first tracks offshore Sunday, bringing light rain, then comes ashore Monday as the main event. Expect heavy rain, gusts into the 50s on the coast and northwest interior, and snow in the passes. High tides and strong winds raise the risk of coastal flooding, and Olympic Peninsula rivers may flood again. The storm weakens as it moves north into British Columbia, and drier weather returns Tuesday. Forecasters are fairly confident in a wet, windy Monday, but the exact track and strength remain uncertain. Later, the storm track shifts south toward California, leaving only a weak midweek system.",
-  "changes": "Later discussions grew more confident about a wet, windy Monday as the GFS and ECMWF models began to agree on the storm's track. The outlook for later in the week also settled on drier weather, with only a weak midweek system.",
-  "signature": "5e12c422a685f7b0",
+  "headline": "Wet, windy Monday with heavy rain, mountain snow, and coastal flood risk; drier later.",
+  "summary": "A brief break from rain today as a high-pressure ridge shifts east of the Cascades. Next, a low-pressure system spinning off the coast heads inland, bringing wet, windy weather from Sunday into Monday. Sunday brings light rain that steadies by afternoon. Monday is the main event, with heavy rain, snow in the mountain passes, gusts in the 50s on the coast and northwest interior, and a higher risk of coastal flooding during high tides. The storm weakens as it moves north, and flood watches cover the Olympics, the Chehalis valley, and southern Puget Sound. Drier weather returns Tuesday, with only a weak system possibly bringing rain midweek. Forecasters are fairly confident about Monday's storm, but its exact track is uncertain, and the later forecast is less certain.",
+  "changes": "Since midday, forecasters say the models agree more closely on the storm's track, and the Monday coastal flood watch now covers the Seattle area and Puget Sound lowlands. A gale watch for the southern coast was added this evening, and the midweek system is now described as weak and expected to break up.",
+  "signature": "35777026c5e683e2",
   "discussions": [
-    "AFDSEW_202611281102",
     "AFDSEW_202611281830",
     "AFDSEW_202611282337",
     "AFDSEW_202611290434"
