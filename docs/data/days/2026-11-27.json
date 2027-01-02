@@ -1,11 +1,10 @@
 {
   "date": "2026-11-27",
-  "headline": "Dry break Saturday, then a possibly windy, wet storm around Monday.",
-  "summary": "A string of weak systems moves across Western Washington, with a brief dry break Saturday. The main concern is a low pressure system forming offshore for Sunday and Monday. Models disagree on its path: one weakens it heading into British Columbia, another brings a deep storm toward Western Washington. That difference decides whether the strongest winds stay near the coast or reach farther inland. Tonight brings light rain and mountain snow, and Saturday morning brings valley fog and gray but dry skies. Rain returns Sunday, with wind possible Sunday night. Monday looks like the main concern, with strong winds and coastal flooding possible at high tide. Midweek looks calmer as a ridge builds, though the pattern stays active.",
-  "changes": "The latest discussion added a coastal flood advisory for Saturday morning around Seattle, Everett, and Puget Sound shorelines, and said midweek should be calmer as a ridge builds. The uncertainty about the offshore low's track remains unchanged.",
-  "signature": "8fe354cb13addee6",
+  "headline": "Showers tonight, a dry Saturday, then a windy, wet storm possible Monday; track uncertain.",
+  "summary": "Several weak weather systems are crossing Western Washington through the week, with a brief dry spell Saturday between them. The bigger story is a low pressure system forming off the coast for Sunday and Monday. Models disagree on where it goes. One takes it weakening into British Columbia; another pushes a deep storm toward Western Washington. That difference will decide whether the strongest winds stay near the coast or reach inland. Tonight brings light rain and mountain snow, and Saturday morning may bring valley fog, then gray but mostly dry skies. Rain returns Sunday, with wind possible Sunday night. Monday is the main concern, with strong winds and coastal flooding from high tides. Midweek should be calmer as high pressure builds, though the pattern stays active.",
+  "changes": "",
+  "signature": "563ee42d3f1bd987",
   "discussions": [
-    "AFDSEW_202611272346",
     "AFDSEW_202611280456"
   ]
 }
